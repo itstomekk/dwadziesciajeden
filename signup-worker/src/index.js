@@ -116,7 +116,7 @@ async function notify(env, contact, kind) {
   if (kind === 'npub') {
     try {
       await sendOpener(env, contact);
-      note = ' Bot zagadał w DM (bez linku). Odpowiedź (jeśli przyjdzie) czytnik przekaże Tomkowi DM-em w ciągu ok. 10 min, link wyślij po rozmowie.';
+      note = ' Bot zagadał w DM (bez linku). Odpowiedź (jeśli przyjdzie) czytnik przekaże Tomkowi DM-em raz na 2 tygodnie (poniedziałek rano), link wyślij po rozmowie.';
     } catch (error) {
       console.log('invitation opener DM failed', String(error));
       note = ' Zagajenie w DM NIE poszło, napisz sam(a), link dopiero po rozmowie.';

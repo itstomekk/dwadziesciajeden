@@ -1,4 +1,4 @@
-"""Scheduled entry for the invitation reply reader (Windows Task Scheduler, every 10 minutes).
+"""Scheduled entry for the invitation reply reader (Windows Task Scheduler, every 2 weeks).
 
 Runs read_replies.mjs without a console window, appends its output to a log outside the repo and keeps
 the log short. Off switch: create C:/Users/Lenovo/.secrets/dj-invitations/reader.off
