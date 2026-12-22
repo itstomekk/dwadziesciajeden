@@ -1,5 +1,23 @@
 # Handoff
 
+## 2026-12-21: Bitcoin.pl partner card + /projekty/bitcoin-pl/ (local, NOT deployed)
+
+- Finding: bitcoin.pl was only in the library (`content/biblioteka.json`, type "portal") and in the Parliament article text; it had no card on /projekty/ (it was "added" to the library in an early round, never to friends). Added a friends entry `bitcoin-pl` after `psb` in `content/projekty.json` and `content/en/projekty.json` (status "portal · wiadomości" / "portal · news"), with card image `assets/projekty/bitcoin-pl.jpg` (their white header logo on their header colour #0a0a0a; raw in `source-archive/project-images/`).
+- Every claim comes from pages opened 2026-12-21: bitcoin.pl home, /kontakt (publisher Blockchain Press sp. z o.o., Kraków; editor-in-chief Paweł Bińkowski), /narzedzia, /rss-i-osadzanie, /standard-bitcoin-dla-poslow (Jacek Walewski, 07.01.2026, Prof. Krzysztof Piech quote). The card says openly that the portal covers the whole crypto market (it is not Bitcoin Only) and labels sponsored articles. Socials from their footer (X, Facebook, Instagram, LinkedIn, TikTok; Telegram left out). Facebook URL returned 400 to a script, not checked in a browser.
+- Build: 111 pages, 256 search records (was 110/255 with the PSB work). QA ALL PASS (port 47851). Card and subpage checked on screenshots. Nothing committed or pushed; the tree still holds the other uncommitted work listed below.
+
+## 2026-12-20: Polskie Stowarzyszenie Bitcoin partner card + /projekty/psb/ (local, NOT deployed)
+
+- Moved PSB from `content/inicjatywy.json` (Organizacje i sieci, one-line card) to `content/projekty.json` as a friends entry (`id` psb, after bitcoin-filmfest) with a story built only from `private/partner-research/psb.json` (every claim has a quote from a page opened on 2026-12-20). The old card said "Najstarsza polska organizacja bitcoinowa"; no source confirms "najstarsza", so it is dropped. "1 mln satoshi" stays: it is our own campaign record (`content/artykuly.json`), PSB's page does not mention it.
+- Build: 62 pages, 255 search records. QA ALL PASS (11 gates, port 47831). The build also regenerated docs/ files that were stale against another session's uncommitted `build.py` edits, so `git status` grew by ~30 generated files. Nothing committed or pushed.
+- Owner chose "fix to what sources say" (2026-12-20), done in `content/projekty.json`, rebuilt (62 pages, 255 records), local only: Satsback card now "ponad 10 000 sklepów na świecie, w tym polskie Allegro, Pyszne.pl, Empik, Carrefour i MediaMarkt" (was "ponad 600 polskich sklepów ... tysiące z całej Europy"); Freedom Publishing card no longer says "od 2021 roku" (it has titles from 2015, 2018, 2020). Still unconfirmed and left as is: FP "dobra cena na 560 egz." and the Zepsuty pieniądz crowdfunding/April delivery.
+- Social threads about the partners are drafted in `private/social/2026-12-polish-projects/` (gitignored); media in `Hermes/image-gen/2026-12-20-satsback-thread/`.
+
+## 2026-11-07: hotfix 9eca780 (live): CSS cache-busting by content hash
+
+- Symptom: owner saw a broken header logo (huge flag box, "JedenBitcoin"): new header HTML with the OLD cached site.css, because `?v=` was the build DATE and the previous deploy was the day before. Fix in `build.py`: `asset_v()` = sha1 of `assets/site.css`, `site.js`, `mapa.js`. Pushed from a clean worktree of origin/main (QA 10 PASS); live HTML now carries `site.css?v=<hash>` and the live CSS has `.brand__sub`.
+- The main tree holds ANOTHER session's uncommitted work (invite popup in `assets/site.js`, `signup-worker/`, form text in `build.py`). It also contains the same `asset_v` hunk, so before the next pull use `git stash` / `git pull --rebase` / `git stash pop` and keep one copy of the hunk. The popup needs its Worker deployed first (see skill rules).
+
 ## 2026-11-07: PUBLISHED (commit 4f5b1c0, live-checked)
 
 - Pushed together: header logo with BITCOIN POLSKA subtitle, "Dlaczego Bitcoin?" mission page with verified numbers, and the Bitcoin w Polsce hub. Live check: /kim-jestesmy/ serves the new build (x4,04, PIT-38, #wolnosc, original 2022 text kept), old `article.mission` class gone, `.mpage` in live CSS, key pages 200. The "NOT deployed" labels in the three entries below are now stale: they are live.
@@ -57,6 +75,13 @@
 
 - /projekty/ Zaprzyjaźnieni: Filmweb removed; BitcoinWalk moved under bitblik; Alby moved under Cyfrowa Ekonomia; Freedom Publishing added at the end (publisher of the Polish "Standard Bitcoina", gave the campaign a good price; logo = their SVG rendered black on white, `assets/projekty/freedom-publishing.jpg`).
 - Every "Poproś o zaproszenie" CTA (hero, join card, footer, edukacja, Kraków note) now reads "Dołącz do Telegrama" but still links to `/dolacz-do-nas/#invite` (owner chose label-only change). The form page keeps its own heading and button. Note: the label now promises Telegram while the link goes to the invitation form.
+
+## 2026-11-07: invitation popup + automatic npub link (LOCAL, NOT deployed)
+
+- Every "Dołącz do Telegrama" / "Dołącz" CTA (header, hero, join card, footer, Kraków note, edukacja) carries `data-invite-open` and opens a `<dialog id="invite-dialog">` (rendered by `invite_dialog()` in `build.py`) with the same form as `/dolacz-do-nas/#invite` (`invite_form()` helper). The href stays the join page, so no-JS visitors still get the inline form; on the join page itself the CTAs scroll to the inline form instead of opening the popup. The field shows a live hint ("Wykryto e-mail/npub").
+- `signup-worker/`: when a NEW npub is stored, the bot DMs a greeting only (NIP-04, bot key): "where did you find us? reply and we send the Telegram link", plus the public Armada (Nostr group) link. The Telegram link is NOT sent automatically (Tomek's decision 2026-11-07: make contact first); no `INVITE_LINK` secret exists. The owner ping says whether the greeting went out and that replies land in the bot's DMs. E-mail requesters get nothing automatic. The POST response includes `kind`. Duplicates never re-send. Open: nothing reads the bot's inbox yet, so replies need a reader (poller that forwards to Tomek) or a Nostr client logged in with the bot key.
+- Verified locally: `npm test` 8/8, `qa.test_invitation_flow` 3/3, build 61 pages / 255 search records, site QA ALL PASS (new gate `invitation-popup`), popup screenshots at 1280 and 390 px checked.
+- To go live: (1) `wrangler deploy` from `signup-worker/` and probe `/health` and a POST from the site origin, (2) push the site, (3) live-check `id="invite-dialog"` on the home page and delete any test row.
 
 ## 2026-11-03: BitcoinWalk partner + project anchor links (deployed)
 
