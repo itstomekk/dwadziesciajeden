@@ -1,5 +1,12 @@
 # Handoff
 
+## 2026-12-22: PUBLISHED (commit f9c4199, live-checked): invitation popup ON + Worker redeployed
+
+- Worker `dj-invitations` redeployed (version 09f24e1b-cc2d-4e2c-a200-87fea505e3b8): a NEW npub gets a bot DM greeting (no Telegram link, public Armada link only); Tomek and the 21 npub still get the owner ping, which says whether the greeting went out. E-mail requesters get nothing automatic. Existing secrets kept. `npm test` 8/8. Probes: /health ready, 422 on bad contact and on missing consent (field must be `consent: "yes"`), 403 on a foreign origin.
+- E2E on the live Worker with a throwaway npub: POST 201 `kind:npub`; the greeting was read back (decrypted) from primal, nos.lol and nostr.mom, sent from the bot npub1ql790…, no t.me in it. Test row deleted (changes 1); 2 other rows in D1 are real requests.
+- `INVITE_POPUP = True` in `build.py`: 111 pages, 256 search records; site QA ALL PASS (11 gates incl. `invitation-popup`) and `qa_en.py` ALL PASS; popup screenshots at 1280 and 390 px checked. Live: `id="invite-dialog"` and `data-invite-open` on /, /en/, /projekty/, /dolacz-do-nas/; in a real browser on the live site the header CTA opens the dialog with no console errors (endpoint mocked, no row written).
+- OPEN: nothing reads the bot inbox. Replies to the greeting land in DMs of the bot (npub1ql790…), key in `C:\Users\Lenovo\.secrets\dj-invitations\secrets.json`. Anyone can type someone else's npub, and the bot will DM it once (limits: 10 requests per IP per hour, one greeting per npub).
+
 ## 2026-12-21: PUBLISHED (commit bce634e, live-checked): Bitcoin.pl + PSB partner pages, English version /en/, Katowice name fix
 
 - Pushed as one commit made by another session (it also holds the EN site and the invitation popup switched OFF, `INVITE_POPUP = False`; `signup-worker/` and `qa/` edits stay uncommitted). Live check: /projekty/ has `id="bitcoin-pl"`, /projekty/bitcoin-pl/ and /en/projects/bitcoin-pl/ serve the story, card image 200, llms.txt, search.json and sitemap list it, no `invite-dialog` on the live home page. QA: 10 PL gates PASS plus `qa_en.py` ALL PASS; the `invitation-popup` gate fails by design while the popup is off (it expects the dialog). The "local, NOT deployed" labels of the PSB and Bitcoin.pl entries below are stale: they are live.
