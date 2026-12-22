@@ -28,3 +28,13 @@ Apply `schema.sql` to the local D1 store before testing against Wrangler. The un
 6. Only then switch the site form to this endpoint and deploy the site.
 
 Admin export: `GET /admin/export` or `GET /admin/export?format=csv` with `Authorization: Bearer <ADMIN_KEY>`.
+
+## Reply reader (forwards replies to Tomek)
+
+The Worker greets every new npub from the bot key and asks for a reply. Replies land in the bot's NIP-04 inbox. `reader/read_replies.mjs` reads that inbox from three relays (primal, nos.lol, nostr.mom), decrypts each new DM and forwards it to Tomek's personal npub as a DM from the bot. The forward says who wrote (full npub), whether that npub asked through the form (checked with `/admin/export`), and the text. It never sends a Telegram link: Tomek answers himself from a Nostr client.
+
+- Runs every 10 minutes from Windows Task Scheduler (`DjInviteReplyReader`, registered by `reader/register_task.ps1`, started through `reader/run_reader.pyw`, no console window). It is not a Hermes cron on purpose: a cron tick writes a session row each time.
+- State and log live outside the repo: `C:\Users\Lenovo\.secrets\dj-invitations\reader-state.json` (cursor, last 500 event ids, failure streak) and `reader.log` (only forwards, warnings and errors). Off switch: create `reader.off` in that folder.
+- Idempotent: an event id is forwarded once. A failed forward keeps the cursor, so it retries on the next run. If no relay answers, the cursor stays; replies wait on the relays and arrive on the next good run. Exit code 1 only after 6 failed runs in a row.
+- Skips DMs from the bot itself, Tomek and the 21 account. At most 10 forwards per run.
+- Manual run: `node reader/read_replies.mjs --dry-run` lists what it would forward and changes nothing. Tests: `npm test` (`test/reader.test.mjs`).

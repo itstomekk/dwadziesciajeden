@@ -1,5 +1,11 @@
 # Handoff
 
+## 2026-12-22: invitation reply reader (live, runs every 10 min)
+
+- `signup-worker/reader/`: reads replies to the bot (npub1ql790…) from primal, nos.lol and nostr.mom every 10 min (Windows Task Scheduler `DjInviteReplyReader`, not a Hermes cron) and forwards each new one to Tomek's personal npub as a bot DM: sender npub, whether they asked via the form, text. No Telegram link is ever sent; Tomek replies himself from a Nostr client. State/log: `C:\Users\Lenovo\.secrets\dj-invitations\reader-state.json`, `reader.log`; off switch `reader.off`.
+- Verified: `npm test` 11/11; end-to-end with two throwaway keys (DM to the bot forwarded once, second run silent, text read back from the recipient inbox); `--dry-run` against the real inbox; export parse (200, `requests` array). Worker owner-ping text now says the reply is forwarded to Tomek; redeployed as f0d0fb5c, probes OK.
+- Limits: a failed forward retries next run; relays down = replies wait on the relays (no alert, exit 1 after 6 failed runs only shows in the Task Scheduler result). Anyone can DM the bot: strangers are forwarded too, labelled "NIE ma prośby w formularzu". Max 10 forwards per run.
+
 ## 2026-12-22: PUBLISHED (commit f9c4199, live-checked): invitation popup ON + Worker redeployed
 
 - Worker `dj-invitations` redeployed (version 09f24e1b-cc2d-4e2c-a200-87fea505e3b8): a NEW npub gets a bot DM greeting (no Telegram link, public Armada link only); Tomek and the 21 npub still get the owner ping, which says whether the greeting went out. E-mail requesters get nothing automatic. Existing secrets kept. `npm test` 8/8. Probes: /health ready, 422 on bad contact and on missing consent (field must be `consent: "yes"`), 403 on a foreign origin.
