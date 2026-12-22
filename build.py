@@ -38,9 +38,9 @@ def asset_v(name):
 
 
 INVITE_ENDPOINT = "https://dj-invitations.kolotom.workers.dev/subscribe"
-# The invitation popup is built but switched off: it should go live together with the Worker that DMs new npubs
-# (signup-worker/, HANDOFF 2026-11-07). While False, every "Dołącz" link opens /dolacz-do-nas/#invite as before.
-INVITE_POPUP = False
+# The invitation popup is ON since 2026-12-22: the Worker dj-invitations was deployed with the npub greeting DM
+# (signup-worker/, HANDOFF). Set to False and every "Dołącz" link opens /dolacz-do-nas/#invite as before.
+INVITE_POPUP = True
 INVITE_PAGE = "/dolacz-do-nas/#invite"
 X_URL = "https://x.com/21BitcoinPolska"
 NOSTR_NPUB = "npub1cpmvpsqtzxl4px44dp4544xwgu0ryv2lscl3qexq42dfakuza02s4fsapc"

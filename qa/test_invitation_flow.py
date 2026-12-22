@@ -17,6 +17,13 @@ class InvitationFlowTests(unittest.TestCase):
         self.assertIn('name="consent"', page)
         self.assertIn('name="_honey"', page)
 
+    def test_every_page_has_invite_popup_opened_by_cta(self):
+        for rel in ("index.html", "projekty/index.html", "dolacz-do-nas/index.html"):
+            page = (DOCS / rel).read_text(encoding="utf-8")
+            self.assertIn('<dialog class="invite invite-dlg" id="invite-dialog"', page, rel)
+        home = (DOCS / "index.html").read_text(encoding="utf-8")
+        self.assertRegex(home, r'<a[^>]+href="/dolacz-do-nas/#invite"[^>]+data-invite-open')
+
     def test_public_site_has_no_telegram_destination_urls(self):
         urls = []
         for suffix in (".html", ".md", ".txt", ".xml", ".json"):

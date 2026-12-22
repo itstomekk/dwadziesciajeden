@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/index.js';
+import { generateSecretKey, getPublicKey, nip04, nip19 } from 'nostr-tools';
 
 const ORIGIN = 'https://dwadziesciajeden.pl';
 
@@ -51,10 +52,10 @@ test('valid email request is stored once and duplicates are idempotent', async (
   const env = { DB, IP_SALT: 'test-salt', ADMIN_KEY: 'test-admin' };
   const first = await call(post('Test@Example.org'), env);
   assert.equal(first.status, 201);
-  assert.deepEqual(await first.json(), { ok: true, already: false });
+  assert.deepEqual(await first.json(), { ok: true, already: false, kind: 'email' });
   const duplicate = await call(post(' test@example.org '), env);
   assert.equal(duplicate.status, 200);
-  assert.deepEqual(await duplicate.json(), { ok: true, already: true });
+  assert.deepEqual(await duplicate.json(), { ok: true, already: true, kind: 'email' });
   assert.equal(DB.rows.size, 1);
 });
 
@@ -104,4 +105,75 @@ test('missing local secrets refuse new requests without storing them', async () 
   const response = await call(post('a@example.org'), { DB });
   assert.equal(response.status, 503);
   assert.equal(DB.rows.size, 0);
+});
+
+// Fake relay: every EVENT is recorded and acknowledged.
+function fakeRelays() {
+  const events = [];
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => ({
+    status: 101,
+    webSocket: {
+      accept() {},
+      close() {},
+      addEventListener(type, handler) { if (type === 'message') this.onMessage = handler; },
+      send(raw) {
+        const [, event] = JSON.parse(raw);
+        events.push(event);
+        queueMicrotask(() => this.onMessage({ data: JSON.stringify(['OK', event.id, true, '']) }));
+      },
+    },
+  });
+  return { events, restore() { globalThis.fetch = original; } };
+}
+
+function nostrEnv(DB, extra = {}) {
+  const bot = generateSecretKey();
+  const owner = generateSecretKey();
+  return {
+    bot, owner,
+    env: {
+      DB, IP_SALT: 'test-salt', ADMIN_KEY: 'test-admin',
+      NOSTR_NOTIFY_SK_HEX: Buffer.from(bot).toString('hex'),
+      NOSTR_NOTIFY_TO_NPUBS: nip19.npubEncode(getPublicKey(owner)),
+      NOSTR_RELAYS: 'wss://relay.test',
+      ...extra,
+    },
+  };
+}
+
+test('npub requester gets a greeting without the Telegram link, owner gets a ping', async () => {
+  const relays = fakeRelays();
+  try {
+    const requester = generateSecretKey();
+    const npub = nip19.npubEncode(getPublicKey(requester));
+    const { env, bot, owner } = nostrEnv(memoryDb(), { INVITE_LINK: 'https://t.me/example_private' });
+    const response = await call(post(npub), env);
+    assert.equal(response.status, 201);
+    assert.equal((await response.json()).kind, 'npub');
+    const toRequester = relays.events.find((e) => e.tags[0][1] === getPublicKey(requester));
+    const toOwner = relays.events.find((e) => e.tags[0][1] === getPublicKey(owner));
+    assert.ok(toRequester && toOwner);
+    const greeting = await nip04.decrypt(requester, getPublicKey(bot), toRequester.content);
+    assert.match(greeting, /Skąd się u nas wziąłeś/);
+    assert.match(greeting, /armada\.buzz/);
+    assert.doesNotMatch(greeting, /t\.me/);
+    assert.match(await nip04.decrypt(owner, getPublicKey(bot), toOwner.content), /bez linku/);
+    // a repeat submit must not DM again
+    const before = relays.events.length;
+    await call(post(npub), env);
+    assert.equal(relays.events.length, before);
+  } finally { relays.restore(); }
+});
+
+test('email requester gets no DM, owner is told to write first', async () => {
+  const relays = fakeRelays();
+  try {
+    const { env, bot, owner } = nostrEnv(memoryDb());
+    await call(post('a@example.org'), env);
+    assert.equal(relays.events.length, 1);
+    const text = await nip04.decrypt(owner, getPublicKey(bot), relays.events[0].content);
+    assert.match(text, /zagadaj/);
+    assert.doesNotMatch(text, /t\.me/);
+  } finally { relays.restore(); }
 });

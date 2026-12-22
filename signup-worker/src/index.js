@@ -4,6 +4,7 @@ const ORIGINS = ['https://dwadziesciajeden.pl', 'https://www.dwadziesciajeden.pl
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const NPUB_RE = /^npub1[023456789acdefghjklmnpqrstuvwxyz]{58}$/;
 const HOURLY_LIMIT = 10;
+const ARMADA_URL = 'https://armada.buzz/c/50bb9c75a72e30c95c2a0cd7e3b4bf39e6e3b81faa9d5bf65aa25a10dc5b21c6/4e95853f368df5a47d306a7ab7233e3c5451b7ef55279417498fa9be7c7c5c4d/m/6f327e5556b324781f4c9e48f575c8a2f7b1dc6c2a5b1e9463c93e1d3ef1e15b';
 const DEFAULT_RELAYS = ['wss://relay.primal.net', 'wss://nos.lol', 'wss://nostr.mom'];
 
 function allowedOrigin(origin) {
@@ -77,27 +78,52 @@ async function publish(relay, event, timeoutMs = 6000) {
   });
 }
 
-async function notifyNostr(env, contact, kind) {
-  const secret = Uint8Array.from(env.NOSTR_NOTIFY_SK_HEX.match(/../g).map((part) => parseInt(part, 16)));
-  const recipients = env.NOSTR_NOTIFY_TO_NPUBS.split(',').map((value) => value.trim()).filter(Boolean);
+function botKey(env) {
+  return Uint8Array.from(env.NOSTR_NOTIFY_SK_HEX.match(/../g).map((part) => parseInt(part, 16)));
+}
+
+// One NIP-04 DM from the bot key to an npub; throws unless at least one relay accepted it.
+async function sendDm(env, npub, text) {
+  const secret = botKey(env);
   const relays = (env.NOSTR_RELAYS || DEFAULT_RELAYS.join(',')).split(',').map((value) => value.trim()).filter(Boolean);
-  const results = await Promise.all(recipients.map(async (npub) => {
-    const decoded = nip19.decode(npub);
-    if (decoded.type !== 'npub') throw new Error('notification recipient is not an npub');
-    const recipient = decoded.data;
-    const content = await nip04.encrypt(secret, recipient, `Nowa prośba o zaproszenie (${kind}): ${contact}`);
-    const event = finalizeEvent({ kind: 4, created_at: Math.floor(Date.now() / 1000), tags: [['p', recipient]], content }, secret);
-    const sent = await Promise.allSettled(relays.map((relay) => publish(relay, event)));
-    if (!sent.some((result) => result.status === 'fulfilled')) throw new Error(`Nostr DM failed for ${npub}`);
-    return npub;
-  }));
+  const decoded = nip19.decode(npub);
+  if (decoded.type !== 'npub') throw new Error('recipient is not an npub');
+  const recipient = decoded.data;
+  const content = await nip04.encrypt(secret, recipient, text);
+  const event = finalizeEvent({ kind: 4, created_at: Math.floor(Date.now() / 1000), tags: [['p', recipient]], content }, secret);
+  const sent = await Promise.allSettled(relays.map((relay) => publish(relay, event)));
+  if (!sent.some((result) => result.status === 'fulfilled')) throw new Error(`Nostr DM failed for ${npub}`);
+}
+
+// First contact: greet and ask, never send the Telegram link. The link follows in conversation.
+async function sendOpener(env, npub) {
+  await sendDm(env, npub, [
+    'Cześć! Tu bot społeczności Dwadzieścia Jeden (polski Bitcoin Only). Dostaliśmy Twoją prośbę o zaproszenie z dwadziesciajeden.pl.',
+    'Skąd się u nas wziąłeś(-aś)? Odpisz kilka słów, a ktoś z nas wyśle Ci link do naszej grupy na Telegramie.',
+    `Mamy też społeczność na Nostrze, wejdź śmiało: ${ARMADA_URL}`,
+  ].join('\n\n'));
+}
+
+async function notifyNostr(env, contact, kind, note) {
+  const recipients = env.NOSTR_NOTIFY_TO_NPUBS.split(',').map((value) => value.trim()).filter(Boolean);
+  const results = await Promise.allSettled(recipients.map((npub) => sendDm(env, npub, `Nowa prośba o zaproszenie (${kind}): ${contact}${note}`)));
   const failures = results.filter((result) => result.status === 'rejected');
   if (failures.length) throw new Error(`${failures.length} Nostr recipient(s) were not notified`);
 }
 
 async function notify(env, contact, kind) {
+  let note = ' Napisz do niego/niej e-mailem, najpierw zagadaj, link dopiero po odpowiedzi.';
+  if (kind === 'npub') {
+    try {
+      await sendOpener(env, contact);
+      note = ' Bot zagadał w DM (bez linku). Odpowiedź przyjdzie na DM bota, link wyślij po rozmowie.';
+    } catch (error) {
+      console.log('invitation opener DM failed', String(error));
+      note = ' Zagajenie w DM NIE poszło, napisz sam(a), link dopiero po rozmowie.';
+    }
+  }
   try {
-    await notifyNostr(env, contact, kind);
+    await notifyNostr(env, contact, kind, note);
   } catch (error) {
     console.log('invitation notification failed', String(error));
   }
@@ -168,7 +194,7 @@ export default {
       ).bind(crypto.randomUUID(), contact, kind, ipHash).run();
       const created = result.meta.changes > 0;
       if (created && nostrConfigured(env) && !env.TEST_DISABLE_NOTIFICATIONS) ctx.waitUntil(notify(env, contact, kind));
-      return json({ ok: true, already: !created }, created ? 201 : 200, origin);
+      return json({ ok: true, already: !created, kind }, created ? 201 : 200, origin);
     }
     return json({ ok: false, error: 'not found' }, 404, origin);
   },

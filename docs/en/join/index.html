@@ -117,7 +117,22 @@
     <button class="search__close" type="button" data-search-close>Close <kbd>Esc</kbd></button>
   </div>
 </div>
-
+<dialog class="invite invite-dlg" id="invite-dialog" aria-labelledby="invite-dlg-title">
+  <button class="invite-dlg__x" type="button" data-invite-close aria-label="Close">×</button>
+  <h2 id="invite-dlg-title">Join on Telegram</h2>
+  <p>The group is private. Give us an email or an npub and we will write back with the Telegram link. We do not publish it on the site. Most of the chat is in Polish; newcomers are welcome to ask in English.</p>
+  <form method="POST" action="https://dj-invitations.kolotom.workers.dev/subscribe" data-invite-form>
+  <label for="invite-dlg-contact">Email address or npub</label>
+  <input id="invite-dlg-contact" type="text" name="contact" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="254" placeholder="you@example.com or npub1…" data-invite-contact required>
+  <p class="invite__hint" data-invite-hint aria-live="polite"></p>
+  <label class="invite__consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that this contact is used only to reply about the invitation.</span></label>
+  <input type="hidden" name="lang" value="en">
+  <label class="invite__honeypot" aria-hidden="true">Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+  <button class="btn btn--primary" type="submit">Ask for an invitation</button>
+  <p class="invite__status" data-invite-status aria-live="polite"></p>
+</form>
+  <p class="note">We use your contact only to reply about the invitation.</p>
+</dialog>
 <script src="/assets/site.js?v=e8a5df5827" defer></script>
 <script data-goatcounter="https://dwadziesciajeden21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
