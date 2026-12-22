@@ -1,6 +1,10 @@
 # Handoff
 
-## 2026-12-21: Bitcoin.pl partner card + /projekty/bitcoin-pl/ (local, NOT deployed)
+## 2026-12-21: PUBLISHED (commit bce634e, live-checked): Bitcoin.pl + PSB partner pages, English version /en/, Katowice name fix
+
+- Pushed as one commit made by another session (it also holds the EN site and the invitation popup switched OFF, `INVITE_POPUP = False`; `signup-worker/` and `qa/` edits stay uncommitted). Live check: /projekty/ has `id="bitcoin-pl"`, /projekty/bitcoin-pl/ and /en/projects/bitcoin-pl/ serve the story, card image 200, llms.txt, search.json and sitemap list it, no `invite-dialog` on the live home page. QA: 10 PL gates PASS plus `qa_en.py` ALL PASS; the `invitation-popup` gate fails by design while the popup is off (it expects the dialog). The "local, NOT deployed" labels of the PSB and Bitcoin.pl entries below are stale: they are live.
+
+## 2026-12-21: Bitcoin.pl partner card (details)
 
 - Finding: bitcoin.pl was only in the library (`content/biblioteka.json`, type "portal") and in the Parliament article text; it had no card on /projekty/ (it was "added" to the library in an early round, never to friends). Added a friends entry `bitcoin-pl` after `psb` in `content/projekty.json` and `content/en/projekty.json` (status "portal · wiadomości" / "portal · news"), with card image `assets/projekty/bitcoin-pl.jpg` (their white header logo on their header colour #0a0a0a; raw in `source-archive/project-images/`).
 - Every claim comes from pages opened 2026-12-21: bitcoin.pl home, /kontakt (publisher Blockchain Press sp. z o.o., Kraków; editor-in-chief Paweł Bińkowski), /narzedzia, /rss-i-osadzanie, /standard-bitcoin-dla-poslow (Jacek Walewski, 07.01.2026, Prof. Krzysztof Piech quote). The card says openly that the portal covers the whole crypto market (it is not Bitcoin Only) and labels sponsored articles. Socials from their footer (X, Facebook, Instagram, LinkedIn, TikTok; Telegram left out). Facebook URL returned 400 to a script, not checked in a browser.
