@@ -1,0 +1,42 @@
+{
+ "_note": "City index. warszawa/krakow/poznan bodies come from the imported Ghost pages; wroclaw/katowice are new pages built only from verified links (old /mapa/ page via Wayback, @21BitcoinPolska posts, btcmap.org checked 2026-10-23).",
+ "cities": [
+  {
+   "slug": "warszawa",
+   "name": "Warsaw",
+   "line": "BitcoinWalk on Saturdays at 11:30, Bitcoin Café on Mondays at 18:00.",
+   "btcmap": "dwadzieścia-jeden-warszawa",
+   "slug_en": "warsaw"
+  },
+  {
+   "slug": "krakow",
+   "name": "Kraków",
+   "line": "Meetups at Techies and talks. Dates in the chat.",
+   "btcmap": null,
+   "slug_en": "krakow"
+  },
+  {
+   "slug": "poznan",
+   "name": "Poznań",
+   "line": "BitcoinWalks and a local community.",
+   "btcmap": "dwadzieścia-jeden-poznań",
+   "slug_en": "poznan"
+  },
+  {
+   "slug": "wroclaw",
+   "name": "Wrocław",
+   "line": "Meetup since 2023 and BitcoinWalk since December 2025.",
+   "btcmap": "dwadzieścia-jeden-wrocław",
+   "html": "<p>In Wrocław we first met on 12 January 2023 at Kawiarnia Literatka on the Market Square (Rynek). In December 2025, after a conversation on Spaces about being “the only bitcoiner in town”, a BitcoinWalk took place here.</p><h3>From the archive</h3><ul><li><a href=\"{B}/meetup-we-wroclawiu-12-i-2023/\">Meetup in Wrocław, 12 Jan 2023</a></li><li><a href=\"https://x.com/21BitcoinPolska/status/1998512892866605371\" rel=\"noopener\">BitcoinWalk in Wrocław, December 2025 (post on X)</a></li></ul><p>Want meetups in Wrocław to happen regularly? <a href=\"{B}/dolacz-do-nas/#invite\">Write to us</a>, we will help with promotion.</p>",
+   "slug_en": "wroclaw"
+  },
+  {
+   "slug": "katowice",
+   "name": "Katowice",
+   "line": "The Silesian community on BTC Map: Dwadzieścia Jeden Katowice.",
+   "btcmap": "dwadziścia-jedyn-katowice",
+   "html": "<p>In Silesia there is the community <strong>Dwadzieścia Jeden Katowice</strong> on BTC Map, which looks after the map of places that accept bitcoin in the region.</p><p>Do you organize meetups in Silesia? <a href=\"{B}/dolacz-do-nas/#invite\">Write to us</a> and we will add them here.</p>",
+   "slug_en": "katowice"
+  }
+ ]
+}

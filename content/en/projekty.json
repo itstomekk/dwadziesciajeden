@@ -1,0 +1,1342 @@
+{
+ "_note": "Projects run by the community or carried over from the old /projekty/ page (all old items kept). 'origin' says where the text comes from.",
+ "intro": "Projects and initiatives worth knowing, supporting or joining if you care about Bitcoin in Poland. Have a project of your own and want to build it with people from the community or under the Dwadzieścia Jeden banner? Write to us.",
+ "projects": [
+  {
+   "id": "standard-bitcoina",
+   "name": "The Bitcoin Standard in the Polish Parliament",
+   "status": "completed · 2025–2026",
+   "kind": "ours",
+   "image": "kronika/2026-01-08_2009269514953793771_2.jpg",
+   "image_alt": "Entrance to the submission desk of the Chancellery of the Sejm and Senate",
+   "text": "An education campaign: we raised funds in bitcoin for 560 copies of “The Bitcoin Standard” by Saifedean Ammous and an open letter to every member of parliament and senator. The books reached the Sejm and the Senate on 8 January 2026, and on 12 January the President of Poland received another copy.",
+   "links": [
+    {
+     "label": "About the campaign",
+     "internal": "/standard-bitcoina-w-polskim-parlamencie/"
+    },
+    {
+     "label": "Fundraiser on Geyser",
+     "url": "https://geyser.fund/project/bitcoinparliamentpl"
+    },
+    {
+     "label": "Campaign chronicle",
+     "internal": "/kronika/#standard-bitcoina"
+    }
+   ],
+   "origin": "old site + @21BitcoinPolska posts"
+  },
+  {
+   "id": "bitcoin-filmfest",
+   "name": "Bitcoin FilmFest",
+   "status": "every year in Warsaw",
+   "kind": "friends",
+   "image": "projekty/bitcoin-filmfest.jpg",
+   "text": "A film festival about Bitcoin, money and freedom, made by bitcoiners for bitcoiners. It grew out of Dwadzieścia Jeden: the first edition in 2023 was made of people and energy from our community. In 2024 we added it to the TwentyOne network portal as the first Polish event.",
+   "links": [
+    {
+     "label": "bitcoinfilmfest.com",
+     "url": "https://bitcoinfilmfest.com/"
+    }
+   ],
+   "origin": "@21BitcoinPolska posts 2023-02, 2024-04, 2025-04; owner request 2026-10-23; owner: BFF grew out of 21 (2026-10-23)",
+   "image_alt": "Graphic: Bitcoin FilmFest",
+   "match": [
+    "Bitcoin FilmFest",
+    "bitcoinfilmfest.com",
+    "BFF"
+   ],
+   "schema": "Event",
+   "story": [
+    "Bitcoin FilmFest is a film festival about Bitcoin and culture, with its main edition held in Warsaw. It is made by a small team, partners and friends of the project.",
+    "The programme includes film screenings, talks and workshops. The festival also keeps a catalogue of films and creators connected with Bitcoin.",
+    "The first edition of the festival in 2023 was born in our community, with volunteers and shared promotion. In 2024 we met around Bitcoin FilmFest at Kinoteka during the European Halving Party."
+   ],
+   "more_links": [
+    {
+     "label": "About the festival",
+     "url": "https://bitcoinfilmfest.com/about/"
+    },
+    {
+     "label": "Film catalogue",
+     "url": "https://bitcoinfilmfest.com/cinema/"
+    },
+    {
+     "label": "Report from the 2026 edition",
+     "url": "https://bitcoinfilmfest.com/26/"
+    },
+    {
+     "label": "Get involved",
+     "url": "https://bitcoinfilmfest.com/join/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/bitcoinfilmfest"
+    },
+    {
+     "kind": "nostr",
+     "url": "https://primal.net/p/npub1rjtrs7xqdvj3588r9njrexh2n750j7jdwx9qs543nutmdsj6ljaqpfmp8a",
+     "label": "Bitcoin FilmFest"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/bitcoin_filmfest"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://www.linkedin.com/company/bitcoin-filmfest",
+     "label": "Bitcoin FilmFest"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/itstomekk/bitcoinfilmfest-com",
+     "label": "website code"
+    }
+   ]
+  },
+  {
+   "id": "psb",
+   "name": "Polskie Stowarzyszenie Bitcoin",
+   "status": "association · since 2013",
+   "kind": "friends",
+   "image": "projekty/psb.jpg",
+   "text": "An association from Szczecin, founded in 2013. It brings together Bitcoin experts and users, educates, and speaks up on regulation in Poland. It donated 1 million satoshis to our campaign in Parliament and supported Bitcoin FilmFest 2026.",
+   "links": [
+    {
+     "label": "bitcoin.org.pl",
+     "url": "https://bitcoin.org.pl/"
+    }
+   ],
+   "origin": "inicjatywy (organizacje), moved to partner card 2026-12-20",
+   "image_alt": "Logo: Polskie Stowarzyszenie Bitcoin, since 2013",
+   "match": [
+    "Polskie Stowarzyszenie Bitcoin",
+    "bitcoin.org.pl"
+   ],
+   "name_with": "Polskie Stowarzyszenie Bitcoin",
+   "story": [
+    "Polskie Stowarzyszenie Bitcoin (PSB, the Polish Bitcoin Association) was founded on 6 June 2013 and entered in the National Court Register on 17 October 2013. Its seat is in Szczecin. They describe themselves as bringing together Bitcoin experts and users, educating, connecting the community and speaking up on regulation in Poland.",
+    "According to the association’s website, its president of the board and founder is Filip Pawczyński. PSB runs the education project Anatomia Bitcoina, and on regulation it represents the community before tax authorities and regulators. In December 2025 its president took part in a session of the Sejm’s Parliamentary Group Simple Taxes on crypto-asset regulation.",
+    "In autumn 2025 PSB, together with us, encouraged people to support the fundraiser “The Bitcoin Standard in the Polish Parliament”. It raised 4,020,315 satoshis from 80 donors, and on 8 January 2026 560 copies of the book with an open letter reached the Sejm and the Senate. The association itself donated 1 million satoshis to the campaign. It also supported Bitcoin FilmFest 2026.",
+    "Any person or company can join the association: you submit a declaration online, the board reviews it, and the membership fee is paid only in bitcoin over Lightning (according to the website, in December 2026: 100,000 sats a year for a person and 1,000,000 sats for a company)."
+   ],
+   "more_links": [
+    {
+     "label": "How to join",
+     "url": "https://bitcoin.org.pl/dolacz/"
+    },
+    {
+     "label": "Anatomia Bitcoina",
+     "url": "https://bitcoin.edu.pl/"
+    },
+    {
+     "label": "The Bitcoin Standard fundraiser on the PSB website",
+     "url": "https://bitcoin.org.pl/aktualnosci/zbiorka-standard-bitcoina-dla-parlamentu-2025/"
+    },
+    {
+     "label": "Board",
+     "url": "https://bitcoin.org.pl/o-nas/zarzad/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/Bitcoin_org_pl"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/PolskieStowarzyszenieBitcoin"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://www.linkedin.com/company/polskie-stowarzyszenie-bitcoin/",
+     "label": "Polskie Stowarzyszenie Bitcoin"
+    }
+   ]
+  },
+  {
+   "id": "bitcoin-pl",
+   "name": "Bitcoin.pl",
+   "status": "portal · news",
+   "kind": "friends",
+   "image": "projekty/bitcoin-pl.jpg",
+   "image_alt": "Logo: Bitcoin.pl",
+   "text": "A Polish news and guides site about Bitcoin and crypto: daily news, the BTC price in zloty, tools and a map of bitcoin ATMs. In January 2026 it covered our “Bitcoin Standard” campaign for MPs and senators. It writes about the whole crypto market, not only Bitcoin.",
+   "links": [
+    {
+     "label": "bitcoin.pl",
+     "url": "https://bitcoin.pl/"
+    },
+    {
+     "label": "Article on the “Bitcoin Standard” campaign (in Polish)",
+     "url": "https://bitcoin.pl/standard-bitcoin-dla-poslow"
+    }
+   ],
+   "origin": "owner request 2026-12-21 (add bitcoin.pl to partners); previously only in content/biblioteka.json as a portal; bitcoin.pl home, /kontakt (redakcja, Blockchain Press sp. z o.o., Kraków), /narzedzia, /rss-i-osadzanie, /standard-bitcoin-dla-poslow opened 2026-12-21; image = logo-white.webp from the site header on its own header colour #0a0a0a (raw in source-archive/project-images/)",
+   "match": [
+    "Bitcoin.pl",
+    "bitcoin.pl"
+   ],
+   "name_with": "Bitcoin.pl",
+   "story": [
+    "Bitcoin.pl is a Polish news site about Bitcoin and crypto. It is published by Blockchain Press sp. z o.o. of Kraków, and the editor-in-chief is Paweł Bińkowski. The site publishes daily news and beginner guides, shows the BTC price in zloty and runs a ranking of exchanges that hold a MiCA licence.",
+    "Besides articles it offers tools: charts of the bitcoin price in gold, in average salaries and in square metres of flat (from NBP and GUS data), a mining profitability calculator, a map of exchange offices and bitcoin ATMs in Poland, and RSS feeds. It writes about the whole crypto market, not only Bitcoin, and labels some of its texts as sponsored articles.",
+    "In January 2026 editor Jacek Walewski covered our campaign: “The Bitcoin Standard” for MPs and senators, with a comment from Prof. Krzysztof Piech, who took part in it."
+   ],
+   "more_links": [
+    {
+     "label": "Tools and calculators",
+     "url": "https://bitcoin.pl/narzedzia"
+    },
+    {
+     "label": "Ranking of crypto exchanges",
+     "url": "https://bitcoin.pl/ranking-gield-kryptowalut"
+    },
+    {
+     "label": "Map of crypto exchange offices",
+     "url": "https://bitcoin.pl/mapa-kantorow-stacjonarnych"
+    },
+    {
+     "label": "Contact and editorial team",
+     "url": "https://bitcoin.pl/kontakt"
+    },
+    {
+     "label": "Our campaign in Parliament",
+     "internal": "/bitcoin-w-parlamencie/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/Bitcoin_Polska"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/bitcoinpl",
+     "label": "bitcoinpl"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/bitcoin_pl_official/"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://pl.linkedin.com/company/bitcoin-pl",
+     "label": "Bitcoin.pl"
+    },
+    {
+     "kind": "tiktok",
+     "url": "https://www.tiktok.com/@bitcoin_pl"
+    }
+   ]
+  },
+  {
+   "id": "btcmap",
+   "name": "BTC Map Polska",
+   "status": "ongoing",
+   "kind": "ours",
+   "image": "projekty/btcmap.jpg",
+   "text": "We make sure the world map of places where you can pay with bitcoin is up to date in Poland too. Anyone can add a new place or confirm an existing one.",
+   "links": [
+    {
+     "label": "Map on our website",
+     "internal": "/bitcoinowa-mapa-polski/"
+    },
+    {
+     "label": "Community on btcmap.org",
+     "url": "https://btcmap.org/community/dwadzie%C5%9Bcia-jeden"
+    }
+   ],
+   "origin": "old /projekty/",
+   "image_alt": "Graphic: BTC Map Polska"
+  },
+  {
+   "id": "wosp",
+   "name": "Sats for WOŚP",
+   "status": "completed · 2024",
+   "kind": "ours",
+   "image": "projekty/wosp.jpg",
+   "text": "A bitcoin fundraiser for the 32nd Finale of the Great Orchestra of Christmas Charity (WOŚP), aimed at bitcoiners abroad. Donors received a badge on Nostr.",
+   "links": [
+    {
+     "label": "Post about the fundraiser",
+     "internal": "/zbieramy-satki-na-wosp/"
+    },
+    {
+     "label": "Fundraiser on Geyser",
+     "url": "https://geyser.fund/project/greatorchestraofchristmascharity"
+    }
+   ],
+   "origin": "old post (Wayback)",
+   "image_alt": "Graphic: Sats for WOŚP"
+  },
+  {
+   "id": "meetupy",
+   "name": "Meetups and BitcoinWalks",
+   "status": "ongoing",
+   "kind": "ours",
+   "image": "kronika/2025-04-10_1910357810484851033_0.jpg",
+   "image_alt": "Poster of a meetup at BarBazaar",
+   "text": "Meetings in Warsaw, Kraków, Poznań and Wrocław. Want to organize a meetup in your city? We will help with promotion through local groups, Nostr and X.",
+   "links": [
+    {
+     "label": "Cities",
+     "internal": "/bitcoinowa-mapa-polski/#miasta"
+    }
+   ],
+   "origin": "old /projekty/ + /miasta/"
+  },
+  {
+   "id": "bitcoin-in-polish",
+   "name": "Bitcoin In Polish",
+   "status": "archive",
+   "kind": "ours",
+   "image": "projekty/bitcoin-in-polish.jpg",
+   "text": "An initiative by Mato (archiwumbitcoina.pl), JesterHodl (jesterhodl.com) and JoannyXLang: translating valuable tools and articles so that they are ready in Polish when the time comes.",
+   "links": [
+    {
+     "label": "Fundraiser on Geyser",
+     "url": "https://geyser.fund/project/bitcoininpolish"
+    }
+   ],
+   "origin": "old /projekty/",
+   "image_alt": "Graphic: Bitcoin In Polish"
+  },
+  {
+   "id": "nostr-relay",
+   "name": "Nostr Relay",
+   "status": "experiment",
+   "kind": "ours",
+   "image": "projekty/nostr-relay.jpg",
+   "text": "JesterHodl set up an experimental Nostr relay for the community.",
+   "links": [
+    {
+     "label": "wss://relay.dwadziesciajeden.pl",
+     "url": "wss://relay.dwadziesciajeden.pl/"
+    }
+   ],
+   "origin": "old /projekty/",
+   "image_alt": "Graphic: Nostr Relay"
+  },
+  {
+   "id": "satsback",
+   "name": "Satsback.com",
+   "status": "partner",
+   "kind": "friends",
+   "image": "projekty/satsback.jpg",
+   "text": "Cashback in bitcoin for online shopping: over 10,000 stores worldwide, including the Polish Allegro, Pyszne.pl, Empik, Carrefour and MediaMarkt. Payouts go through Lightning. Satsback also supported the Bitcoin Standard campaign. The link below is an affiliate link.",
+   "links": [
+    {
+     "label": "satsback.com (affiliate link)",
+     "url": "https://satsback.com/register/dlorDWND5JPeV7pw"
+    }
+   ],
+   "origin": "old /projekty/",
+   "image_alt": "Graphic: Satsback.com",
+   "match": [
+    "Satsback"
+   ],
+   "story": [
+    "Satsback.com is a service that returns part of what you spend on online shopping in bitcoin. The Satsback team describes it as a service that has been running since 2020.",
+    "Before buying, the user goes to the store through the service, and after the refund is approved can receive sats over Lightning. Satsback also offers a store catalogue and a browser extension that reminds you about available refunds.",
+    "In November 2025 Satsback was among the first donors of our Bitcoin Standard in Parliament campaign. Together we raised bitcoin for books for members of parliament and senators."
+   ],
+   "more_links": [
+    {
+     "label": "Store catalogue",
+     "url": "https://satsback.com/stores"
+    },
+    {
+     "label": "Satsback blog",
+     "url": "https://satsback.com/blog"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/Satsback"
+    },
+    {
+     "kind": "nostr",
+     "url": "https://njump.me/hello@satsback.com",
+     "label": "hello@satsback.com"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/satsback_com"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://www.linkedin.com/company/satsback",
+     "label": "Satsback"
+    }
+   ]
+  },
+  {
+   "id": "djp",
+   "name": "DJP law firm: Bitcoin desk",
+   "status": "our friend · Bitcoin lawyer",
+   "kind": "friends",
+   "image": "projekty/djp.jpg",
+   "text": "A Warsaw law firm led by Gracjan Pietras accepts bitcoin payments and created the Bitcoin desk, a team of bitcoiner lawyers. In December 2024 it added BTC to the firm’s reserves.",
+   "links": [
+    {
+     "label": "djp.pl",
+     "url": "https://djp.pl/"
+    },
+    {
+     "label": "Our post from 2023",
+     "url": "https://x.com/21BitcoinPolska/status/1669080872329379840"
+    }
+   ],
+   "origin": "old /projekty/ + post 2024-12-03",
+   "image_alt": "Graphic: DJP law firm: Bitcoin desk",
+   "match": [
+    "DJP",
+    "djp.pl"
+   ],
+   "story": [
+    "DJP is a Warsaw firm of advocates and legal advisers. Its Bitcoin Desk is co-created by Gracjan Pietras, Marcin Liszka and Jarosław Jerszyński.",
+    "The team advises companies operating in the Bitcoin market, including on regulation, contracts and taxes. It also helps with introducing bitcoin payments, and the firm itself accepts bitcoin payments.",
+    "In December 2024 we noted in our chronicle that bitcoin had joined the firm’s reserves. Earlier, DJP had started accepting bitcoin payments and created Bitcoin Desk."
+   ],
+   "more_links": [
+    {
+     "label": "Bitcoin Desk",
+     "url": "https://djp.pl/obszary/bitcoin-desk/"
+    },
+    {
+     "label": "The firm’s team",
+     "url": "https://djp.pl/zespol/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "nostr",
+     "url": "https://njump.me/npub1pmkfhz7rxtze0qrveggx2gz32s4hgynjxhx6fuc6rks4xkp6mkgsrqdckt",
+     "label": "djplegal"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://www.linkedin.com/company/doktor-jerszynski-pietras-djp",
+     "label": "DJP"
+    }
+   ]
+  },
+  {
+   "id": "bitblik",
+   "name": "bitblik",
+   "status": "app, open source",
+   "kind": "friends",
+   "image": "projekty/bitblik.jpg",
+   "text": "A bridge between bitcoin and BLIK. You pay with bitcoin at Żabka, on Allegro or at an ATM, or you sell BLIK codes for sats. Peer-to-peer, no KYC, with funds locked in a Lightning hold invoice rather than held by an intermediary. Install through Zapstore, APK or AltStore.",
+   "links": [
+    {
+     "label": "bitblik.app",
+     "url": "https://bitblik.app/"
+    },
+    {
+     "label": "Source code",
+     "url": "https://gitworkshop.dev/bitblik.app/relay.ngit.dev/bitblik"
+    }
+   ],
+   "origin": "owner request 2026-10-23; bitblik.app",
+   "image_alt": "Graphic: bitblik",
+   "story": [
+    "bitblik is an open source app that connects bitcoin holders with people who use BLIK. The project makes its source code available for inspection.",
+    "Users can exchange BLIK codes for bitcoin or use bitcoin to pay with BLIK. Settlement uses Lightning and a hold invoice, which locks the funds for the duration of the transaction. The app can be downloaded through Zapstore or from the releases page on GitHub."
+   ],
+   "more_links": [
+    {
+     "label": "BitBlik on Zapstore",
+     "url": "https://zapstore.dev/apps/app.bitblik"
+    },
+    {
+     "label": "App releases",
+     "url": "https://github.com/bit-blik/bitblik/releases"
+    },
+    {
+     "label": "Browser version, experimental",
+     "url": "https://app.bitblik.app/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "nostr",
+     "url": "https://njump.me/npub1k3g092rlzvn7nftz3jte9pkx63zp705nh78r6hjpjm55fjg7r2cqx8stj3",
+     "label": "BitBlik"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/bit-blik/bitblik",
+     "label": "bit-blik/bitblik"
+    }
+   ]
+  },
+  {
+   "id": "bitcoinwalk",
+   "name": "BitcoinWalk",
+   "status": "partner",
+   "kind": "friends",
+   "image": "projekty/bitcoinwalk.jpg",
+   "image_alt": "BitcoinWalk logo",
+   "text": "Weekly in-person walks for bitcoiners around the world. The accompanying Walkie Talkie app helps you find a walk near you, join a local group and stay in touch between meetings over Nostr. In Warsaw we walk together on Saturdays.",
+   "links": [
+    {
+     "label": "bitcoinwalk.org",
+     "url": "https://bitcoinwalk.org/"
+    },
+    {
+     "label": "Walkie Talkie app",
+     "url": "https://bitcoinwalk.org/app"
+    }
+   ],
+   "origin": "owner request 2026-11-03; bitcoinwalk.org + bitcoinwalk.org/app",
+   "match": [
+    "BitcoinWalk",
+    "BitcoinWalki",
+    "bitcoinwalk.org"
+   ],
+   "story": [
+    "BitcoinWalk helps organize local walks for people interested in Bitcoin. It is a chance to meet other bitcoiners and talk in the fresh air.",
+    "On the website you can find a walk or submit your own. The Walkie Talkie app shows local walks and groups, and you do not need to give a phone number to use it.",
+    "In July 2024 a BitcoinWalk took place in Poznań, led by Maciej Sołtysiak. In May 2025 a Warsaw walk started alongside Bitcoin FilmFest, and from June the meetings were held every Saturday in the Saxon Garden (Ogród Saski)."
+   ],
+   "more_links": [
+    {
+     "label": "Organize a walk",
+     "url": "https://bitcoinwalk.org/start"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/BitcoinWalkOrg"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/BitcoinWalk/walkie-talkie",
+     "label": "BitcoinWalk/walkie-talkie"
+    }
+   ]
+  },
+  {
+   "id": "cryptosteel",
+   "name": "Cryptosteel",
+   "status": "partner",
+   "kind": "friends",
+   "image": "projekty/cryptosteel.jpg",
+   "text": "Steel capsules and cassettes for a recovery phrase, resistant to fire, water and time. Cryptosteel was one of the first donors of the Bitcoin Standard in Parliament campaign.",
+   "links": [
+    {
+     "label": "cryptosteel.com",
+     "url": "https://cryptosteel.com/"
+    }
+   ],
+   "origin": "owner request 2026-10-23; post 2025-11-01",
+   "image_alt": "Graphic: Cryptosteel",
+   "match": [
+    "Cryptosteel"
+   ],
+   "story": [
+    "Cryptosteel makes steel carriers for storing a backup of a recovery phrase. Behind the brand is the company Sword Ltd, and its products are made in the European Union.",
+    "The range includes Capsule, Cassette and the Seed12 and Seed24 models, among others. The user assembles the record from the included steel characters, without saving it on a device connected to a network.",
+    "In November 2025 Cryptosteel was among the first donors of our Bitcoin Standard in Parliament campaign. The fundraiser for books for members of parliament and senators was held in bitcoin."
+   ],
+   "more_links": [
+    {
+     "label": "Cryptosteel shop",
+     "url": "https://cryptosteel.com/shop/"
+    },
+    {
+     "label": "How the products work",
+     "url": "https://cryptosteel.com/how-it-works/"
+    },
+    {
+     "label": "Cryptosteel story",
+     "url": "https://cryptosteel.com/our-story"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/cryptosteel"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/cryptosteel"
+    },
+    {
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@Cryptosteel",
+     "label": "@Cryptosteel"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/cryptosteel"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/cryptosteel",
+     "label": "cryptosteel"
+    }
+   ]
+  },
+  {
+   "id": "deltabadger",
+   "name": "Deltabadger",
+   "status": "friend",
+   "kind": "friends",
+   "image": "projekty/deltabadger.jpg",
+   "image_alt": "Graphic: Deltabadger",
+   "text": "A Polish tool for automatic, regular buying of bitcoin (DCA) on an exchange of your choice.",
+   "links": [
+    {
+     "label": "deltabadger.com",
+     "url": "https://deltabadger.com/"
+    }
+   ],
+   "origin": "owner request 2026-10-23; og:image deltabadger.com",
+   "story": [
+    "Deltabadger is a tool for automated investing. The project makes its source code available and lets you run the program on your own server.",
+    "With it you can set up regular bitcoin purchases on a supported exchange. The program connects to an exchange account using API keys."
+   ],
+   "more_links": [
+    {
+     "label": "Source code on GitHub",
+     "url": "https://github.com/deltabadger/deltabadger"
+    },
+    {
+     "label": "Website in Polish",
+     "url": "https://deltabadger.com/pl"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/deltabadgerapp"
+    }
+   ]
+  },
+  {
+   "id": "bitomat-com",
+   "name": "Bitomat.com",
+   "status": "friend",
+   "kind": "friends",
+   "image": "projekty/bitomat-com.jpg",
+   "image_alt": "Bitomat.com logo",
+   "text": "A map of bitcoin ATMs and guides that help you find a machine and check the exchange terms. The transactions themselves, and any verification, are handled by the operators of the individual machines.",
+   "links": [
+    {
+     "label": "bitomat.com",
+     "url": "https://www.bitomat.com/"
+    }
+   ],
+   "origin": "owner request 2026-10-30; bitomat.com operator explanation and logo",
+   "match": [
+    "Bitomat"
+   ],
+   "story": [
+    "Bitomat.com helps you find and compare bitcoin ATMs. The site collects information about machines in Poland and other countries.",
+    "On the map you can choose a country and check the locations of machines. The site also gives information about rates, fees and opening hours. Prices and handling of transactions are provided by the operator of the chosen machine."
+   ],
+   "more_links": [
+    {
+     "label": "ATM map",
+     "url": "https://www.bitomat.com/map"
+    },
+    {
+     "label": "Locations worldwide",
+     "url": "https://www.bitomat.com/mapa/bitcoin-atms-world"
+    },
+    {
+     "label": "Social channels",
+     "url": "https://linktr.ee/bitomatcom"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/BitomatCom"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/bitomat_official"
+    },
+    {
+     "kind": "youtube",
+     "url": "https://www.youtube.com/channel/UCkEvjeyN-QgI6Qpysww8VuA",
+     "label": "Bitomat.com"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/bitomat.official"
+    },
+    {
+     "kind": "tiktok",
+     "url": "https://www.tiktok.com/@bitomat.tv"
+    }
+   ]
+  },
+  {
+   "id": "bitcoin-district",
+   "name": "Bitcoin District",
+   "status": "Próspera, Roatán",
+   "kind": "friends",
+   "image": "projekty/bitcoin-district.jpg",
+   "text": "A Bitcoin district in Próspera on the island of Roatán in Honduras: a place to live, work and build on the Bitcoin standard.",
+   "links": [
+    {
+     "label": "thebitcoindistrict.com",
+     "url": "https://thebitcoindistrict.com/"
+    }
+   ],
+   "origin": "owner request 2026-10-23",
+   "image_alt": "Graphic: Bitcoin District",
+   "match": [
+    "Bitcoin District",
+    "thebitcoindistrict.com"
+   ],
+   "story": [
+    "Bitcoin District is a community being built in Próspera on the island of Roatán in Honduras. The project grew out of meetings and initiatives of people who wanted to develop life and business based on Bitcoin there.",
+    "The team organizes meetups, workshops and trips for the community. It also runs Bitcoin Workaway, a program in which participants help with local projects in exchange for accommodation."
+   ],
+   "more_links": [
+    {
+     "label": "About the project and news",
+     "url": "https://thebitcoindistrict.com/infopage"
+    },
+    {
+     "label": "Events",
+     "url": "https://thebitcoindistrict.com/events"
+    },
+    {
+     "label": "Bitcoin Workaway",
+     "url": "https://thebitcoindistrict.com/bitcoin-workaway"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/bitcoinprospera"
+    },
+    {
+     "kind": "nostr",
+     "url": "https://primal.net/p/npub1r7dky4udgx664qf2rrnvpp65sp2ruq9dv9pt0pwnvlvar53ajawstht8k3",
+     "label": "Bitcoin District Prospera"
+    }
+   ]
+  },
+  {
+   "id": "cyfrowa-ekonomia",
+   "name": "Cyfrowa Ekonomia",
+   "status": "partner",
+   "kind": "friends",
+   "image": "projekty/cyfrowa-ekonomia.jpg",
+   "image_alt": "Cyfrowa Ekonomia logo",
+   "text": "A Polish news portal that has written about Bitcoin, regulation and the history of money since 2013. It works with Polskie Stowarzyszenie Bitcoin and Quark, and covered “The Bitcoin Standard” for members of parliament and senators, as well as Bitcoin FilmFest.",
+   "links": [
+    {
+     "label": "cyfrowaekonomia.pl",
+     "url": "https://cyfrowaekonomia.pl/"
+    }
+   ],
+   "origin": "owner request 2026-10-26; cyfrowaekonomia.pl home page (about, partners, video section) 2026-10-26; logo = site SVG on dark bg",
+   "match": [
+    "Cyfrowa Ekonomia",
+    "cyfrowaekonomia.pl"
+   ],
+   "story": [
+    "Cyfrowa Ekonomia is a Polish-language news portal that writes about Bitcoin, among other topics. The site says it has been publishing since 2013.",
+    "The editorial team offers an archive of publications and materials on regulation. The site also has a series on the history of money, including a text by Jacek Walewski on old views of money and inflation."
+   ],
+   "more_links": [
+    {
+     "label": "Publication archive",
+     "url": "https://cyfrowaekonomia.pl/archiwum/"
+    },
+    {
+     "label": "History of money",
+     "url": "https://cyfrowaekonomia.pl/historia-pieniadza-cz-3-sredniowieczne-myslenie/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/cyfrowaekonomia"
+    },
+    {
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@cyfrowaekonomia",
+     "label": "@cyfrowaekonomia"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/cyfrowaekonomia"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/CyfrowaEkonomia"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://www.linkedin.com/company/cyfrowaekonomia",
+     "label": "Cyfrowa Ekonomia"
+    }
+   ]
+  },
+  {
+   "id": "alby",
+   "name": "Alby",
+   "status": "friend",
+   "kind": "friends",
+   "image": "projekty/alby.jpg",
+   "image_alt": "Graphic: Alby",
+   "text": "A wallet and tools for paying with bitcoin over Lightning in the browser and in apps, also in a self-hosted version (Alby Hub). Quite a few Poles work on the team.",
+   "links": [
+    {
+     "label": "getalby.com",
+     "url": "https://getalby.com/"
+    }
+   ],
+   "origin": "owner request 2026-10-23; og:image getalby.com",
+   "match": [
+    "Alby",
+    "getalby.com"
+   ],
+   "story": [
+    "Alby makes wallets and tools for bitcoin payments over Lightning. One of the team’s products is Alby Hub, a wallet that lets the user hold their own keys.",
+    "Alby Hub can be run on a computer, on your own server or in the cloud. The Alby extension connects the wallet to the browser, and the Alby Go app is for mobile payments."
+   ],
+   "more_links": [
+    {
+     "label": "Alby Hub",
+     "url": "https://getalby.com/alby-hub"
+    },
+    {
+     "label": "Browser extension",
+     "url": "https://getalby.com/alby-extension"
+    },
+    {
+     "label": "Alby Hub guide",
+     "url": "https://guides.getalby.com/user-guide/alby-hub"
+    },
+    {
+     "label": "Project code on GitHub",
+     "url": "https://github.com/getAlby"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/getAlby"
+    },
+    {
+     "kind": "nostr",
+     "url": "https://primal.net/p/nprofile1qqsyv47lazt9h6ycp2fsw270khje5egjgsrdkrupjg27u796g7f5k0s8jq7y6",
+     "label": "Alby"
+    },
+    {
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@getalbycom",
+     "label": "@getalbycom"
+    }
+   ]
+  },
+  {
+   "id": "zencharts",
+   "name": "zencharts",
+   "status": "new · 2026",
+   "kind": "friends",
+   "image": "projekty/zencharts.jpg",
+   "image_alt": "Graphic: zencharts",
+   "text": "A single BTC chart and nothing more: no ads, news or noise, in a terminal style. Made by someone from our community in October 2026. Have an idea how to develop it? Write in the chat.",
+   "links": [
+    {
+     "label": "zencharts.vercel.app",
+     "url": "https://zencharts.vercel.app/"
+    }
+   ],
+   "origin": "Telegram dwadziesciajeden 2026-10-25 (author post, no name); owner pick 2026-10-26; image = own text card (chart data does not load on Tomek's network)",
+   "story": [
+    "zencharts is a browser chart of the bitcoin price. The page puts the chart at the center and has a minimal look.",
+    "You can choose an interval from 15 minutes to a week. There is also a configuration console, opened with a button in the corner of the page."
+   ]
+  },
+  {
+   "id": "cashu-redeem",
+   "name": "Cashu Redeem",
+   "status": "open source",
+   "kind": "friends",
+   "image": "projekty/cashu-redeem.jpg",
+   "image_alt": "Screenshot: Cashu Redeem",
+   "text": "A simple page for exchanging Cashu tokens, which are private digital cash based on bitcoin, for sats over a Lightning Address or LNURL. Written from scratch by someone from our community, now in the official Cashu repository.",
+   "links": [
+    {
+     "label": "redeem.cashu.me",
+     "url": "https://redeem.cashu.me/"
+    },
+    {
+     "label": "Code on GitHub",
+     "url": "https://github.com/cashubtc/cashu-redeem"
+    }
+   ],
+   "origin": "Telegram dwadziesciajeden 2025-02-06 (author post); owner pick 2026-10-26; screenshot",
+   "match": [
+    "Cashu Redeem",
+    "redeem.cashu.me"
+   ],
+   "story": [
+    "Cashu Redeem is a web app for exchanging Cashu tokens for funds in a Lightning wallet. Its open source code is in the Cashu organization’s repository on GitHub.",
+    "In the app you can paste a token and enter a Lightning Address or LNURL. The repository authors warn that the project may contain bugs that lead to loss of funds."
+   ],
+   "more_links": [
+    {
+     "label": "Cashu protocol",
+     "url": "https://cashu.space/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/CashuBTC",
+     "label": "@CashuBTC (Cashu protocol)"
+    },
+    {
+     "kind": "github",
+     "url": "https://github.com/cashubtc",
+     "label": "cashubtc"
+    }
+   ]
+  },
+  {
+   "id": "bitcoin-meetups-portal",
+   "name": "Bitcoin Meetups",
+   "status": "meetup portal",
+   "kind": "friends",
+   "image": "projekty/portal-meetups.jpg",
+   "image_alt": "Graphic: Bitcoin Meetups portal",
+   "text": "A directory of Bitcoin meetups: find a meetup near you. The portal is run by friends from the German Einundzwanzig network, and the Polish version has been running under our domain since December 2025.",
+   "links": [
+    {
+     "label": "portal.dwadziesciajeden.pl",
+     "url": "https://portal.dwadziesciajeden.pl/"
+    },
+    {
+     "label": "Einundzwanzig",
+     "url": "https://einundzwanzig.space/"
+    }
+   ],
+   "origin": "Telegram dwadziesciajeden 2025-12-02; owner pick 2026-10-26; og:image of the portal",
+   "match": [
+    "portal.dwadziesciajeden.pl",
+    "portalu Einundzwanzig",
+    "portal Einundzwanzig",
+    "Portal meetupów"
+   ],
+   "story": [
+    "Bitcoin Meetups is a portal with a directory of Bitcoin meetings. It is connected to the German-language Einundzwanzig community, which links to it from its meetup list.",
+    "You can browse meetups there and check event dates. The portal also offers a map view and the option to subscribe to a calendar.",
+    "In April 2024 we added Dwadzieścia Jeden to the Einundzwanzig portal, and Bitcoin FilmFest became the first Polish event there. Since December 2025 the meetup portal has been running in Polish under our domain."
+   ],
+   "more_links": [
+    {
+     "label": "Einundzwanzig portal",
+     "url": "https://portal.einundzwanzig.space/de/meetups"
+    },
+    {
+     "label": "Portal code on GitHub",
+     "url": "https://github.com/HolgerHatGarKeineNode/einundzwanzig-portal"
+    },
+    {
+     "label": "Einundzwanzig meetup list",
+     "url": "https://einundzwanzig.space/meetups"
+    }
+   ]
+  },
+  {
+   "id": "npub-pl",
+   "name": "npub.pl",
+   "status": "Nostr",
+   "kind": "friends",
+   "image": "projekty/npub-pl.jpg",
+   "image_alt": "Screenshot: npub.pl",
+   "text": "A free NIP-05 address on the npub.pl domain for your Nostr account: a readable identifier instead of a long key. Optionally, a Lightning address as well. A Polish project.",
+   "links": [
+    {
+     "label": "npub.pl",
+     "url": "https://npub.pl/"
+    }
+   ],
+   "origin": "Telegram dwadziesciajeden 2025-12-01; owner pick 2026-10-26; screenshot",
+   "story": [
+    "npub.pl is a service offering a free NIP-05 address for a Nostr account. The address uses the npub.pl domain.",
+    "On the site you can start registering such an address. The form also has an option to set a Lightning address."
+   ]
+  },
+  {
+   "id": "nostr-com-pl",
+   "name": "nostr.com.pl",
+   "status": "education",
+   "kind": "friends",
+   "image": "projekty/nostr-com-pl.jpg",
+   "image_alt": "Screenshot: nostr.com.pl",
+   "text": "A Polish introduction to Nostr: what the protocol is, what clients and relays there are, and how zaps work, that is, tips in sats.",
+   "links": [
+    {
+     "label": "nostr.com.pl",
+     "url": "https://nostr.com.pl/"
+    }
+   ],
+   "origin": "Telegram dwadziesciajeden 2025-12-01; owner pick 2026-10-26; screenshot",
+   "story": [
+    "nostr.com.pl is a Polish-language site introducing the Nostr protocol. It explains that Nostr is a protocol, not a single app.",
+    "Here you will find descriptions of clients and relays, and examples of apps. A separate section explains what zaps are, that is, tips sent over Lightning."
+   ],
+   "more_links": [
+    {
+     "label": "Protocol basics",
+     "url": "https://nostr.com.pl/start.html"
+    },
+    {
+     "label": "Nostr clients",
+     "url": "https://nostr.com.pl/klienci/aplikacje.html"
+    },
+    {
+     "label": "Relays",
+     "url": "https://nostr.com.pl/klienci/transmitery.html"
+    },
+    {
+     "label": "Zaps",
+     "url": "https://nostr.com.pl/zaps/zapy.html"
+    }
+   ]
+  },
+  {
+   "id": "carl-menger-film",
+   "name": "Carl Menger. Notatki na marginesie",
+   "status": "film · 2023",
+   "kind": "friends",
+   "image": "projekty/carlmenger.jpg",
+   "image_alt": "Graphic of the film about Carl Menger, Mises Institute",
+   "text": "A feature-length documentary by the Mises Institute about Carl Menger, the father of the Austrian school, who was born in Nowy Sącz. We recommended the fundraiser for the film in the group in 2022, and Bitcoin FilmFest 2024 showed the English premiere. The whole film is free on YouTube.",
+   "links": [
+    {
+     "label": "Film on YouTube",
+     "url": "https://www.youtube.com/watch?v=QKI52d8PSCo"
+    },
+    {
+     "label": "carlmenger.pl",
+     "url": "https://carlmenger.pl/"
+    }
+   ],
+   "origin": "yellowpilled 2022-02/04 crowdfunding links; mises.pl premiere notes; BFF 2024 archive; owner pick 2026-10-26; og:image carlmenger.pl",
+   "match": [
+    "Carl Menger",
+    "carlmenger.pl"
+   ],
+   "schema": "Movie",
+   "story": [
+    "“Carl Menger. Notatki na marginesie” (Notes in the Margin) is a documentary about the founder of the Austrian school of economics. The film was made on the initiative of the Mises Institute and the Austrian school community.",
+    "The story combines Menger’s life with a conversation about his ideas and their meaning today. Filming took place in Austria, Czechia, Poland and France, and the film was shown at Bitcoin FilmFest 2024, among other places."
+   ],
+   "social": [
+    {
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@MisesInstitutePL",
+     "label": "Mises Institute"
+    }
+   ]
+  },
+  {
+   "id": "nostrwall",
+   "name": "Nostr Social Wall",
+   "status": "Nostr · 2023",
+   "kind": "friends",
+   "image": "projekty/nostrwall.jpg",
+   "image_alt": "Screenshot: Nostr Social Wall",
+   "text": "A wall of Nostr posts for the screen at a conference or meetup. You set the event’s keywords, and public notes with those words, including photos and short videos, appear on the projector. A small project by someone from our community, since 2023.",
+   "links": [
+    {
+     "label": "nostrwall.com",
+     "url": "https://nostrwall.com/"
+    }
+   ],
+   "origin": "Telegram dwadziesciajeden 2023-03-23 (author post, no name; also makers.bolt.fun/project/nostrwall); site text checked 2026-10-26; owner pick 2026-10-26; screenshot",
+   "match": [
+    "nostrwall",
+    "Nostr Social Wall"
+   ],
+   "story": [
+    "Nostr Social Wall is a small app for showing public Nostr posts on a screen. It is meant, among other things, for displaying content on a projector.",
+    "The operator chooses words and phrases, and can also filter posts by language and type of content. The wall can display text posts as well as posts with photos and videos."
+   ],
+   "more_links": [
+    {
+     "label": "Open the post wall",
+     "url": "https://nostrwall.com/wall"
+    }
+   ]
+  },
+  {
+   "id": "freedom-publishing",
+   "name": "Freedom Publishing",
+   "status": "partner",
+   "kind": "friends",
+   "image": "projekty/freedom-publishing.jpg",
+   "image_alt": "Freedom Publishing logo",
+   "text": "A Polish publisher from Wrocław that publishes books on freedom, economics and business, including Bitcoin and money. They published the Polish edition of “The Bitcoin Standard” by Saifedean Ammous and gave us a good price on 560 copies for members of parliament and senators.",
+   "links": [
+    {
+     "label": "wydawnictwofp.pl",
+     "url": "https://wydawnictwofp.pl/"
+    }
+   ],
+   "origin": "owner request 2026-11-03; wydawnictwofp.pl",
+   "match": [
+    "Freedom Publishing",
+    "wydawnictwofp.pl"
+   ],
+   "story": [
+    "Freedom Publishing is a publisher that brings books on freedom, economics and business to Polish readers. Its catalogue also includes books on Bitcoin and money.",
+    "Among them is the Polish edition of “The Bitcoin Standard” by Saifedean Ammous. The publisher also offers “Broken Money” by Lyn Alden.",
+    "In 2025 we encouraged people to support the Polish edition of “Broken Money”. The fundraiser succeeded, and the first copies reached readers in April."
+   ],
+   "more_links": [
+    {
+     "label": "About the publisher",
+     "url": "https://wydawnictwofp.pl/o-wydawnictwie/"
+    },
+    {
+     "label": "Books about Bitcoin",
+     "url": "https://wydawnictwofp.pl/temat/ekonomia/bitcoin/"
+    },
+    {
+     "label": "The Bitcoin Standard",
+     "url": "https://wydawnictwofp.pl/ksiazki/standard-bitcoina/"
+    },
+    {
+     "label": "Broken Money",
+     "url": "https://wydawnictwofp.pl/ksiazki/zepsuty-pieniadz/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/wydawnictwofp"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/wydawnictwofp"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/wydawnictwofp"
+    },
+    {
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@freedompublishing355",
+     "label": "Freedom Publishing"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://www.linkedin.com/company/wydawnictwo-freedom-publishing",
+     "label": "Freedom Publishing"
+    },
+    {
+     "kind": "tiktok",
+     "url": "https://www.tiktok.com/@freedom_publishing"
+    }
+   ]
+  },
+  {
+   "id": "free-market-simpson",
+   "name": "Free Market Simpson",
+   "status": "art",
+   "kind": "friends",
+   "image": "projekty/free-market-simpson.jpg",
+   "image_alt": "Painting “The old world recipe”, Free Market Simpson, acrylic on canvas",
+   "text": "A Polish artist who paints the free market: acrylic paintings, prints, postcards and murals from Warsaw, Częstochowa and Gdańsk to Berlin and Pforzheim. With humor he takes on the state, subsidies and central planning, and also writes about money and Bitcoin. On his website he recommends Dwadzieścia Jeden.",
+   "links": [
+    {
+     "label": "free-market-simpson.is",
+     "url": "https://free-market-simpson.is/home/"
+    },
+    {
+     "label": "Murals",
+     "url": "https://free-market-simpson.is/miasto/"
+    }
+   ],
+   "origin": "owner request 2026-11-06; free-market-simpson.is (home, obrazy, miasto, artykuly) 2026-11-06; image = painting The old world recipe from the site",
+   "match": [
+    "Free Market Simpson",
+    "free-market-simpson.is"
+   ],
+   "schema": "Person",
+   "story": [
+    "Free Market Simpson is an art project presenting paintings and murals. The website also shows prints and postcards.",
+    "In the painting gallery you can see acrylic works on canvas, including “Krajobraz gospodarczy” (Economic Landscape). The site documents murals in Warsaw, Częstochowa and Gdańsk, among other places. The articles section has texts on Bitcoin, the free market and subsidies."
+   ],
+   "more_links": [
+    {
+     "label": "Painting gallery",
+     "url": "https://free-market-simpson.is/obrazy/"
+    },
+    {
+     "label": "Articles",
+     "url": "https://free-market-simpson.is/artykuly/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/freemarketsimpson"
+    }
+   ]
+  },
+  {
+   "id": "laissez-faire",
+   "kind": "friends",
+   "status": "podcast · since 2019",
+   "name": "Laissez Faire · Yellow Pill",
+   "text": "A Polish freedom-focused podcast, on air since July 2019. Its Bitcoin series 🟡 Yellow Pill and Bitcoin Czytanki started in 2021, at the same time as our first yellowpilled group. Today the podcast Bujać! comes out here too.",
+   "links": [
+    {
+     "label": "Laissez Faire on Spotify",
+     "url": "https://open.spotify.com/show/7JKCgH1nxriBsh6y9JlfOY"
+    },
+    {
+     "label": "Fountain",
+     "url": "https://fountain.fm/show/boUD5XjpLuK9gOpCsmbb"
+    }
+   ],
+   "more_links": [
+    {
+     "label": "Apple Podcasts",
+     "url": "https://podcasts.apple.com/us/podcast/laissez-faire/id1560970874"
+    },
+    {
+     "label": "TrueFans",
+     "url": "https://truefans.fm/laissez-faire"
+    },
+    {
+     "label": "First Bitcoin Czytanka (2021)",
+     "url": "https://anchor.fm/laissezfairepl/episodes/Bitcoin-Czytanka-Bitcoin-nie-jest-pienidzem-bez-pokrycia--Parker-Lewis-e14pnn1"
+    },
+    {
+     "label": "Bujać! on our site",
+     "internal": "/bujac/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "spotify",
+     "url": "https://open.spotify.com/show/7JKCgH1nxriBsh6y9JlfOY",
+     "label": "Laissez Faire 🇵🇱⚡"
+    },
+    {
+     "kind": "applepodcasts",
+     "url": "https://podcasts.apple.com/us/podcast/laissez-faire/id1560970874",
+     "label": "Laissez Faire 🇵🇱⚡"
+    },
+    {
+     "kind": "rss",
+     "url": "https://serve.podhome.fm/rss/c11cb847-8437-54c1-8fdf-052485f2ce6b",
+     "label": "RSS feed"
+    }
+   ],
+   "story": [
+    "Laissez Faire 🇵🇱⚡ is a freedom-focused podcast that calls itself a “play-tank”. The first episode came out on 19 July 2019, and the feed now holds 228 recordings in several series: Klasa Atlasa on the philosophy of Ayn Rand, Komentarz Atlasa, recordings from WK21 and WK23, 🟡 Yellow Pill and Bitcoin Czytanki, and 🔶 Bujać!",
+    "The Yellow Pill series is 14 Bitcoin episodes from 2021–2025. It began with a video review of “The Bitcoin Standard” in April 2021. In the conversation MAXI 01, Jan Kłosowski of Deltabadger talked about starting a Bitcoin business. Bitcoin Czytanki are read-aloud versions of texts about Bitcoin; the first, from July 2021, is Parker Lewis’s essay “Bitcoin Is Not Money Without Backing”.",
+    "Our first Telegram group, yellowpilled, started in April 2021, and at the beginning posts from the Yellow Pill PL account would land there. Since October 2025 the podcast Bujać! has come out on the Laissez Faire channel, and we have collected its episodes on a separate page."
+   ],
+   "match": [
+    "Laissez Faire",
+    "laissezfairepl",
+    "Yellow Pill"
+   ],
+   "image": "projekty/laissez-faire.jpg",
+   "image_alt": "Laissez Faire podcast cover",
+   "origin": "owner request 2026-11-06; Laissez Faire RSS serve.podhome.fm (228 items, 14 Yellow Pill, 14 Bujać) and Apple Podcasts 2026-11-06"
+  },
+  {
+   "id": "bujac",
+   "kind": "friends",
+   "status": "podcast",
+   "name": "Bujać!",
+   "page": "/bujac/",
+   "text": "A podcast by Mateusz Gadaj about Bitcoin in Polish: conversations about NOSTR, privacy, saving in BTC and freedom. We have collected all the episodes, with descriptions and links, on one page on our site.",
+   "links": [
+    {
+     "label": "All episodes on our site",
+     "internal": "/bujac/"
+    },
+    {
+     "label": "bujac.pl",
+     "url": "https://bujac.pl/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "spotify",
+     "url": "https://open.spotify.com/show/7JKCgH1nxriBsh6y9JlfOY",
+     "label": "Laissez Faire 🇵🇱⚡"
+    }
+   ],
+   "image": "projekty/bujac.jpg",
+   "image_alt": "Bujać! podcast cover",
+   "origin": "owner request 2026-11-06; content/bujac.json; Laissez Faire RSS (serve.podhome.fm) 2026-11-06"
+  },
+  {
+   "id": "ryszard-zalski",
+   "name": "Ryszard Zalski",
+   "name_with": "Ryszard Zalski",
+   "status": "partner",
+   "kind": "friends",
+   "image": "projekty/ryszard-zalski.jpg",
+   "image_alt": "Ryszard Zalski at the microphone in the Radio Wnet studio",
+   "text": "From Asia he explains world politics and economics: on his YouTube channel he connects the dots between geopolitics, markets and money. At Radio Wnet he hosted Pomarańczowe Studio, a series of conversations about Bitcoin, and on the Bujać! podcast he talked about businesses built on Bitcoin.",
+   "links": [
+    {
+     "label": "YouTube channel",
+     "url": "https://www.youtube.com/@RyszardZalski"
+    },
+    {
+     "label": "Pomarańczowe Studio on Radio Wnet",
+     "url": "https://wnet.fm/2025/03/07/wspolczesny-system-pieniezny-jest-abitralny-i-oderwany-od-rzeczywistosci-pomaranczowe-studio-radia-wnet"
+    }
+   ],
+   "origin": "owner request 2026-11-06 (friend of the site, make him a partner); youtube.com/@RyszardZalski about page + RSS (joined 6 Apr 2025, 30 videos, banner 'Gospodarka & Geopolityka') 2026-11-06; wnet.fm 2025-03-07 (Pomarańczowe Studio, 'Prowadzi Ryszard Zalski'); wnet.fm Poranek Wnet 2022-08-22 (Studio Tajpej); content/bujac.json s2-e07; image = channel avatar letterboxed over blur",
+   "match": [
+    "Ryszard Zalski",
+    "Ryszardem Zalskim",
+    "Zalski"
+   ],
+   "schema": "Person",
+   "story": [
+    "Since April 2025 Ryszard Zalski has run the YouTube channel “Gospodarka & Geopolityka” (Economy & Geopolitics). He writes himself that, straight from the heart of Asia, he analyzes what is really happening in world politics and economics, and connects the dots between geopolitics and markets. He looks at the world through a passion for investing and a life spent mostly abroad.",
+    "At Radio Wnet he earlier hosted Studio Tajpej, and in 2025 he hosted Pomarańczowe Studio of Radio Wnet, a series of conversations devoted to Bitcoin.",
+    "In September 2025 he was a guest on the Bujać! podcast. They talked about businesses built on Bitcoin, independent media, Asia, censorship and the parallel economy."
+   ],
+   "more_links": [
+    {
+     "label": "Latest videos",
+     "url": "https://www.youtube.com/@RyszardZalski/videos"
+    },
+    {
+     "label": "Bujać! episode with Ryszard",
+     "internal": "/bujac/#s2-e07"
+    }
+   ],
+   "social": [
+    {
+     "kind": "youtube",
+     "url": "https://www.youtube.com/@RyszardZalski",
+     "label": "@RyszardZalski"
+    }
+   ]
+  }
+ ]
+}

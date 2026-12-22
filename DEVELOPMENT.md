@@ -35,6 +35,24 @@ The invitation Worker (`https://dj-invitations.kolotom.workers.dev`) stores requ
 
 Generated extras: `/rss.xml` (articles + chronicle), `/llms.txt`, `/llms-full.txt`, Markdown twins (`<page>/index.md`), `sitemap.xml`, `search.json`.
 
+## English version (/en/)
+
+The English site is a second generator, `en_site.py`, called at the end of `build()`; the Polish build is untouched
+except for the PL | EN switcher and `hreflang` links in `layout()`. Pages: `/en/`, `/en/why-bitcoin/`, `/en/education/`,
+`/en/bitcoin-in-poland/`, `/en/projects/` (+ `/en/projects/<id>/`), `/en/chronicle/`, `/en/articles/`, `/en/glossary/`, `/en/rules/`,
+`/en/join/`, `/en/bujac/`, city pages (`/en/warsaw/` …) and the translated posts. English search is `search-en.json`, feed `/en/rss.xml`,
+Markdown index `/en/llms.txt`. The English white paper stays at `/bitcoin-whitepaper/en/`.
+
+- Content: `content/en/*.json` mirrors the Polish files key for key (same ids, urls, order); only the human text changes. `description_pl`
+  keeps its key but holds English. `content/en/articles.json` = translated records of `imported.json` + `artykuly.json` (+ `slug_en`);
+  `content/en/_src_articles.json` is its Polish source slice. `mission_page_en.py` is the English twin of `mission_page.py`.
+  Rules for translators: `content/en/_BRIEF.md`.
+- New or changed Polish content needs the matching English edit. `python tools/check_translation.py content/<f>.json content/en/<f>.json`
+  checks structure and untouched fields; the build prints `en_site WARN ... out of step` and `qa/qa_en.py` fails (`en-parity`) when entries are missing.
+- Page map PL <-> EN is `STATIC` + translated slugs in `en_site.prepare()`; a new page needs an entry there to get the switcher and hreflang.
+- JS strings: `assets/site.js` and `assets/mapa.js` switch on `<html lang="en">`.
+- QA: `DJ_BASE= DJ_QA_PORT=<port> C:/Python314/python.exe qa/qa_en.py` (12 gates) next to `qa/qa_run.py`.
+
 ## Invitation Worker
 
 The Worker and its D1 schema live in `signup-worker/`.

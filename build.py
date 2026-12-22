@@ -14,11 +14,13 @@ import os
 import re
 import shutil
 import struct
+import sys
 from datetime import date
 from pathlib import Path
 
-import whitepaper_page as wpp
+import en_site
 import mission_page
+import whitepaper_page as wpp
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs"
@@ -36,6 +38,9 @@ def asset_v(name):
 
 
 INVITE_ENDPOINT = "https://dj-invitations.kolotom.workers.dev/subscribe"
+# The invitation popup is built but switched off: it should go live together with the Worker that DMs new npubs
+# (signup-worker/, HANDOFF 2026-11-07). While False, every "Dołącz" link opens /dolacz-do-nas/#invite as before.
+INVITE_POPUP = False
 INVITE_PAGE = "/dolacz-do-nas/#invite"
 X_URL = "https://x.com/21BitcoinPolska"
 NOSTR_NPUB = "npub1cpmvpsqtzxl4px44dp4544xwgu0ryv2lscl3qexq42dfakuza02s4fsapc"
@@ -182,7 +187,7 @@ def layout(path, title, body, desc="", kind="page", og_image=None, crumbs=None, 
         crumb = '<nav class="crumbs" aria-label="Okruszki">' + " / ".join(
             f'<a href="{b(u)}">{e(t)}</a>' for t, u in crumbs) + "</nav>"
     return f"""<!doctype html>
-<html lang="pl">
+<html lang="{"en" if path.startswith("/bitcoin-whitepaper/en/") else "pl"}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -190,7 +195,7 @@ def layout(path, title, body, desc="", kind="page", og_image=None, crumbs=None, 
 <meta name="description" content="{e(desc)}">
 {robots}
 <link rel="canonical" href="{SITE_URL}{path}">
-{md_alt(path)}<meta property="og:locale" content="pl_PL">
+{en_site.hreflang(path)}{md_alt(path)}<meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Dwadzieścia Jeden">
 {jsonld(path)}{ld or ""}<meta property="og:type" content="{'article' if kind == 'post' else 'website'}">
 <meta property="og:title" content="{e(title)}">
@@ -214,8 +219,9 @@ def layout(path, title, body, desc="", kind="page", og_image=None, crumbs=None, 
     <a class="brand" href="{b('/')}">{LOGO}{BRAND_NAME}</a>
     <nav class="nav" id="nav" aria-label="Główne menu">{nav}</nav>
     <div class="top__act">
+      {en_site.switcher(path)}
       <button class="icon-btn" type="button" data-search-open aria-label="Szukaj"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
-      <a class="btn btn--primary btn--sm" href="{b(INVITE_PAGE)}" data-goatcounter-click="dolacz-zaproszenie-naglowek" data-goatcounter-title="Dołącz (nagłówek)">Dołącz</a>
+      <a class="btn btn--primary btn--sm" href="{b(INVITE_PAGE)}" data-invite-open data-goatcounter-click="dolacz-zaproszenie-naglowek" data-goatcounter-title="Dołącz (nagłówek)">Dołącz</a>
       <button class="icon-btn menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -235,7 +241,7 @@ def layout(path, title, body, desc="", kind="page", og_image=None, crumbs=None, 
       <a class="ico-link" href="{X_URL}" rel="noopener">{icon("x")}@21BitcoinPolska na X</a>
       <a class="ico-link" href="{NOSTR_ARMADA}" rel="noopener">{icon("nostr")}Społeczność na Nostrze (Armada)</a>
       <a class="ico-link" href="{NOSTR_URL}" rel="noopener">{icon("nostr")}Profil na Nostrze</a>
-      <a href="{b(INVITE_PAGE)}">Dołącz do Telegrama</a>
+      <a href="{b(INVITE_PAGE)}" data-invite-open>Dołącz do Telegrama</a>
     </div>
     <div class="foot__col">
       <h2>Strona</h2>
@@ -261,6 +267,7 @@ def layout(path, title, body, desc="", kind="page", og_image=None, crumbs=None, 
     <button class="search__close" type="button" data-search-close>Zamknij <kbd>Esc</kbd></button>
   </div>
 </div>
+{invite_dialog()}
 <script src="{b('/assets/site.js')}?v={asset_v('site.js')}" defer></script>
 <script data-goatcounter="{GOATCOUNTER}" async src="https://gc.zgo.at/count.js"></script>
 </body>
@@ -418,7 +425,9 @@ def write_twin(path, doc):
     desc = (html.unescape(re.search(r'<meta name="description" content="(.*?)"', doc, re.S).group(1)).strip()).replace("\n", " ")
     p = _MD()
     p.feed(m.group(1))
-    body = (f"---\ntitle: {title}\nurl: {SITE_URL}{path}\nlanguage: {'en' if path.startswith('/bitcoin-whitepaper/en/') else 'pl'}\n---\n\n"
+    if path.startswith("/en/"):
+        p.md = (lambda md=p.md: re.sub(r"\bObraz: ", "Image: ", md()))  # the converter's image label is Polish
+    body = (f"---\ntitle: {title}\nurl: {SITE_URL}{path}\nlanguage: {'en' if path.startswith(('/bitcoin-whitepaper/en/', '/en/')) else 'pl'}\n---\n\n"
             f"> {desc}\n\n" + p.md())
     (OUT / u.lstrip("/")).write_text(body, encoding="utf-8")
     desc = re.sub(r"\s*\*\s+", ", ", re.sub(r"\s+", " ", desc)).replace(":,", ":").replace(",,", ",")
@@ -427,7 +436,7 @@ def write_twin(path, doc):
         desc = ""
     if len(desc) > 150:
         desc = desc[:150].rsplit(" ", 1)[0].rstrip(",.:;") + "…"
-    md_pages.append((path, short, desc))
+    (en_site.MD_PAGES if path.startswith("/en/") else md_pages).append((path, short, desc))
 
 
 def write(path, doc):
@@ -550,6 +559,7 @@ def btcmap_app(city=None):
 # ---------------------------------------------------------------- pages
 
 def build():
+    en_site.prepare(sys.modules[__name__])  # PL<->EN page map first: the Polish layout needs it for the switcher
     if OUT.exists():
         shutil.rmtree(OUT)
     # CNAME follows the build mode: only a custom-domain build (DJ_BASE="" + non-github.io
@@ -604,7 +614,7 @@ def build():
     <h1 id="hero-title" data-phrases="{html.escape(json.dumps(HERO_PHRASES, ensure_ascii=False))}">Dwadzieścia<br>Jeden</h1>
     <script>(function(){{var h=document.getElementById("hero-title");try{{var l=JSON.parse(h.dataset.phrases),d=new Date(),n=Math.floor((d-d.getTimezoneOffset()*6e4)/864e5),p=l[n%l.length].split("|");h.textContent=p[0];if(p[1]){{h.appendChild(document.createElement("br"));h.appendChild(document.createTextNode(p[1]));}}}}catch(e){{}}}})();</script>
     <p class="lede">Bitcoinowi maksymaliści w Polsce. Tłumaczymy, spotykamy się, budujemy mapę miejsc i wnosimy Bitcoina tam, gdzie zapadają decyzje. Bez altcoinów, bez sprzedawania czegokolwiek.</p>
-    <p class="cta-row"><a class="btn btn--primary" href="{b(INVITE_PAGE)}">Dołącz do Telegrama</a><a class="btn btn--ghost" href="{b('/kim-jestesmy/')}">Kim jesteśmy</a></p>
+    <p class="cta-row"><a class="btn btn--primary" href="{b(INVITE_PAGE)}" data-invite-open>Dołącz do Telegrama</a><a class="btn btn--ghost" href="{b('/kim-jestesmy/')}">Kim jesteśmy</a></p>
   </div>
   <div class="shell">
     <div class="shell__bar"><span>~/dwadziesciajeden</span><span>bash</span></div>
@@ -640,7 +650,7 @@ def build():
     <h2>Gdzie nas znaleźć</h2>
     <p>Rozmawiamy o bieżących sprawach, sprawdzamy memy przed publikacją, otwieramy kanały Lightning, organizujemy meetupy i ostrzegamy przed scamem.</p>
     <div class="join__grid">
-      <a class="join__card join__card--main" href="{b(INVITE_PAGE)}"><span>Dołącz do społeczności</span><strong>Dołącz do Telegrama</strong></a>
+      <a class="join__card join__card--main" href="{b(INVITE_PAGE)}" data-invite-open><span>Dołącz do społeczności</span><strong>Dołącz do Telegrama</strong></a>
       <a class="join__card" href="{NOSTR_ARMADA}" rel="noopener"><span>{icon("nostr")}Nostr · społeczność na Armadzie</span><strong>Dwadzieścia Jeden na Armadzie</strong></a>
       <a class="join__card" href="{X_URL}" rel="noopener"><span>{icon("x")}X</span><strong>@21BitcoinPolska</strong></a>
       <div class="join__card join__card--nostr"><span class="npub">{icon("nostr")}Nostr <a href="{NOSTR_URL}" rel="noopener">profil</a><button class="copy-btn" type="button" data-copy="{NOSTR_NPUB}">Kopiuj</button></span><strong>{NOSTR_NPUB}</strong></div>
@@ -766,7 +776,7 @@ def build():
             if c["slug"] == "krakow":
                 # meetup.com/krakow-bitcoin-meetup returns "Group not found" (checked 2026-10-23)
                 h = re.sub(r'<a class="link-card" href="https://www\.meetup\.com/pl-PL/krakow-bitcoin-meetup/".*?</a>',
-                           f'<p class="note">Grupa Kraków Bitcoin Meetup na meetup.com nie jest już dostępna. Krakowskie spotkania ogłaszamy na X. <a href="{b(INVITE_PAGE)}">Dołącz do Telegrama</a>.</p>', h, flags=re.S)
+                           f'<p class="note">Grupa Kraków Bitcoin Meetup na meetup.com nie jest już dostępna. Krakowskie spotkania ogłaszamy na X. <a href="{b(INVITE_PAGE)}" data-invite-open>Dołącz do Telegrama</a>.</p>', h, flags=re.S)
                 h += ('<h3>Z archiwum</h3><ul><li><a href="https://x.com/21BitcoinPolska/status/1794694392374342098" rel="noopener">„Dla kogo jest Bitcoin, kiedy i jak go kupić?”, Techies, maj 2024</a></li>'
                       '<li><a href="https://x.com/21BitcoinPolska/status/1919430740485304721" rel="noopener">Meetup w Krakowie, 9 maja 2025</a></li></ul>')
             if c["slug"] == "poznan":
@@ -904,6 +914,9 @@ def build():
     # ---- one subpage per friend/partner (last, so its "on our site" list sees every built page)
     build_partner_pages(projekty["projects"], kronika)
 
+    # ---- English version under /en/ (own generator, content/en/*.json)
+    en_urls = en_site.build_en(sys.modules[__name__])
+
     # ---- 404, robots, sitemap, search index
     (OUT / "404.html").write_text(layout("/404.html", "Nie ma takiej strony",
                                          page_head("404", "Nie ma takiej strony", f'Spróbuj wyszukiwarki albo wróć na <a href="{b("/")}">stronę główną</a>.')),
@@ -917,7 +930,7 @@ def build():
     if not NOINDEX:
         write_llms()
         (OUT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
-    urls = sorted({p["u"].split("#")[0] for p in pages_index})
+    urls = sorted({p["u"].split("#")[0] for p in pages_index} | set(en_urls))
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{SITE_URL}{u}</loc></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     write_rss(posts, kronika)
@@ -1103,7 +1116,8 @@ def write_llms():
                           "> Polska społeczność Bitcoin Only (21 Bitcoin Polska), część międzynarodowej sieci TwentyOne. "
                           "Meetupy w polskich miastach, edukacja o Bitcoinie, tłumaczenia, projekty społeczności i kronika od 2021 roku. "
                           "Edukacja, nie porady inwestycyjne.", "",
-                          f"Każda strona ma wersję Markdown pod adresem `<strona>/index.md`. Pełna treść w jednym pliku: {SITE_URL}/llms-full.txt", ""]
+                          f"Każda strona ma wersję Markdown pod adresem `<strona>/index.md`. Pełna treść w jednym pliku: {SITE_URL}/llms-full.txt",
+                          f"English version of the site: {SITE_URL}/en/ (index of its Markdown pages: {SITE_URL}/en/llms.txt)", ""]
     for name, paths in LLMS_SECTIONS:
         lines.append(f"## {name}\n")
         for p in paths:
@@ -1149,18 +1163,35 @@ def city_grid(miasta):
         for c in miasta) + "</div>"
 
 
+def invite_form(cid, button):
+    return f"""<form method="POST" action="{INVITE_ENDPOINT}" data-invite-form>
+  <label for="{cid}">Adres e-mail albo npub</label>
+  <input id="{cid}" type="text" name="contact" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="254" placeholder="ty@example.com albo npub1…" data-invite-contact required>
+  <p class="invite__hint" data-invite-hint aria-live="polite"></p>
+  <label class="invite__consent"><input type="checkbox" name="consent" value="yes" required><span>Zgadzam się, aby podany kontakt został użyty wyłącznie w sprawie zaproszenia.</span></label>
+  <label class="invite__honeypot" aria-hidden="true">Nie wypełniaj tego pola<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+  <button class="btn btn--primary" type="submit">{button}</button>
+  <p class="invite__status" data-invite-status aria-live="polite"></p>
+</form>"""
+
+
+def invite_dialog():
+    if not INVITE_POPUP:
+        return ""
+    return f"""<dialog class="invite invite-dlg" id="invite-dialog" aria-labelledby="invite-dlg-title">
+  <button class="invite-dlg__x" type="button" data-invite-close aria-label="Zamknij">×</button>
+  <h2 id="invite-dlg-title">Dołącz do Telegrama</h2>
+  <p>Grupa jest prywatna. Podaj e-mail albo npub, a odezwiemy się na ten kontakt i wyślemy link do Telegrama. Na stronie go nie publikujemy.</p>
+  {invite_form("invite-dlg-contact", "Poproś o zaproszenie")}
+  <p class="note">Dane wykorzystamy wyłącznie do kontaktu w sprawie zaproszenia.</p>
+</dialog>"""
+
+
 def join_extra():
     return f"""<section class="prose-wide invite" id="invite">
 <h2>Poproś o zaproszenie</h2>
 <p>Podaj adres e-mail albo npub. Wyślemy Ci prywatne zaproszenie do społeczności.</p>
-<form method="POST" action="{INVITE_ENDPOINT}" data-invite-form>
-  <label for="invite-contact">Adres e-mail albo npub</label>
-  <input id="invite-contact" type="text" name="contact" autocomplete="off" maxlength="254" required>
-  <label class="invite__consent"><input type="checkbox" name="consent" value="yes" required><span>Zgadzam się, aby podany kontakt został użyty wyłącznie w sprawie zaproszenia.</span></label>
-  <label class="invite__honeypot" aria-hidden="true">Nie wypełniaj tego pola<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-  <button class="btn btn--primary" type="submit">Poproś o zaproszenie</button>
-  <p class="invite__status" data-invite-status aria-live="polite"></p>
-</form>
+{invite_form("invite-contact", "Poproś o zaproszenie")}
 <p class="note">Dane wykorzystamy wyłącznie do kontaktu w sprawie zaproszenia. Kontakt: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 </section>
 <section class="prose-wide">
@@ -1277,7 +1308,7 @@ def build_edukacja(biblioteka):
     body += ('<section class="prose-wide"><h2>Dalej</h2><ul>'
              f'<li><a href="{b("/slowniczek/")}">Słowniczek</a>: seed, sats, HODL i inne słowa, które usłyszysz na meetupie.</li>'
              f'<li><a href="{b("/bitcoinowa-mapa-polski/#miasta")}">Miasta</a>: przyjdź na spotkanie i zapytaj na żywo.</li>'
-             f'<li><a href="{b(INVITE_PAGE)}">Dołącz do Telegrama</a>: żadne pytanie nie jest głupie.</li></ul>'
+             f'<li><a href="{b(INVITE_PAGE)}" data-invite-open>Dołącz do Telegrama</a>: żadne pytanie nie jest głupie.</li></ul>'
              '<p class="note">Nie udzielamy porad inwestycyjnych. Wszystko na tej stronie to edukacja, nie rekomendacja.</p></section>')
     write("/edukacja/", layout("/edukacja/", "Edukacja", body,
                                desc="Czym jest Bitcoin, dlaczego tylko Bitcoin i jak zacząć bezpiecznie. Po polsku, bez sprzedawania."))

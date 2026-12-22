@@ -86,13 +86,33 @@ Festiwal filmowy o Bitcoinie, pieniądzu i wolności, robiony przez bitcoinerów
 
 [Więcej o projekcie](https://dwadziesciajeden.pl/projekty/bitcoin-filmfest/) · [bitcoinfilmfest.com](https://bitcoinfilmfest.com/)
 
+Obraz: Logo: Polskie Stowarzyszenie Bitcoin, od 2013
+
+stowarzyszenie · od 2013 · zaprzyjaźnieni
+
+## [Polskie Stowarzyszenie Bitcoin](https://dwadziesciajeden.pl/projekty/psb/)
+
+Stowarzyszenie ze Szczecina, powołane w 2013 roku. Zrzesza ekspertów i użytkowników Bitcoina, edukuje i zabiera głos w sprawach regulacji w Polsce. Przekazało 1 mln satoshi na naszą kampanię w Parlamencie i wsparło Bitcoin FilmFest 2026.
+
+[Więcej o projekcie](https://dwadziesciajeden.pl/projekty/psb/) · [bitcoin.org.pl](https://bitcoin.org.pl/)
+
+Obraz: Logo: Bitcoin.pl
+
+portal · wiadomości · zaprzyjaźnieni
+
+## [Bitcoin.pl](https://dwadziesciajeden.pl/projekty/bitcoin-pl/)
+
+Polski serwis z wiadomościami i poradnikami o Bitcoinie i kryptowalutach: codzienne newsy, kurs BTC w złotych, narzędzia i mapa bitomatów. W styczniu 2026 roku opisał naszą akcję „Standard Bitcoina” dla posłów i senatorów. Pisze o całym rynku krypto, nie tylko o Bitcoinie.
+
+[Więcej o projekcie](https://dwadziesciajeden.pl/projekty/bitcoin-pl/) · [bitcoin.pl](https://bitcoin.pl/) · [Tekst o akcji „Standard Bitcoina”](https://bitcoin.pl/standard-bitcoin-dla-poslow)
+
 Obraz: Grafika: Satsback.com
 
 partner · zaprzyjaźnieni
 
 ## [Satsback.com](https://dwadziesciajeden.pl/projekty/satsback/)
 
-Cashback w bitcoinie za zakupy online: ponad 600 polskich sklepów, w tym Allegro, Pyszne, Empik, Carrefour i MediaMarkt, oraz tysiące z całej Europy. Wypłaty idą przez Lightning. Satsback wsparł też kampanię Standard Bitcoina. Link poniżej to link partnerski.
+Cashback w bitcoinie za zakupy online: ponad 10 000 sklepów na świecie, w tym polskie Allegro, Pyszne.pl, Empik, Carrefour i MediaMarkt. Wypłaty idą przez Lightning. Satsback wsparł też kampanię Standard Bitcoina. Link poniżej to link partnerski.
 
 [Więcej o projekcie](https://dwadziesciajeden.pl/projekty/satsback/) · [satsback.com (link partnerski)](https://satsback.com/register/dlorDWND5JPeV7pw)
 
@@ -262,7 +282,7 @@ partner · zaprzyjaźnieni
 
 ## [Freedom Publishing](https://dwadziesciajeden.pl/projekty/freedom-publishing/)
 
-Polskie wydawnictwo z Wrocławia, od 2021 roku wydaje książki o wolności, ekonomii i biznesie. To oni wydali polskie „Standard Bitcoina” Saifedeana Ammousa i dali nam dobrą cenę na 560 egzemplarzy dla posłów i senatorów.
+Polskie wydawnictwo z Wrocławia, które wydaje książki o wolności, ekonomii i biznesie, także o Bitcoinie i pieniądzu. To oni wydali polskie „Standard Bitcoina” Saifedeana Ammousa i dali nam dobrą cenę na 560 egzemplarzy dla posłów i senatorów.
 
 [Więcej o projekcie](https://dwadziesciajeden.pl/projekty/freedom-publishing/) · [wydawnictwofp.pl](https://wydawnictwofp.pl/)
 
@@ -308,7 +328,7 @@ Z Azji tłumaczy światową politykę i gospodarkę: na swoim kanale YouTube ł�
 
 ## Organizacje i sieci
 
-[stowarzyszenie, od 2013 Polskie Stowarzyszenie Bitcoin Najstarsza polska organizacja bitcoinowa, ze Szczecina. Przekazała 1 mln satoshi na naszą kampanię w Parlamencie i wsparła Bitcoin FilmFest 2026. bitcoin.org.pl](https://bitcoin.org.pl/) · [sieć społeczności · Gigi TwentyOne Międzynarodowa sieć lokalnych społeczności Bitcoin Only. Dwadzieścia Jeden jest jej polską gałęzią. twentyone.world](https://twentyone.world/)
+[sieć społeczności · Gigi TwentyOne Międzynarodowa sieć lokalnych społeczności Bitcoin Only. Dwadzieścia Jeden jest jej polską gałęzią. twentyone.world](https://twentyone.world/)
 
 ## Wydarzenia i spotkania
 

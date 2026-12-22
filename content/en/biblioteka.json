@@ -1,0 +1,393 @@
+{
+ "checked": "2026-10-23",
+ "categories": [
+  {
+   "id": "ksiazki",
+   "title": "Books about Bitcoin and money",
+   "layout": "books",
+   "intro": "Mostly Polish editions, good places to start. Most are published by Freedom Publishing, which also supplied the books for our campaign in Parliament.",
+   "items": [
+    {
+     "title": "Zepsuty pieniądz. Dlaczego nasz system finansowy nas zawodzi i jak możemy go naprawić (Broken Money)",
+     "author": "Lyn Alden",
+     "url": "https://wydawnictwofp.pl/ksiazki/zepsuty-pieniadz/",
+     "description_pl": "A broad analysis of the history of money seen through the lens of technology. It shows where today's financial problems come from and where Bitcoin fits in. Available in Polish.",
+     "image_local": "{B}/assets/books/zepsuty-pieniadz.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Standard Bitcoina. Zdecentralizowana alternatywa dla bankowości centralnej (The Bitcoin Standard)",
+     "author": "Saifedean Ammous",
+     "url": "https://wydawnictwofp.pl/ksiazki/standard-bitcoina/",
+     "description_pl": "The classic book explaining why hard money matters and why Bitcoin is its newest, digital form. Available in Polish.",
+     "image_local": "{B}/assets/books/standard-bitcoina.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Standard pieniądza dekretowego. Zniewolenie długiem jako alternatywa dla ludzkiej cywilizacji (The Fiat Standard)",
+     "author": "Saifedean Ammous",
+     "url": "https://wydawnictwofp.pl/ksiazki/standard-pieniadza-dekretowego/",
+     "description_pl": "The sequel to “The Bitcoin Standard”. It takes the fiat money system apart: how it works, who gains from it and what it does to the economy and society. Available in Polish.",
+     "image_local": "{B}/assets/books/standard-pieniadza-dekretowego.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Dlaczego Bitcoin (The Bullish Case for Bitcoin)",
+     "author": "Vijay Boyapati",
+     "url": "https://wydawnictwofp.pl/ksiazki/dlaczego-bitcoin/",
+     "description_pl": "A short, compact essay on how forms of money have evolved and why Bitcoin has a chance of becoming the best version of it. Available in Polish.",
+     "image_local": "{B}/assets/books/dlaczego-bitcoin.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Nasz pieniądz Bitcoin (Bitcoin Money)",
+     "author": "Michael Caras",
+     "url": "https://wydawnictwofp.pl/ksiazki/nasz-pieniadz-bitcoin/",
+     "description_pl": "A children's fable about the people of a small town who find out for themselves what good money is, and so come to understand Bitcoin. Available in Polish.",
+     "image_local": "{B}/assets/books/nasz-pieniadz-bitcoin.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Zrozumieć Bitcoina (Understanding Bitcoin)",
+     "author": "Robert P. Murphy, Silas Barta",
+     "url": "https://wydawnictwofp.pl/ksiazki/zrozumiec-bitcoina/",
+     "description_pl": "An accessible introduction for beginners: what Bitcoin is, how its protocol works and why lovers of liberty should take an interest in it. Available in Polish.",
+     "image_local": "{B}/assets/books/zrozumiec-bitcoina.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Standard złota w epoce pieniądza cyfrowego (The 21st Century Case for Gold)",
+     "author": "George Gilder",
+     "url": "https://wydawnictwofp.pl/ksiazki/standard-zlota-w-epoce-pieniadza-cyfrowego/",
+     "description_pl": "A short book about what wealth is and what role money plays in creating it. Written from the perspective of information theory, it argues for gold. Available in Polish.",
+     "image_local": "{B}/assets/books/standard-zlota-w-epoce-pieniadza-cyfrowe.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Pakiet „3 x Saifedean Ammous” (3 x Saifedean Ammous bundle)",
+     "author": "Saifedean Ammous",
+     "url": "https://wydawnictwofp.pl/ksiazki/pakiet-3-x-saifedean-ammous/",
+     "description_pl": "Three books by Ammous in one order: “The Bitcoin Standard”, “The Fiat Standard” and “Principles of Economics”. All in Polish.",
+     "image_local": "{B}/assets/books/pakiet-3-x-saifedean-ammous.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Pakiet „Standard Bitcoina + Standard pieniądza dekretowego” (The Bitcoin Standard + The Fiat Standard bundle)",
+     "author": "Saifedean Ammous",
+     "url": "https://wydawnictwofp.pl/ksiazki/pakiet-standard-x-2/",
+     "description_pl": "A set of two books by Ammous: “The Bitcoin Standard” and “The Fiat Standard”. Both in Polish.",
+     "image_local": "{B}/assets/books/pakiet-standard-x-2.jpg",
+     "publisher": "Freedom Publishing"
+    },
+    {
+     "title": "Satoshi's Kitchen: Stay hungry, stack sats!",
+     "author": "David Goinda",
+     "url": "https://www.amazon.com/dp/B0DLPHX24Z",
+     "description_pl": "A cookbook with recipes sent in by bitcoiners from around the world, with stories about food and Bitcoin. In English, 166 pages, November 2024.",
+     "image_local": "{B}/assets/books/satoshis-kitchen.jpg",
+     "publisher": "wydanie własne"
+    }
+   ]
+  },
+  {
+   "id": "wolnosc",
+   "title": "Money, freedom and the Austrian school",
+   "layout": "books",
+   "intro": "The ideas Bitcoin grew out of. Hayek on money without a state monopoly, Mises on the logic of human choices, and Rand on what happens when the producers stop carrying the world.",
+   "items": [
+    {
+     "title": "Denacjonalizacja pieniądza. Wersja rozszerzona (Denationalisation of Money)",
+     "author": "Friedrich August von Hayek",
+     "url": "https://lubimyczytac.pl/ksiazka/4906125/denacjonalizacja-pieniadza",
+     "description_pl": "Hayek argues that the state should not have a monopoly on issuing money and describes a world of competing private currencies. The first Polish translation, with a translator's introduction that applies the idea to cryptocurrencies.",
+     "image_local": "{B}/assets/books/denacjonalizacja-pieniadza.jpg",
+     "publisher": "Animi2 / Fundacja Lethe"
+    },
+    {
+     "title": "Ludzkie działanie. Traktat o ekonomii (Human Action)",
+     "author": "Ludwig von Mises",
+     "url": "https://sklep.mises.pl/ludzkie-dzialanie-ludwig-von-mises",
+     "description_pl": "The magnum opus of the Austrian school of economics: a treatise on praxeology, the science of human choices, and a critique of socialism and interventionism. The foundation the rest of this shelf stands on. Available in Polish.",
+     "image_local": "{B}/assets/books/ludzkie-dzialanie.jpg",
+     "publisher": "Instytut Misesa"
+    },
+    {
+     "title": "Atlas zbuntowany (Atlas Shrugged)",
+     "author": "Ayn Rand",
+     "url": "https://lubimyczytac.pl/ksiazka/5114428/atlas-zbuntowany",
+     "description_pl": "A novel about a world in which creators, industrialists and thinkers vanish one by one. A classic of Objectivism, with a speech on money that bitcoiners still quote today. Available in Polish.",
+     "image_local": "{B}/assets/books/atlas-zbuntowany.jpg",
+     "publisher": "Zysk i S-ka"
+    }
+   ]
+  },
+  {
+   "id": "technicznie",
+   "title": "Technical",
+   "layout": "books",
+   "intro": "For those who want to understand the protocol from the inside, or build on it.",
+   "items": [
+    {
+     "title": "Bitcoin. Ilustrowany przewodnik (Grokking Bitcoin)",
+     "author": "Kalle Rosenbaum",
+     "url": "https://helion.pl/ksiazki/bitcoin-ilustrowany-przewodnik-kalle-rosenbaum,bitilv.htm",
+     "description_pl": "A richly illustrated textbook that explains the technical basics of Bitcoin step by step: digital signatures, proof of work and the peer-to-peer network. Available in Polish.",
+     "image_local": "{B}/assets/books/bitilv.jpg",
+     "publisher": "Helion"
+    },
+    {
+     "title": "Bitcoin. Wszystko, co musisz wiedzieć o programowaniu z użyciem otwartego łańcucha bloków. Wydanie III (Mastering Bitcoin)",
+     "author": "Andreas M. Antonopoulos, David A. Harding",
+     "url": "https://helion.pl/ksiazki/bitcoin-wszystko-co-musisz-wiedziec-o-programowaniu-z-uzyciem-otwartego-lancucha-blokow-wydanie-i-andreas-antonopoulos-david-harding,bitws3.htm",
+     "description_pl": "The Polish third edition of “Mastering Bitcoin”: a technical guide to how Bitcoin works, for programmers and anyone who wants to look under the hood of the protocol.",
+     "image_local": "{B}/assets/books/bitws3.jpg",
+     "publisher": "Helion"
+    },
+    {
+     "title": "Lightning Network dla praktyków. Protokół drugiej warstwy i jego wykorzystanie do obsługi płatności bitcoinami (Mastering the Lightning Network)",
+     "author": "Andreas M. Antonopoulos, Olaoluwa Osuntokun, René Pickhardt",
+     "url": "https://helion.pl/ksiazki/lightning-network-dla-praktykow-protokol-drugiej-warstwy-i-jego-wykorzystanie-do-obslugi-platnosci-andreas-m-antonopoulos-olaoluwa-osuntokun-rene,linepr.htm",
+     "description_pl": "A technical book about the Lightning Network for developers and engineers who want to build apps that pay in bitcoin on the second layer. Available in Polish.",
+     "image_local": "{B}/assets/books/linepr.jpg",
+     "publisher": "Helion"
+    },
+    {
+     "title": "Zrozumieć Bitcoin. Programowanie kryptowalut od podstaw (Programming Bitcoin)",
+     "author": "Jimmy Song",
+     "url": "https://helion.pl/ksiazki/zrozumiec-bitcoin-programowanie-kryptowalut-od-podstaw-jimmy-song,zrobit.htm",
+     "description_pl": "A textbook that teaches Bitcoin by writing code: from the math of elliptic curves to transactions and blocks of the chain. Available in Polish.",
+     "image_local": "{B}/assets/books/zrobit.jpg",
+     "publisher": "Helion"
+    }
+   ]
+  },
+  {
+   "id": "strony",
+   "title": "Sites and translations",
+   "items": [
+    {
+     "title": "Archiwum Bitcoina",
+     "author": "Mato",
+     "type_label": "blog",
+     "url": "https://archiwumbitcoina.pl/",
+     "description_pl": "Polish translations of the most important texts about Bitcoin, collected in one place."
+    },
+    {
+     "title": "Anatomia Bitcoina",
+     "author": "Polskie Stowarzyszenie Bitcoin",
+     "type_label": "educational site",
+     "url": "https://anatomiabitcoina.pl/",
+     "description_pl": "Materials about Bitcoin collected in one place, in Polish. A project of the Polish Bitcoin Association."
+    },
+    {
+     "title": "10 przykazań dobrego bitcoinowania",
+     "author": "Parman, European Bitcoiners",
+     "type_label": "text",
+     "url": "https://europeanbitcoiners.com/10-przykazan-dobrego-bitcoinowania/",
+     "description_pl": "A short, practical text on good habits for bitcoiners, in Polish translation."
+    },
+    {
+     "title": "Timechain Calendar in Polish",
+     "type_label": "calendar",
+     "url": "https://timechaincalendar.com/pl",
+     "description_pl": "The history of Bitcoin day by day, in the Polish version."
+    },
+    {
+     "title": "Bitcoin.org in Polish",
+     "type_label": "website",
+     "url": "https://bitcoin.org/pl/",
+     "description_pl": "The Polish version of the classic Bitcoin site: how it works, how to get started, how to choose a wallet."
+    },
+    {
+     "title": "Whitepaper in Polish on bitcoin.org",
+     "author": "tłum. Damian Mee",
+     "type_label": "PDF",
+     "url": "https://bitcoin.org/files/bitcoin-paper/bitcoin_pl.pdf",
+     "description_pl": "The same translation of the white paper that we host ourselves, in the version from bitcoin.org."
+    },
+    {
+     "title": "Nostr: przyszłość sieci społecznościowych",
+     "author": "Gracjan Pietras",
+     "type_label": "article",
+     "url": "https://www.linkedin.com/pulse/nostr-przysz%C5%82o%C5%9B%C4%87-sieci-spo%C5%82eczno%C5%9Bciowych-gracjan-pietras-thwpf/",
+     "description_pl": "A Polish introduction to the Nostr protocol, which we recommended in September 2024."
+    },
+    {
+     "title": "ODF report on non-custodial wallets",
+     "author": "Gracjan Pietras, Marcin Liszka",
+     "type_label": "report, EN",
+     "url": "https://en.odfoundation.eu/a/726702,impact-of-the-eu-and-fatf-regulatory-frameworks-on-non-custodial-crypto-assets-wallets/",
+     "description_pl": "An analysis of the impact of EU and FATF regulation on wallets where you hold the keys yourself. The authors come from the Polish community."
+    },
+    {
+     "title": "Bitcoin.pl",
+     "type_label": "portal",
+     "url": "https://bitcoin.pl/",
+     "description_pl": "A Polish news portal. It also wrote about our “The Bitcoin Standard” campaign for members of parliament and senators."
+    },
+    {
+     "title": "Polskie Stowarzyszenie Bitcoin",
+     "type_label": "association",
+     "url": "https://bitcoin.org.pl/",
+     "description_pl": "Articles, appeals and positions of the Polish Bitcoin Association (PSB) on Bitcoin matters in Poland."
+    },
+    {
+     "title": "Bitcoin (nie krypto!): w głąb króliczej nory",
+     "author": "Gracjan Pietras",
+     "type_label": "Strefa Bitcoina, iMagazine",
+     "url": "https://imagazine.pl/2023/02/11/bitcoin-nie-krypto-w-glab-kroliczej-nory/",
+     "description_pl": "The first text in iMagazine's series on Bitcoin (February 2023). Next come “Pojawia się Satoshi Nakamoto” (Satoshi Nakamoto appears), “Dziedzictwo Hala Finneya” (Hal Finney's legacy) and “Prawo do bitcoina” (The right to bitcoin)."
+    },
+    {
+     "title": "Bitcoin: Jak zacząć?",
+     "author": "Gracjan Pietras",
+     "type_label": "Strefa Bitcoina, iMagazine",
+     "url": "https://imagazine.pl/2023/08/08/bitcoin-jak-zaczac/",
+     "description_pl": "A calm guide for beginners: from your first purchase to your own wallet. August 2023."
+    },
+    {
+     "title": "Dziedzictwo Hala Finneya",
+     "author": "Gracjan Pietras",
+     "type_label": "Strefa Bitcoina, iMagazine",
+     "url": "https://imagazine.pl/2023/04/08/dziedzictwo-hala-finneya/",
+     "description_pl": "Who the man was who received the first bitcoin transaction from Satoshi. April 2023."
+    },
+    {
+     "title": "Decentralizacja i bitcoin",
+     "author": "Phaneuf, Instytut Misesa",
+     "type_label": "article",
+     "url": "https://mises.pl/artykul/phaneuf-decentralizacja-i-bitcoin",
+     "description_pl": "Where Bitcoin came from: the visions of the cypherpunks, Timothy May and the idea of a digital society beyond state control. June 2026."
+    },
+    {
+     "title": "Bitcoin jako pieniądz oporu",
+     "author": "Book, Instytut Misesa",
+     "type_label": "review",
+     "url": "https://mises.pl/artykul/book-bitcoin-jako-pieniadz-oporu",
+     "description_pl": "A review of the book “Resistance Money: A Philosophical Case for Bitcoin”. July 2025."
+    }
+   ]
+  },
+  {
+   "id": "nagrania",
+   "title": "Podcasts and recordings",
+   "items": [
+    {
+     "title": "Bujać!",
+     "author": "Mateusz Gadaj",
+     "type_label": "podcast",
+     "url": "{B}/bujac/",
+     "description_pl": "Conversations in Polish about Bitcoin, NOSTR, privacy and freedom. All 18 episodes with descriptions, thumbnails and Spotify links on one page."
+    },
+    {
+     "title": "Laissez Faire",
+     "type_label": "podcast",
+     "url": "https://truefans.fm/laissez-faire",
+     "description_pl": "A Polish libertarian podcast. The Bitcoin series “₿ujać – O Bitcoinie po polsku” (Bitcoin in Polish) is published right here."
+    },
+    {
+     "title": "Gdzie jest problem? (polski lektor)",
+     "type_label": "film",
+     "url": "https://www.youtube.com/watch?v=3VupBwORhLk",
+     "description_pl": "A film that shows step by step how state influence on money creates one problem after another. The Polish version, with a Polish voiceover, was prepared by bitcoiners from our community."
+    },
+    {
+     "title": "Bitcoin: Odkrywanie Nowego Świata (wykład)",
+     "author": "Wiktor Lisowski",
+     "type_label": "lecture",
+     "url": "https://www.youtube.com/watch?v=wECefAXbJWw",
+     "description_pl": "A solid introduction to Bitcoin in Polish, which we recommended in 2024."
+    },
+    {
+     "title": "Jak połączyć Trezor One ze Sparrow Wallet?",
+     "author": "Dlaczego bitcoin?",
+     "type_label": "video guide",
+     "url": "https://youtu.be/Jnw-jwobIRU",
+     "description_pl": "A practical guide (how to connect a Trezor One to Sparrow Wallet) from a Polish-language channel about self-custody."
+    },
+    {
+     "title": "Pomarańczowe Studio Radia Wnet",
+     "author": "Radio Wnet",
+     "type_label": "radio show",
+     "url": "https://www.youtube.com/watch?v=-VjHDzkny_g",
+     "description_pl": "A weekly show about Bitcoin, on air since the beginning of 2025. Hosted by Ryszard Zalski. Guests, among them Gracjan Pietras and Lech Wilczyński, explain price, energy, property rights and inflation. This is the December 2025 episode, with more on wnet.fm and the Radio Wnet channel."
+    },
+    {
+     "title": "Lyn Alden: Tego pociągu nic już nie zatrzyma",
+     "author": "Freedom Publishing",
+     "type_label": "talk, Polish version",
+     "url": "https://www.youtube.com/watch?v=xxIUC9CQfkU",
+     "description_pl": "The author of “Broken Money” on the growing US deficit and why it can no longer be stopped. 19 minutes, June 2025."
+    },
+    {
+     "title": "Bitcoin: waluta przyszłości czy humbug?",
+     "author": "Instytut Misesa",
+     "type_label": "debate",
+     "url": "https://www.youtube.com/watch?v=W4vX3oiebUU",
+     "description_pl": "A HayekPark debate with, among others, Mateusz Machaj, Tomasz Chojnacki and Tomek Kołodziejczuk: the technology, disputes in the community and whether Bitcoin will convince skeptics. February 2024, 88 minutes."
+    },
+    {
+     "title": "„Standard Bitcoina” dla posłów i senatorów",
+     "author": "Cyfrowa Ekonomia",
+     "type_label": "coverage",
+     "url": "https://www.youtube.com/watch?v=jKd70bDX7uI",
+     "description_pl": "A Polish Bitcoin Association conference launching the handout of the book to members of parliament. January 2026, 9 minutes. We tell the whole story in the article “Bitcoin w Parlamencie” (Bitcoin in Parliament)."
+    },
+    {
+     "title": "Rozmowa o bitcoinowych aktualnościach",
+     "author": "Greg Tonoski",
+     "type_label": "conversation",
+     "url": "https://www.youtube.com/watch?v=ConrFQiAyME",
+     "description_pl": "Greg Tonoski and TonyAcid, in Polish, on spam in blocks, the debut of ETFs, the yearly audit of your own keys and the needs of the Polish community. December 2023, 100 minutes."
+    }
+   ]
+  },
+  {
+   "id": "ciekawostki",
+   "title": "Curiosities",
+   "intro": "Small stories with Bitcoin in the background, picked out of our chat.",
+   "items": [
+    {
+     "title": "Whitepaper Bitcoina ukryty w macOS",
+     "author": "iMagazine",
+     "type_label": "fun fact",
+     "url": "https://imagazine.pl/2023/04/07/whitepaper-bitcoin-w-kazdej-wersji-systemu-macos-od-2018-roku/",
+     "description_pl": "Since macOS Mojave (2018), every Mac has had a PDF of Satoshi's white paper in its system files, as a test document for a virtual scanner. It was discovered in April 2023, and Apple removed the file a few weeks later, in macOS Ventura 13.4."
+    },
+    {
+     "title": "Zakupy w Lewiatanie za bitcoina",
+     "author": "Żyćko po 40",
+     "type_label": "film",
+     "url": "https://www.youtube.com/watch?v=4WsmMMcTAN8",
+     "description_pl": "One and a half minutes from a Polish Lewiatan store: groceries paid for in bitcoin through the Kanga Pay gateway. November 2023."
+    }
+   ]
+  },
+  {
+   "id": "katalogi",
+   "title": "Catalogs and lists",
+   "intro": "Hand-curated catalogs and lists, in English. The Awesome lists include Polish entries too.",
+   "items": [
+    {
+     "title": "Awesome Bitcoin Culture",
+     "type_label": "catalog, EN",
+     "url": "https://awesomebitcoinculture.com/",
+     "description_pl": "Human creativity about Bitcoin: films, books, music, art, podcasts, games, institutions and events. A list on GitHub plus a gallery with search."
+    },
+    {
+     "title": "Awesome Bitcoin Events",
+     "type_label": "calendar, EN",
+     "url": "https://itstomekk.github.io/awesome-bitcoin-events/",
+     "description_pl": "A calendar of international Bitcoin events: conferences, festivals, meetups. Looking for where to go? Start here."
+    },
+    {
+     "title": "Nakamoto Library",
+     "author": "Matteo Pellegrini",
+     "type_label": "book catalog, EN",
+     "url": "https://nakamotolibrary.org/",
+     "description_pl": "Every book about Bitcoin published since 2014 (126 titles), arranged by year, with search and purchase links."
+    }
+   ]
+  }
+ ]
+}

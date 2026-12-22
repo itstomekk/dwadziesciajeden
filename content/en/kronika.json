@@ -1,0 +1,1783 @@
+{
+ "_note": "Curated chronicle. Every entry links to its source: a post on the old dwadziesciajeden.pl (imported) or a post by @21BitcoinPolska on X (found via Wayback + X syndication, 2026-10-23). Text is a neutral summary, not a copy of the post. Images: files from source-archive/x-media copied to assets/kronika by build.py; credit = the linked X post. Entries with source=telegram come from a read-only review of the public community chat (2026-10-23): neutral summaries, no member names or quotes; raw export stays private in source-archive/telegram/.",
+ "entries": [
+  {
+   "date": "2021-04-05",
+   "title": "In the beginning was yellowpilled 🟡",
+   "text": "We start a Telegram group called yellowpilled for Polish Bitcoin maximalists. For the first week it only receives tweets from the Yellow Pill PL account, and on 12 April the real conversation begins. The goal: fix the Polish Bitcoin scene, with no sh**coins and no pointless arguments.",
+   "tags": [
+    "community"
+   ],
+   "links": [],
+   "source": "telegram"
+  },
+  {
+   "date": "2021-04-12",
+   "title": "bitcoin-intro.com in Polish",
+   "text": "Someone from the group translates bitcoin-intro.com, a simple introduction to Bitcoin for beginners, into Polish. It joins the Polish Yellow Pill materials.",
+   "tags": [
+    "education"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-04-19",
+   "title": "The bitcoin500plus.pl calculator",
+   "text": "A chat conversation turns into a calculator that shows how much parents would have if they had saved the 500+ benefit in satoshis.",
+   "tags": [
+    "education"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-04-25",
+   "title": "mempool.space speaks Polish",
+   "text": "The Polish translation of the mempool.space interface goes into the app. The group helps choose the terms, for example “transfer to” and “transfer from” instead of peg-in and peg-out.",
+   "tags": [
+    "technology",
+    "education"
+   ],
+   "links": [
+    {
+     "label": "mempool.space/pl",
+     "url": "https://mempool.space/pl/"
+    }
+   ],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-05-02",
+   "title": "Why a yellow pill?",
+   "text": "The orange pill was already taken. The yellow one is meant to say more: Bitcoin, but also freedom and self-sovereignty.",
+   "tags": [
+    "community"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-05-15",
+   "title": "Translations at Archiwum Bitcoina",
+   "text": "A Polish translation of the essay “The Last Word on Bitcoin’s Energy”, a reply to the energy FUD, is published. In the summer “Bitcoin is Venice” and a text by Saifedean Ammous follow.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "Essay on energy",
+     "url": "https://archiwumbitcoina.pl/ostatnie-slowo-na-temat-bitcoinowego-poboru-energii-elektrycznej/"
+    },
+    {
+     "label": "archiwumbitcoina.pl",
+     "url": "https://archiwumbitcoina.pl/"
+    }
+   ],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-07-15",
+   "title": "First yellowpilled Twitter Space",
+   "text": "The group’s first Polish conversation on Twitter Spaces: Lightning nodes, translations, businesses that accept BTC, and education. A second one takes place in August.",
+   "tags": [
+    "community"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-07-21",
+   "title": "Bitcoin Czytanka",
+   "text": "The yellowpill podcast launches. The first “Bitcoin Czytanka” (Bitcoin Reader) is a narrated version of Parker Lewis’s essay “Bitcoin Is Not Backed by Nothing”.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "Episode",
+     "url": "https://anchor.fm/laissezfairepl/episodes/Bitcoin-Czytanka-Bitcoin-nie-jest-pienidzem-bez-pokrycia--Parker-Lewis-e14pnn1"
+    }
+   ],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-08-07",
+   "title": "First beer in Warsaw",
+   "text": "A few people from the chat meet in Warsaw at Świetlica Wolności. We ask venues about Lightning payments. This conversation leads to the idea of the 100k party.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-08-08",
+   "title": "The 100k party idea",
+   "text": "We plan a party within a month of bitcoin passing USD 100,000. Entry costs 100,000 sats, patronage 500,000. A simple website and a separate chat are created.",
+   "tags": [
+    "community"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-08-16",
+   "title": "Fundraiser for Bitcoiny Feniksa",
+   "text": "We chip in for half of the entry fee of a student team in the Mistrzostwa Niewidzialnej Nogi (Invisible Foot Championships) tournament. In return, the team plays under a bitcoin-themed name.",
+   "tags": [
+    "fundraisers"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2021-10-08",
+   "title": "Bitcoinizing Weekend Kapitalizmu",
+   "text": "At Weekend Kapitalizmu (Capitalism Weekend) in Warsaw, a venue sells everything for bitcoin. We hand out Lightning vouchers, help set up wallets and, as volunteers, run the onboarding.",
+   "tags": [
+    "education",
+    "community",
+    "Warsaw"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-02-03",
+   "title": "“21 Lessons” in Polish",
+   "text": "The Polish translation of Gigi’s “21 Lessons” goes to the chat for a joint review. Over the following weeks we collect comments and look for good Polish terms.",
+   "tags": [
+    "education"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-04-28",
+   "title": "First time we hear about twentyone.world",
+   "text": "twentyone.world shows up in the chat: a map of local Bitcoin Only communities and an open recipe for starting one in your own area.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "twentyone.world",
+     "url": "https://twentyone.world/"
+    }
+   ],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-05-20",
+   "title": "An idea: let’s become “twenty-one”",
+   "text": "After a Polish Space with European Bitcoiners, new people arrive. A day later comes the idea of renaming the group “twenty-one” and joining the 21 network.",
+   "tags": [
+    "community"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-05-21",
+   "title": "Together at Pizza Day in Prague",
+   "text": "A few people from the group travel to Bitcoin Pizza Day in Prague and report on the talks in the chat.",
+   "tags": [
+    "meetups"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-05-29",
+   "title": "The EPA letter in Polish",
+   "text": "We translate into Polish the Bitcoin community’s letter to the American Environmental Protection Agency, which corrects myths about energy and mining, and post it on Wykop.",
+   "tags": [
+    "education"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-06-06",
+   "title": "We register dwadziesciajeden.pl",
+   "text": "The address 21.pl is taken, so we register dwadziesciajeden.pl, paid for in bitcoin. This is a few months before the public launch.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2022-06-06",
+   "title": "Redesign: we join the 21 collective",
+   "text": "A few days after a proposal from people at the German Einundzwanzig, a new group, Dwadzieścia Jeden, is created: the Polish branch of the international network of 21 local communities. Over the summer it is still a small starting team.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    },
+    {
+     "label": "twentyone.world",
+     "url": "https://twentyone.world/"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2022-09-01",
+   "title": "“The Bullish Case for Bitcoin” in Polish",
+   "text": "The Polish edition of Vijay Boyapati’s book is published. Someone from the group translated it, and the publisher gives out copies to be passed on.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "Publisher",
+     "url": "https://wydawnictwofp.pl/ksiazki/dlaczego-bitcoin/"
+    }
+   ],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-09-23",
+   "title": "Moving to Dwadzieścia Jeden",
+   "text": "The old chat has had no administrator for a long time, so it cannot be managed. The whole yellowpilled crew moves to the Dwadzieścia Jeden group, and the old chat stays for off-topic talk.",
+   "tags": [
+    "community"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-09-24",
+   "title": "A Polish branch, not a copy",
+   "text": "The group belongs to Polish administrators. The concept came from the German Einundzwanzig network, so we would not start from zero.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2022-09-30",
+   "title": "Here we only talk about Bitcoin",
+   "text": "We set a rule: non-Bitcoin topics, markets, politics and sh**coins stay in the older group, while Dwadzieścia Jeden is Bitcoin Only.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2022-10-25",
+   "title": "Beer in Wrocław",
+   "text": "We meet in Wrocław at Browar Stu Mostów, together with a few people from outside the chat.",
+   "tags": [
+    "meetups",
+    "Wrocław"
+   ],
+   "links": [],
+   "source": "telegram-yellowpilled"
+  },
+  {
+   "date": "2022-10-26",
+   "title": "The first dwadziesciajeden.pl page",
+   "text": "A first simple page goes up on the domain, with links to the chat, X, podcasts, articles and books. Later we move it to Ghost.",
+   "tags": [
+    "community",
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2022-10-28",
+   "title": "Dwadzieścia Jeden launches",
+   "text": "We publish the first public announcement: Dwadzieścia Jeden is part of the TwentyOne network and invites people to a meetup on 4 November in Warsaw. The @21BitcoinPolska account is created.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "Profile on X",
+     "url": "https://x.com/21BitcoinPolska"
+    }
+   ]
+  },
+  {
+   "date": "2022-11-04",
+   "title": "First meetup in Warsaw",
+   "text": "The Bitcoin Only community meets in Warsaw at Bracka 20: no agenda, a dozen or so people, bills paid in sats. Since then, meetups in the capital have been held regularly.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Meetup post",
+     "internal": "/meetup-w-warszawie-4-xi-2022/"
+    }
+   ]
+  },
+  {
+   "date": "2022-11-25",
+   "title": "Silesia: Katowice and Tarnowskie Góry",
+   "text": "The crew from Silesia joins. We meet in Katowice, and on 6 January 2023 in Tarnowskie Góry.",
+   "tags": [
+    "meetups",
+    "Katowice"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2022-11-25",
+   "title": "First community Spaces",
+   "text": "The first conversation on X Spaces from the shared account. In December, regular Monday Spaces about Bitcoin news begin.",
+   "tags": [
+    "education",
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2022-12-02",
+   "title": "December meetup in Warsaw",
+   "text": "The second meetup at Bracka 20, moved from Saturday to Friday. The plan includes multisig tests and NFC payments; guests from abroad come too.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Meetup post",
+     "internal": "/meetup-w-warszawie-2-xii-2022/"
+    }
+   ]
+  },
+  {
+   "date": "2022-12-15",
+   "title": "Nostr arrives in the chat",
+   "text": "We start testing Nostr: clients, relays and keys. A Polish Nostr channel is created.",
+   "tags": [
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-01-12",
+   "title": "Meetup in Wrocław",
+   "text": "We start the new year in Wrocław, at Kawiarnia Literatka on the Market Square. A few new people came.",
+   "tags": [
+    "meetups",
+    "Wrocław"
+   ],
+   "links": [
+    {
+     "label": "Meetup post",
+     "internal": "/meetup-we-wroclawiu-12-i-2023/"
+    }
+   ]
+  },
+  {
+   "date": "2023-01-14",
+   "title": "A page for community projects",
+   "text": "A projects subpage appears on dwadziesciajeden.pl: meetups, Bitcoin in Polish and our Nostr relay.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "Projects today",
+     "internal": "/projekty/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-01-24",
+   "title": "Joint translations begin",
+   "text": "We collect a list of 21 texts worth translating into Polish, and volunteers sign up to translate and proofread.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-01-26",
+   "title": "Warsaw: Beer & Bitcoin",
+   "text": "A meetup at the Szyszka Chmielu pub: about 20 people, beer and pizza paid for in sats, and conversations about adoption and running your own code.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Event on Meetup",
+     "url": "https://www.meetup.com/pl-PL/bitcoin-warsaw/events/291021346/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-01-26",
+   "title": "Kraków: is Bitcoin green?",
+   "text": "A lecture on mining at the University of Economics, together with the Austrian School of Economics club.",
+   "tags": [
+    "meetups",
+    "education",
+    "Kraków"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-01-29",
+   "title": "We support Bitcoin in Polish",
+   "text": "We encourage people to support the fundraiser for translating texts and apps. The group has 84 members at that point.",
+   "tags": [
+    "fundraisers",
+    "education"
+   ],
+   "links": [
+    {
+     "label": "Geyser",
+     "url": "https://geyser.fund/project/bitcoininpolish"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-01-30",
+   "title": "Poland on the TwentyOne map",
+   "text": "Poland is officially added to the twentyone.world network.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "twentyone.world",
+     "url": "https://twentyone.world/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-02-10",
+   "title": "We host the whitepaper",
+   "text": "The Bitcoin whitepaper appears on the site: the Polish translation by Damian Mee and the original.",
+   "tags": [
+    "resources"
+   ],
+   "links": [
+    {
+     "label": "Bitcoin Whitepaper",
+     "internal": "/bitcoin-whitepaper/"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-13",
+   "title": "A hundred people and the first topics",
+   "text": "We pass 100 members and split the chat into topic threads.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-02-15",
+   "title": "Our Nostr relay",
+   "text": "The community runs its own relay at relay.dwadziesciajeden.pl.",
+   "tags": [
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-02-17",
+   "title": "Bitcoiners in Poland, unite!",
+   "text": "A meetup at BarBazaar, where you can pay in BTC. The plan: setting up a multisig together and talking about the Bitcoin FilmFest planned in Warsaw.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Meetup post",
+     "internal": "/meetup-w-warszawie-17-ii-2023/"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-25",
+   "title": "BTCPay Server in Polish",
+   "text": "We finish the Polish translation of BTCPay Server, which goes into the next release.",
+   "tags": [
+    "education",
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-03-04",
+   "title": "The Dwadzieścia Jeden badge on Nostr",
+   "text": "The community’s official badge is created on Nostr. The first ones go to members the same day.",
+   "tags": [
+    "community",
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-03-06",
+   "title": "The first Dwadzieścia Jeden hoodies",
+   "text": "A group order of 24 hoodies with the Polish logo, settled entirely in bitcoin.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-03-24",
+   "title": "Bitcoin FilmFest grows out of Dwadzieścia Jeden",
+   "text": "The first edition of the festival in Warsaw is born in our community: volunteers, promotion and joint BFF x Dwadzieścia Jeden Spaces.",
+   "tags": [
+    "Bitcoin FilmFest",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "bitcoinfilmfest.com",
+     "url": "https://bitcoinfilmfest.com/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-04-07",
+   "title": "TimeChainCalendar in Polish",
+   "text": "After a joint discussion about terminology, the Polish version of the TimeChainCalendar comes out.",
+   "tags": [
+    "education",
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-04-20",
+   "title": "First meetup in Poznań",
+   "text": "The first Dwadzieścia Jeden meetup in Poznań, called together within a few days.",
+   "tags": [
+    "meetups",
+    "Poznań"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-05-10",
+   "title": "Katowice: meetup at Absurdalna",
+   "text": "Small, informal meetups of the Silesian crew, open to new people from the area.",
+   "tags": [
+    "meetups",
+    "Katowice"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-05-13",
+   "title": "Poznań: a meetup for beginners",
+   "text": "Two short talks, questions, stickers and books. About 15 people came.",
+   "tags": [
+    "meetups",
+    "education",
+    "Poznań"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-05-22",
+   "title": "Pizza Day at the Hackerspace",
+   "text": "We celebrate Bitcoin Pizza Day at the Warsaw Hackerspace.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1660610118952574977"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-22",
+   "title": "The “Pay here with bitcoin” sticker",
+   "text": "Together we design a Polish sticker for merchants who accept bitcoin.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-06-08",
+   "title": "Representing Poland at BTC Prague",
+   "text": "We go to BTC Prague 2023 as the Polish branch of the 21 network, with our stickers. Earlier we help translate the conference website into Polish.",
+   "tags": [
+    "community",
+    "meetups"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    },
+    {
+     "label": "btcprague.com",
+     "url": "https://btcprague.com/"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-06-16",
+   "title": "The Bitcoin map of Poland",
+   "text": "We take over care of the Polish data in BTC Map: a nationwide profile and local ones for Warsaw, Wrocław, Poznań and Katowice. Anyone can add or verify a place.",
+   "tags": [
+    "map"
+   ],
+   "links": [
+    {
+     "label": "Map",
+     "internal": "/bitcoinowa-mapa-polski/"
+    }
+   ]
+  },
+  {
+   "date": "2023-07-04",
+   "title": "A flyer for local businesses",
+   "text": "We translate a flyer about accepting Lightning payments and share it in A4 format.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-09-04",
+   "title": "A meetup under the open sky",
+   "text": "BarBazaar is closed, so the Bitcoin Maxi & Nostr meetup moves to Pole Mokotowskie, with a barbecue.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-09-20",
+   "title": "First meetup in the Tricity",
+   "text": "The first Dwadzieścia Jeden meetup in Gdańsk, at Stary Maneż.",
+   "tags": [
+    "meetups",
+    "Gdańsk"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-10-19",
+   "title": "We turn down an exchange",
+   "text": "An exchange interested in the Polish market proposes a partnership. Together we reply that we do not support companies that live off trading sh**coins.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-12-02",
+   "title": "Broken Money will be in Polish",
+   "text": "The publisher Freedom Publishing buys the rights to a Polish edition of Lyn Alden’s book.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-12-14",
+   "title": "Holiday meetup",
+   "text": "A holiday get-together at BarBazaar with food, gifts and music. Entry fee in sats through an event on Nostr.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2023-12-18",
+   "title": "A Polish Bitcoin lexicon",
+   "text": "We start a shared dictionary of Polish terms and argue about how to translate “custodial”.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "Glossary",
+     "internal": "/slowniczek/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-01-12",
+   "title": "The community account on Nostr",
+   "text": "We set up the official Dwadzieścia Jeden account on Nostr.",
+   "tags": [
+    "community",
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-01-19",
+   "title": "A Bitcoin course at PJATK",
+   "text": "The PJATK (Polish-Japanese Academy of Information Technology) faculty in Gdańsk approves an elective course on Bitcoin, with “Bitcoin”, not “crypto”, in the name.",
+   "tags": [
+    "education",
+    "Gdańsk"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-01-25",
+   "title": "Kraków: Bitcoin in the light of monetary theory",
+   "text": "An open lecture in a lecture hall that seats about 150 people.",
+   "tags": [
+    "meetups",
+    "education",
+    "Kraków"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-01-28",
+   "title": "Sats for WOŚP",
+   "text": "A Geyser fundraiser for the 32nd Finale of WOŚP (the Great Orchestra of Christmas Charity): bitcoiners from abroad support the charity, donors get a badge on Nostr, and a European Bitcoiners cap goes to the auction.",
+   "tags": [
+    "fundraisers"
+   ],
+   "links": [
+    {
+     "label": "Fundraiser post",
+     "internal": "/zbieramy-satki-na-wosp/"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-28",
+   "title": "Kraków: regular meetups at Techies",
+   "text": "A series of meetups at Techies Space begins, held every few weeks.",
+   "tags": [
+    "meetups",
+    "Kraków"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-03-06",
+   "title": "Comments on the crypto-assets bill",
+   "text": "During the consultation on the draft bill, we collect comments and demands for industry organizations.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "Draft at RCL (Government Legislation Centre)",
+     "url": "https://legislacja.rcl.gov.pl/projekt/12382311/katalog/13040399"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-03-20",
+   "title": "Bitcoin on Polish Radio",
+   "text": "A community member talks about Bitcoin in a Polish Radio Program One broadcast.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "Broadcast",
+     "url": "https://jedynka.polskieradio.pl/artykul/3352447,Bitcoiny-Na-czym-polega-fenomen-tej-kryptowaluty"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-04-06",
+   "title": "Dwadzieścia Jeden on Geyser",
+   "text": "We set up a community project for small expenses: the domain, flyers, stickers. The accounts are public.",
+   "tags": [
+    "fundraisers"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-04-08",
+   "title": "We join the network portal",
+   "text": "We add Dwadzieścia Jeden to the Einundzwanzig portal, and Bitcoin FilmFest becomes the first Polish event listed there.",
+   "tags": [
+    "community",
+    "Bitcoin FilmFest"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1777342724582117574"
+    }
+   ]
+  },
+  {
+   "date": "2024-04-20",
+   "title": "European Halving Party",
+   "text": "We meet in person at Bitcoin FilmFest 2024 in Kinoteka. Many people had known each other only from the chat.",
+   "tags": [
+    "Bitcoin FilmFest",
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Event page",
+     "url": "https://bitcoinfilmfest.com/europeanhalvingparty/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-05-10",
+   "title": "Rules on sh**coins",
+   "text": "After a vote we adopt a rule: you can stay, but no promoting altcoins. New administrators join.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-05-22",
+   "title": "Bitcoin Pizza Day 2024",
+   "text": "A small gathering outside Warsaw, with sign-ups through BTCPay.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-05-27",
+   "title": "Kraków: who is Bitcoin for?",
+   "text": "A meetup at Techies about who Bitcoin is for, and when and how to buy it. Kraków meetups return in July as well.",
+   "tags": [
+    "meetups",
+    "Kraków"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1794694392374342098"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-03",
+   "title": "An open debate on spam",
+   "text": "A moderated conversation on Jitsi about spam filtering and inscriptions. An argument based on reasons, open to everyone.",
+   "tags": [
+    "technology",
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-06-26",
+   "title": "Bitcoin for the Polish diaspora in Lausanne",
+   "text": "An educational meeting about Bitcoin, organized with a Polish association in Switzerland.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2024-06-29",
+   "title": "Bitcoin & Nostr meetup",
+   "text": "An evening at BarBazaar on Ząbkowska, with a live concert. Free entry, one rule: no sh**coins.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1807052500127678678"
+    }
+   ],
+   "images": [
+    {
+     "file": "2024-06-29_1807052500127678678_0.png",
+     "alt": "Poster for the Dwadzieścia Jeden meetup at BarBazaar"
+    }
+   ]
+  },
+  {
+   "date": "2024-07-06",
+   "title": "BitcoinWalk in Poznań",
+   "text": "A Bitcoin walk from the BitcoinWalk series in Poznań, led by Maciej Sołtysiak.",
+   "tags": [
+    "meetups",
+    "Poznań"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1808604096737251681"
+    },
+    {
+     "label": "Poznań page",
+     "internal": "/poznan/"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-03",
+   "title": "A law firm on a bitcoin standard",
+   "text": "The Warsaw law firm DJP adds BTC to the firm’s reserves. Earlier it started accepting payments in bitcoin and created a Bitcoin desk team.",
+   "tags": [
+    "Poland"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1864084608783917111"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-05",
+   "title": "Patronage for the Polish edition of Broken Money",
+   "text": "We encourage people to support the publisher Freedom Publishing with the Polish edition of Lyn Alden’s book. The fundraiser succeeded, and in April the first copies of “Zepsuty pieniądz” (Broken Money) reach readers.",
+   "tags": [
+    "books"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1887107891426975855"
+    },
+    {
+     "label": "Library",
+     "internal": "/edukacja/#biblioteka"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-09",
+   "title": "Winter BitcoinWalk in Poznań",
+   "text": "The second walk of 2025. The event is announced on BitcoinWalk, Club Orange, Meetup and on Nostr (Flockstr).",
+   "tags": [
+    "meetups",
+    "Poznań"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1887466636418163178"
+    }
+   ],
+   "images": [
+    {
+     "file": "2025-02-06_1887466636418163178_0.jpg",
+     "alt": "Panorama of Poznań with a church tower and red roofs"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-11",
+   "title": "Meetup in Praga",
+   "text": "Another meeting at BarBazaar, Ząbkowska 12, at 8:00 pm.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1910357810484851033"
+    }
+   ],
+   "images": [
+    {
+     "file": "2025-04-10_1910357810484851033_0.jpg",
+     "alt": "Poster for the Dwadzieścia Jeden meetup at BarBazaar, Friday 11 April, 8:00 pm"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-12",
+   "title": "BitcoinWalk in Kraków",
+   "text": "The first Kraków walk in the series. The turnout exceeded expectations.",
+   "tags": [
+    "meetups",
+    "Kraków"
+   ],
+   "links": [
+    {
+     "label": "bitcoinwalk.org",
+     "url": "https://bitcoinwalk.org/cracow/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-05-01",
+   "title": "Dwadzieścia Jeden follow pack",
+   "text": "We gather Polish bitcoiners from Nostr into one list to follow.",
+   "tags": [
+    "community",
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "Follow pack",
+     "url": "https://following.space/d/zdnszpqkq9wa"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-05-22",
+   "title": "Bitcoin FilmFest on Pizza Day",
+   "text": "The 2025 edition of the film festival in Warsaw falls on Bitcoin Pizza Day. The whole community is invited.",
+   "tags": [
+    "Bitcoin FilmFest"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1915347718672715998"
+    },
+    {
+     "label": "Project",
+     "internal": "/projekty/#bitcoin-filmfest"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-31",
+   "title": "Weekly BitcoinWalks begin",
+   "text": "The first Warsaw walk, held alongside Bitcoin FilmFest. From June, every Saturday in Ogród Saski (the Saxon Garden), and so it has gone to this day, with hardly any breaks.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "bitcoinwalk.org/warszawa",
+     "url": "https://bitcoinwalk.org/warszawa"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-06-19",
+   "title": "TwentyOne network meetup in Prague",
+   "text": "During BTC Prague, the network organizes an evening for 21 communities from different countries.",
+   "tags": [
+    "community",
+    "meetups"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-07-15",
+   "title": "God Bless Bitcoin with Polish subtitles",
+   "text": "The community prepares Polish subtitles for the film.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-10-15",
+   "title": "An appeal for a veto of the crypto-assets bill",
+   "text": "We help collect signatures from organizations and companies under an appeal to the President, published by the Polish Bitcoin Association (Polskie Stowarzyszenie Bitcoin).",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "Appeal",
+     "url": "https://bitcoin.org.pl/apel-do-prezydenta-rzeczypospolitej-polskiej/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-10-26",
+   "title": "BitcoinWalk in Tarnowskie Góry",
+   "text": "The first walk in Upper Silesia, around a lake. A series of Friday meetups follows.",
+   "tags": [
+    "meetups",
+    "Katowice"
+   ],
+   "links": [
+    {
+     "label": "bitcoinwalk.org",
+     "url": "https://bitcoinwalk.org/tarnowskie-gory"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-10-31",
+   "title": "The Bitcoin Standard in Parliament launches",
+   "text": "On the anniversary of the whitepaper we start a Geyser fundraiser and X Spaces: 560 copies of Saifedean Ammous’s “The Bitcoin Standard” for every member of parliament and senator, in 8 weeks, across party lines.",
+   "tags": [
+    "fundraisers",
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1984261385359093847"
+    },
+    {
+     "label": "About the campaign",
+     "internal": "/standard-bitcoina-w-polskim-parlamencie/"
+    }
+   ],
+   "images": [
+    {
+     "file": "2025-10-31_1984356197760450754_0.png",
+     "alt": "Graphic for the campaign The Bitcoin Standard in the Polish Parliament"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-01",
+   "title": "The first donors",
+   "text": "Satsback and Cryptosteel support the campaign. The fundraiser runs in bitcoin only, and Freedom Publishing supplies the books at a good price.",
+   "tags": [
+    "fundraisers",
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1984548718264430884"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-05",
+   "title": "The Bitcoin Standard will reach libraries too",
+   "text": "The publisher promises extra copies for public libraries for every book donated by a member of parliament.",
+   "tags": [
+    "Bitcoin Standard",
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-11-10",
+   "title": "A Polish RoboSats tutorial",
+   "text": "A tutorial video made by the community is added to the official RoboSats site.",
+   "tags": [
+    "education",
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "learn.robosats.org",
+     "url": "https://learn.robosats.org/watch/pl/"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-11-14",
+   "title": "Personal dedications",
+   "text": "Every donor can write a message to a member of parliament or senator of their choice.",
+   "tags": [
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1989338167980204388"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-14",
+   "title": "“Zepsuty pieniądz” (Broken Money) nominated",
+   "text": "The Polish edition of Lyn Alden’s book, which we helped with, gets a nomination in a nationwide book poll.",
+   "tags": [
+    "education"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-11-21",
+   "title": "A series of conversations on X Spaces",
+   "text": "On Fridays at 12:30 we talk on X Spaces about the fundraiser’s progress, money, freedom and news from the Bitcoin world.",
+   "tags": [
+    "Bitcoin Standard",
+    "community"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1991588879191949344"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-01",
+   "title": "The crypto-assets bill is vetoed",
+   "text": "The President vetoes the bill. In the chat we repeat: Bitcoin is not crypto.",
+   "tags": [
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-12-02",
+   "title": "A meetup portal in Polish",
+   "text": "The network’s meetup portal runs at portal.dwadziesciajeden.pl, with a calendar of all events you can subscribe to.",
+   "tags": [
+    "technology",
+    "community"
+   ],
+   "links": [
+    {
+     "label": "Portal",
+     "url": "https://portal.dwadziesciajeden.pl"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2025-12-13",
+   "title": "BitcoinWalk in Wrocław",
+   "text": "After a Spaces conversation about being “the only bitcoiner in town”, a BitcoinWalk takes place in Wrocław: Saturday, 1:00 pm, Market Square.",
+   "tags": [
+    "meetups",
+    "Wrocław"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/1998512892866605371"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-17",
+   "title": "Fundraiser goal reached",
+   "text": "625 copies of “The Bitcoin Standard” reach us. 560 of them will go in early January to members of the Sejm and senators of Poland.",
+   "tags": [
+    "fundraisers",
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/2001320953809121791"
+    }
+   ],
+   "images": [
+    {
+     "file": "2025-12-17_2001320953809121791_0.jpg",
+     "alt": "A stack of sealed cartons with the book The Bitcoin Standard on top"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-03",
+   "title": "Genesis Day and Proof of Keys",
+   "text": "We publish a guide: how to check once a year that your bitcoin really is yours.",
+   "tags": [
+    "articles"
+   ],
+   "links": [
+    {
+     "label": "Article",
+     "internal": "/proof-of-keys-3-stycznia-doroczny-test-zaufania-dla-bitcoina-i-dla-ciebie/"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-04",
+   "title": "560 parcels ready",
+   "text": "On 3 January we print, seal and pack the parcels in Warsaw. An open letter is attached to every book. Shipping starts with the new Sejm session.",
+   "tags": [
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/2007894977049944573"
+    }
+   ],
+   "images": [
+    {
+     "file": "2026-01-04_2007894977049944573_0.jpg",
+     "alt": "Books laid out on a shelf before shipping"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-08",
+   "title": "The big finale: books in the Sejm and Senate",
+   "text": "In the morning 560 copies with the open letter arrive at the submission offices of the Sejm and the Senate of Poland. 80 people supported the Geyser fundraiser.",
+   "tags": [
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/2009269514953793771"
+    }
+   ],
+   "images": [
+    {
+     "file": "2026-01-08_2009269514953793771_0.jpg",
+     "alt": "A room full of cartons of books before delivery"
+    },
+    {
+     "file": "2026-01-08_2009269514953793771_1.jpg",
+     "alt": "A delivery van in front of a building in a winter setting"
+    },
+    {
+     "file": "2026-01-08_2009269514953793771_2.jpg",
+     "alt": "Entrance to the submission point of the Chancellery of the Sejm and the Senate, Al. Na Skarpie 16"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-10",
+   "title": "A freezing BitcoinWalk",
+   "text": "A walk in Ogród Saski (the Saxon Garden) at minus eleven degrees, with an international group.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2026-01-12",
+   "title": "The Bitcoin Standard for the President",
+   "text": "An open letter and a copy of the book go to the Chancellery of the President of Poland.",
+   "tags": [
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/2010746380122517794"
+    }
+   ],
+   "images": [
+    {
+     "file": "2026-01-12_2010747298523820470_0.jpg",
+     "alt": "Plaque of the Chancellery of the President of the Republic of Poland at the entrance"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-14",
+   "title": "Fundraiser accounts",
+   "text": "We publish the financial summary of the fundraiser. Of the 625 copies, 560 went to the Sejm and Senate, 40 to the Polish Bitcoin Association, 2 to the President, and 23 were kept for further activities. On 16 January we discuss the campaign on Spaces.",
+   "tags": [
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/2011514515821904156"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-19",
+   "title": "Our own njump: njump.foo",
+   "text": "We launch a community gateway for previewing Nostr posts. In March it is added to the njump.to redirect list.",
+   "tags": [
+    "technology"
+   ],
+   "links": [
+    {
+     "label": "njump.foo",
+     "url": "https://njump.foo"
+    },
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2026-02-26",
+   "title": "The Bitcoin Standard at the NBP",
+   "text": "One copy of the book with an open letter goes to each of the nine members of the board of the National Bank of Poland.",
+   "tags": [
+    "Bitcoin Standard"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  },
+  {
+   "date": "2026-05-22",
+   "title": "The Maxi meetup is back",
+   "text": "The Warsaw maximalists’ meetup returns on Bitcoin Pizza Day at SamoCentrum. The first 21 pizzas cost 1 sat each, thanks to the Polish Bitcoin Association.",
+   "tags": [
+    "meetups",
+    "Warsaw"
+   ],
+   "links": [
+    {
+     "label": "Post on X",
+     "url": "https://x.com/21BitcoinPolska/status/2055184286177726543"
+    }
+   ],
+   "images": [
+    {
+     "file": "2026-05-15_2055184286177726543_0.jpg",
+     "alt": "Illustrated poster “Bitcoin Pizza Dzień Warsaw” with the Palace of Culture"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-27",
+   "title": "Testing the community on Nostr",
+   "text": "We check whether conversations can be moved from Telegram to Nostr: our own relay and a web client for testing.",
+   "tags": [
+    "technology",
+    "community"
+   ],
+   "links": [
+    {
+     "label": "from the community chat",
+     "url": "https://t.me/dwadziesciajeden"
+    }
+   ],
+   "source": "telegram"
+  }
+ ]
+}

@@ -4,13 +4,13 @@ url: https://dwadziesciajeden.pl/katowice/
 language: pl
 ---
 
-> Śląska społeczność na BTC Map: Dwadziścia Jedyn Katowice.
+> Śląska społeczność na BTC Map: Dwadzieścia Jeden Katowice.
 
 Miasto
 
 # Katowice
 
-Na Śląsku działa społeczność **Dwadziścia Jedyn Katowice** w BTC Map, która dba o mapę miejsc przyjmujących bitcoin w regionie.
+Na Śląsku działa społeczność **Dwadzieścia Jeden Katowice** w BTC Map, która dba o mapę miejsc przyjmujących bitcoin w regionie.
 
 Organizujesz spotkania na Śląsku? [Napisz do nas](https://dwadziesciajeden.pl/dolacz-do-nas/#invite), dopiszemy je tutaj.
 

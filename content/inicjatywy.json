@@ -6,13 +6,6 @@
    "title": "Organizacje i sieci",
    "items": [
     {
-     "title": "Polskie Stowarzyszenie Bitcoin",
-     "type_label": "stowarzyszenie, od 2013",
-     "url": "https://bitcoin.org.pl/",
-     "description_pl": "Najstarsza polska organizacja bitcoinowa, ze Szczecina. Przekazała 1 mln satoshi na naszą kampanię w Parlamencie i wsparła Bitcoin FilmFest 2026.",
-     "image": "projekty/psb.jpg"
-    },
-    {
      "title": "TwentyOne",
      "author": "Gigi",
      "type_label": "sieć społeczności",

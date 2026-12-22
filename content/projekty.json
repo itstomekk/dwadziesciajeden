@@ -97,6 +97,142 @@
    ]
   },
   {
+   "id": "psb",
+   "name": "Polskie Stowarzyszenie Bitcoin",
+   "status": "stowarzyszenie · od 2013",
+   "kind": "friends",
+   "image": "projekty/psb.jpg",
+   "text": "Stowarzyszenie ze Szczecina, powołane w 2013 roku. Zrzesza ekspertów i użytkowników Bitcoina, edukuje i zabiera głos w sprawach regulacji w Polsce. Przekazało 1 mln satoshi na naszą kampanię w Parlamencie i wsparło Bitcoin FilmFest 2026.",
+   "links": [
+    {
+     "label": "bitcoin.org.pl",
+     "url": "https://bitcoin.org.pl/"
+    }
+   ],
+   "origin": "inicjatywy (organizacje), moved to partner card 2026-12-20",
+   "image_alt": "Logo: Polskie Stowarzyszenie Bitcoin, od 2013",
+   "match": [
+    "Polskie Stowarzyszenie Bitcoin",
+    "bitcoin.org.pl"
+   ],
+   "name_with": "Polskim Stowarzyszeniem Bitcoin",
+   "story": [
+    "Polskie Stowarzyszenie Bitcoin (PSB) zostało powołane 6 czerwca 2013 roku, a 17 października 2013 roku wpisane do Krajowego Rejestru Sądowego. Siedzibą jest Szczecin. O sobie piszą, że zrzeszają ekspertów i użytkowników Bitcoina, edukują, łączą społeczność i zabierają głos w sprawach regulacji w Polsce.",
+    "Według strony stowarzyszenia prezesem zarządu i założycielem jest Filip Pawczyński. PSB prowadzi projekt edukacyjny Anatomia Bitcoina, a w sprawach regulacji reprezentuje środowisko wobec władz podatkowych i regulatorów. W grudniu 2025 roku prezes brał udział w posiedzeniu sejmowego Parlamentarnego Zespołu Proste Podatki o regulacji kryptoaktywów.",
+    "Jesienią 2025 roku PSB razem z nami zachęcało do wsparcia zbiórki „Standard Bitcoina w Polskim Parlamencie”. Zebrano 4 020 315 satoshi od 80 wpłacających, a 8 stycznia 2026 roku 560 egzemplarzy książki z listem otwartym trafiło do Sejmu i Senatu. Samo stowarzyszenie przekazało na kampanię 1 mln satoshi. Wsparło też Bitcoin FilmFest 2026.",
+    "Do stowarzyszenia może dołączyć każda osoba i firma: deklarację składa się online, rozpatruje ją zarząd, a składkę płaci się wyłącznie w bitcoinie przez Lightning (według strony, w grudniu 2026: 100 000 sats rocznie dla osoby i 1 000 000 sats dla firmy)."
+   ],
+   "more_links": [
+    {
+     "label": "Jak dołączyć",
+     "url": "https://bitcoin.org.pl/dolacz/"
+    },
+    {
+     "label": "Anatomia Bitcoina",
+     "url": "https://bitcoin.edu.pl/"
+    },
+    {
+     "label": "Zbiórka Standard Bitcoina na stronie PSB",
+     "url": "https://bitcoin.org.pl/aktualnosci/zbiorka-standard-bitcoina-dla-parlamentu-2025/"
+    },
+    {
+     "label": "Zarząd",
+     "url": "https://bitcoin.org.pl/o-nas/zarzad/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/Bitcoin_org_pl"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/PolskieStowarzyszenieBitcoin"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://www.linkedin.com/company/polskie-stowarzyszenie-bitcoin/",
+     "label": "Polskie Stowarzyszenie Bitcoin"
+    }
+   ]
+  },
+  {
+   "id": "bitcoin-pl",
+   "name": "Bitcoin.pl",
+   "status": "portal · wiadomości",
+   "kind": "friends",
+   "image": "projekty/bitcoin-pl.jpg",
+   "image_alt": "Logo: Bitcoin.pl",
+   "text": "Polski serwis z wiadomościami i poradnikami o Bitcoinie i kryptowalutach: codzienne newsy, kurs BTC w złotych, narzędzia i mapa bitomatów. W styczniu 2026 roku opisał naszą akcję „Standard Bitcoina” dla posłów i senatorów. Pisze o całym rynku krypto, nie tylko o Bitcoinie.",
+   "links": [
+    {
+     "label": "bitcoin.pl",
+     "url": "https://bitcoin.pl/"
+    },
+    {
+     "label": "Tekst o akcji „Standard Bitcoina”",
+     "url": "https://bitcoin.pl/standard-bitcoin-dla-poslow"
+    }
+   ],
+   "origin": "owner request 2026-12-21 (add bitcoin.pl to partners); previously only in content/biblioteka.json as a portal; bitcoin.pl home, /kontakt (redakcja, Blockchain Press sp. z o.o., Kraków), /narzedzia, /rss-i-osadzanie, /standard-bitcoin-dla-poslow opened 2026-12-21; image = logo-white.webp from the site header on its own header colour #0a0a0a (raw in source-archive/project-images/)",
+   "match": [
+    "Bitcoin.pl",
+    "bitcoin.pl"
+   ],
+   "name_with": "Bitcoin.pl",
+   "story": [
+    "Bitcoin.pl to polski serwis informacyjny o Bitcoinie i kryptowalutach. Wydaje go Blockchain Press sp. z o.o. z Krakowa, a redaktorem naczelnym jest Paweł Bińkowski. Serwis publikuje codzienne wiadomości i poradniki od podstaw, pokazuje kurs BTC w złotych i prowadzi ranking giełd z licencją MiCA.",
+    "Poza tekstami ma narzędzia: wykresy ceny bitcoina w złocie, w przeciętnych pensjach i w metrach mieszkania (z danych NBP i GUS), kalkulator opłacalności kopania, mapę kantorów i bitomatów w Polsce oraz kanały RSS. Pisze o całym rynku kryptowalut, nie tylko o Bitcoinie, i część tekstów oznacza jako artykuły sponsorowane.",
+    "W styczniu 2026 roku redaktor Jacek Walewski opisał naszą akcję: „Standard Bitcoina” dla posłów i senatorów, z cytatem prof. Krzysztofa Piecha, który brał w niej udział."
+   ],
+   "more_links": [
+    {
+     "label": "Narzędzia i kalkulatory",
+     "url": "https://bitcoin.pl/narzedzia"
+    },
+    {
+     "label": "Ranking giełd kryptowalut",
+     "url": "https://bitcoin.pl/ranking-gield-kryptowalut"
+    },
+    {
+     "label": "Mapa kantorów kryptowalut",
+     "url": "https://bitcoin.pl/mapa-kantorow-stacjonarnych"
+    },
+    {
+     "label": "Kontakt i redakcja",
+     "url": "https://bitcoin.pl/kontakt"
+    },
+    {
+     "label": "Nasza akcja w Parlamencie",
+     "internal": "/bitcoin-w-parlamencie/"
+    }
+   ],
+   "social": [
+    {
+     "kind": "x",
+     "url": "https://x.com/Bitcoin_Polska"
+    },
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/bitcoinpl",
+     "label": "bitcoinpl"
+    },
+    {
+     "kind": "instagram",
+     "url": "https://www.instagram.com/bitcoin_pl_official/"
+    },
+    {
+     "kind": "linkedin",
+     "url": "https://pl.linkedin.com/company/bitcoin-pl",
+     "label": "Bitcoin.pl"
+    },
+    {
+     "kind": "tiktok",
+     "url": "https://www.tiktok.com/@bitcoin_pl"
+    }
+   ]
+  },
+  {
    "id": "btcmap",
    "name": "BTC Map Polska",
    "status": "trwa",
@@ -190,7 +326,7 @@
    "status": "partner",
    "kind": "friends",
    "image": "projekty/satsback.jpg",
-   "text": "Cashback w bitcoinie za zakupy online: ponad 600 polskich sklepów, w tym Allegro, Pyszne, Empik, Carrefour i MediaMarkt, oraz tysiące z całej Europy. Wypłaty idą przez Lightning. Satsback wsparł też kampanię Standard Bitcoina. Link poniżej to link partnerski.",
+   "text": "Cashback w bitcoinie za zakupy online: ponad 10 000 sklepów na świecie, w tym polskie Allegro, Pyszne.pl, Empik, Carrefour i MediaMarkt. Wypłaty idą przez Lightning. Satsback wsparł też kampanię Standard Bitcoina. Link poniżej to link partnerski.",
    "links": [
     {
      "label": "satsback.com (link partnerski)",
@@ -951,7 +1087,7 @@
    "kind": "friends",
    "image": "projekty/freedom-publishing.jpg",
    "image_alt": "Logo Freedom Publishing",
-   "text": "Polskie wydawnictwo z Wrocławia, od 2021 roku wydaje książki o wolności, ekonomii i biznesie. To oni wydali polskie „Standard Bitcoina” Saifedeana Ammousa i dali nam dobrą cenę na 560 egzemplarzy dla posłów i senatorów.",
+   "text": "Polskie wydawnictwo z Wrocławia, które wydaje książki o wolności, ekonomii i biznesie, także o Bitcoinie i pieniądzu. To oni wydali polskie „Standard Bitcoina” Saifedeana Ammousa i dali nam dobrą cenę na 560 egzemplarzy dla posłów i senatorów.",
    "links": [
     {
      "label": "wydawnictwofp.pl",

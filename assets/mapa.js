@@ -2,14 +2,18 @@
    Built by build.py btcmap_app(); data from tools/fetch_btcmap.py. No cookies, no tracking; map tiles from OpenStreetMap. */
 (function () {
   "use strict";
+  var EN = document.documentElement.lang === "en";   // English pages (/en/) get English labels
+  function tx(pl, en) { return EN ? en : pl; }
   var CATS = [
-    ["jedzenie", "Jedzenie i picie"], ["sklepy", "Sklepy"], ["uslugi", "Usługi"], ["zdrowie", "Zdrowie i uroda"],
-    ["nocleg", "Noclegi"], ["rozrywka", "Sport i rozrywka"], ["kantor", "Kantory"], ["atm", "Bankomaty BTC"]
+    ["jedzenie", tx("Jedzenie i picie", "Food and drink")], ["sklepy", tx("Sklepy", "Shops")], ["uslugi", tx("Usługi", "Services")],
+    ["zdrowie", tx("Zdrowie i uroda", "Health and beauty")], ["nocleg", tx("Noclegi", "Accommodation")],
+    ["rozrywka", tx("Sport i rozrywka", "Sport and entertainment")], ["kantor", tx("Kantory", "Currency exchanges")],
+    ["atm", tx("Bankomaty BTC", "Bitcoin ATMs")]
   ];
   var CAT_LABEL = {}; CATS.forEach(function (c) { CAT_LABEL[c[0]] = c[1]; });
   var DEFAULT_OFF = { atm: true, kantor: true };   // "where can I pay": merchants first, exchanges on request
-  var PAYS = [["ln", "⚡ Lightning"], ["oc", "₿ On-chain"], ["nfc", "Zbliżeniowo"]];
-  var GROUPS = [["city", "miasta"], ["woj", "województwa"], ["c", "rodzaju"]];
+  var PAYS = [["ln", "⚡ Lightning"], ["oc", "₿ On-chain"], ["nfc", tx("Zbliżeniowo", "Contactless")]];
+  var GROUPS = [["city", tx("miasta", "city")], ["woj", tx("województwa", "region")], ["c", tx("rodzaju", "type")]];
   var DAY = 864e5;
 
   function el(tag, attrs, kids) {
@@ -25,8 +29,14 @@
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ł/g, "l"); }
   function age(v) { return v ? (Date.now() - Date.parse(v)) / DAY : Infinity; }
   function ageLabel(v) {
-    if (!v) return "niepotwierdzone";
+    if (!v) return tx("niepotwierdzone", "not confirmed");
     var d = age(v);
+    if (EN) {
+      if (d < 45) return "confirmed recently";
+      if (d < 365) return "confirmed " + Math.round(d / 30) + " months ago";
+      var yy = Math.floor(d / 365);
+      return "confirmed " + (yy === 1 ? "a year" : yy + " years") + " ago";
+    }
     if (d < 45) return "potwierdzone niedawno";
     if (d < 365) return "potwierdzone " + Math.round(d / 30) + " mies. temu";
     var y = Math.floor(d / 365);
@@ -54,7 +64,7 @@
     var map = L.map(mapBox, { scrollWheelZoom: false, zoomControl: true, attributionControl: true }).setView([52.07, 19.48], 6);
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · dane: <a href="https://btcmap.org/country/pl">BTC Map</a>'
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' + tx("dane", "data") + ': <a href="https://btcmap.org/country/pl">BTC Map</a>'
     }).addTo(map);
     mapBox.addEventListener("click", function () { map.scrollWheelZoom.enable(); }, { once: true });
     var cluster = L.markerClusterGroup({
@@ -71,25 +81,25 @@
       if (lockCity) all = all.filter(function (p) { return p.city === lockCity; });
 
       // ---- controls
-      var search = el("input", { type: "search", class: "bmap__q", placeholder: "Szukaj: nazwa, ulica, miasto", "aria-label": "Szukaj miejsca", value: st.q });
-      var catBox = el("div", { class: "bmap__chips", role: "group", "aria-label": "Rodzaj miejsca" });
-      var payBox = el("div", { class: "bmap__chips", role: "group", "aria-label": "Sposób płatności" });
+      var search = el("input", { type: "search", class: "bmap__q", placeholder: tx("Szukaj: nazwa, ulica, miasto", "Search: name, street, city"), "aria-label": tx("Szukaj miejsca", "Search places"), value: st.q });
+      var catBox = el("div", { class: "bmap__chips", role: "group", "aria-label": tx("Rodzaj miejsca", "Type of place") });
+      var payBox = el("div", { class: "bmap__chips", role: "group", "aria-label": tx("Sposób płatności", "Payment method") });
       var cityNames = {};
       all.forEach(function (p) { if (p.city) cityNames[p.city] = (cityNames[p.city] || 0) + 1; });
-      var citySel = el("select", { "aria-label": "Miasto" }, [el("option", { value: "", text: "Cała Polska" })]);
+      var citySel = el("select", { "aria-label": tx("Miasto", "City") }, [el("option", { value: "", text: tx("Cała Polska", "All of Poland") })]);
       Object.keys(cityNames).sort(function (a, b) { return cityNames[b] - cityNames[a] || a.localeCompare(b, "pl"); }).forEach(function (c) {
         citySel.appendChild(el("option", { value: c, text: c + " (" + cityNames[c] + ")" }));
       });
       citySel.value = st.city;
-      var freshSel = el("select", { "aria-label": "Kiedy potwierdzone" }, [
-        el("option", { value: "", text: "Wszystkie potwierdzenia" }),
-        el("option", { value: "1", text: "Potwierdzone w ostatnim roku" }),
-        el("option", { value: "2", text: "Potwierdzone w ostatnich 2 latach" })]);
+      var freshSel = el("select", { "aria-label": tx("Kiedy potwierdzone", "When confirmed") }, [
+        el("option", { value: "", text: tx("Wszystkie potwierdzenia", "Any confirmation date") }),
+        el("option", { value: "1", text: tx("Potwierdzone w ostatnim roku", "Confirmed in the last year") }),
+        el("option", { value: "2", text: tx("Potwierdzone w ostatnich 2 latach", "Confirmed in the last 2 years") })]);
       freshSel.value = st.fresh;
-      var groupSel = el("select", { "aria-label": "Grupuj listę" });
-      GROUPS.forEach(function (g) { groupSel.appendChild(el("option", { value: g[0], text: "Grupuj według " + g[1] })); });
+      var groupSel = el("select", { "aria-label": tx("Grupuj listę", "Group the list") });
+      GROUPS.forEach(function (g) { groupSel.appendChild(el("option", { value: g[0], text: tx("Grupuj według ", "Group by ") + g[1] })); });
       groupSel.value = st.group;
-      var reset = el("button", { type: "button", class: "bmap__reset", text: "Wyczyść filtry" });
+      var reset = el("button", { type: "button", class: "bmap__reset", text: tx("Wyczyść filtry", "Clear filters") });
 
       function chip(box, key, label, on, kind) {
         var b = el("button", { type: "button", "aria-pressed": on ? "true" : "false", "data-key": key },
@@ -106,7 +116,7 @@
         if (!DEFAULT_OFF[c[0]] && all.some(function (p) { return p.c === c[0]; })) chip(catBox, c[0], c[1], st.cats[c[0]], "cat");
       });
       // ATMs and exchanges: one switch for both
-      if (all.some(function (p) { return DEFAULT_OFF[p.c]; })) chip(catBox, "exch", "Bankomaty i kantory", st.cats.atm || st.cats.kantor, "exch");
+      if (all.some(function (p) { return DEFAULT_OFF[p.c]; })) chip(catBox, "exch", tx("Bankomaty i kantory", "ATMs and exchanges"), st.cats.atm || st.cats.kantor, "exch");
       PAYS.forEach(function (p) { chip(payBox, p[0], p[1], st.pays[p[0]], "pay"); });
 
       tools.appendChild(el("div", { class: "bmap__row" }, [search, lockCity ? null : citySel, freshSel, groupSel]));
@@ -151,17 +161,17 @@
       }
 
       function card(p, inPopup) {
-        var pays = [p.ln ? "⚡ Lightning" : "", p.oc ? "₿ on-chain" : "", p.nfc ? "zbliżeniowo" : ""].filter(Boolean).join(" · ");
+        var pays = [p.ln ? "⚡ Lightning" : "", p.oc ? "₿ on-chain" : "", p.nfc ? tx("zbliżeniowo", "contactless") : ""].filter(Boolean).join(" · ");
         var where = [p.a, p.city && (!p.a || p.a.indexOf(p.city) < 0) ? p.city : ""].filter(Boolean).join(", ");
         var links = [
           '<a href="https://btcmap.org/merchant/' + p.id + '" rel="noopener">BTC Map</a>',
-          '<a href="https://www.openstreetmap.org/?mlat=' + p.lat + "&mlon=" + p.lon + "#map=18/" + p.lat + "/" + p.lon + '" rel="noopener">Mapa OSM</a>',
-          p.web ? '<a href="' + encodeURI(p.web) + '" rel="noopener nofollow">Strona</a>' : ""
+          '<a href="https://www.openstreetmap.org/?mlat=' + p.lat + "&mlon=" + p.lon + "#map=18/" + p.lat + "/" + p.lon + '" rel="noopener">' + tx("Mapa OSM", "OSM map") + '</a>',
+          p.web ? '<a href="' + encodeURI(p.web) + '" rel="noopener nofollow">' + tx("Strona", "Website") + '</a>' : ""
         ].filter(Boolean).join(" ");
         var esc = function (s) { return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
         return '<div class="bmap-card' + (inPopup ? " bmap-card--pop" : "") + '">' +
           '<span class="bmap-card__meta">' + esc(CAT_LABEL[p.c]) + (p.op ? " · " + esc(p.op) : "") + "</span>" +
-          (inPopup ? "<strong>" + esc(p.n) + "</strong>" : '<button type="button" class="bmap-card__go" aria-label="Pokaż na mapie: ' + esc(p.n) + '">' + esc(p.n) + "</button>") +
+          (inPopup ? "<strong>" + esc(p.n) + "</strong>" : '<button type="button" class="bmap-card__go" aria-label="' + tx("Pokaż na mapie: ", "Show on the map: ") + esc(p.n) + '">' + esc(p.n) + "</button>") +
           (where ? '<span class="bmap-card__addr">' + esc(where) + "</span>" : "") +
           (pays ? '<span class="bmap-card__pay">' + pays + "</span>" : "") +
           (p.oh && inPopup ? '<span class="bmap-card__oh">' + esc(p.oh) + "</span>" : "") +
@@ -212,12 +222,12 @@
       function renderList(shown) {
         list.innerHTML = "";
         if (!shown.length) {
-          list.appendChild(el("p", { class: "bmap__empty", text: "Nic nie pasuje do filtrów. Wyczyść je albo dodaj miejsce na BTC Map." }));
+          list.appendChild(el("p", { class: "bmap__empty", text: tx("Nic nie pasuje do filtrów. Wyczyść je albo dodaj miejsce na BTC Map.", "Nothing matches the filters. Clear them or add a place on BTC Map.") }));
           return;
         }
         var key = st.group, groups = {};
         shown.forEach(function (p) {
-          var g = key === "c" ? CAT_LABEL[p.c] : (p[key] || (key === "woj" ? "Bez województwa" : "Bez miasta"));
+          var g = key === "c" ? CAT_LABEL[p.c] : (p[key] || (key === "woj" ? tx("Bez województwa", "No region") : tx("Bez miasta", "No city")));
           (groups[g] = groups[g] || []).push(p);
         });
         var names = Object.keys(groups).sort(function (a, b) { return groups[b].length - groups[a].length || a.localeCompare(b, "pl"); });
@@ -241,7 +251,7 @@
 
       update(true);
     }).catch(function () {
-      list.innerHTML = '<p class="bmap__empty">Nie udało się wczytać danych. Zobacz mapę na <a href="https://btcmap.org/country/pl">btcmap.org</a>.</p>';
+      list.innerHTML = '<p class="bmap__empty">' + tx("Nie udało się wczytać danych. Zobacz mapę na ", "Could not load the data. See the map on ") + '<a href="https://btcmap.org/country/pl">btcmap.org</a>.</p>';
     });
   }
 

@@ -1,0 +1,101 @@
+{
+ "checked": "2026-10-23",
+ "categories": [
+  {
+   "id": "organizacje",
+   "title": "Organizations and networks",
+   "items": [
+    {
+     "title": "TwentyOne",
+     "author": "Gigi",
+     "type_label": "community network",
+     "url": "https://twentyone.world/",
+     "description_pl": "An international network of local Bitcoin Only communities. Dwadzieścia Jeden is its Polish branch.",
+     "image": "projekty/twentyone.jpg"
+    }
+   ]
+  },
+  {
+   "id": "wydarzenia",
+   "title": "Events and meetups",
+   "items": [
+    {
+     "title": "BitcoinWalk Warsaw",
+     "type_label": "walk, Saturdays 11:30",
+     "url": "https://bitcoinwalk.org/warszawa",
+     "description_pl": "A weekly walk and talk about Bitcoin, meeting at the Great Fountain in the Saxon Garden. English speakers are welcome too.",
+     "image": "projekty/bitcoinwalk-waw.jpg"
+    },
+    {
+     "title": "Bitcoin Warsaw",
+     "type_label": "Meetup, Mondays 18:00",
+     "url": "https://www.meetup.com/bitcoin-warsaw/",
+     "description_pl": "A multilingual group for Warsaw events. On Mondays it is Bitcoin Café: a meeting in small groups, no presentations, built around your questions.",
+     "image": "projekty/bitcoin-warsaw.jpg"
+    },
+    {
+     "title": "Poznań BitcoinWalk · Spacery ku wolności (Walks Toward Freedom)",
+     "type_label": "walk, Poznań",
+     "url": "https://www.meetup.com/poz21m/",
+     "description_pl": "Bitcoin walks around Poznań. We usually meet at Skwer Jana Suwarta (Ewangelicka Street). Dates are on Meetup and in our Poznań group.",
+     "image": "projekty/poz21m.jpg"
+    }
+   ]
+  },
+  {
+   "id": "spolecznosci",
+   "title": "Chats and communities",
+   "items": [
+    {
+     "title": "Dwadzieścia Jeden on Telegram",
+     "type_label": "Telegram, by invitation",
+     "url": "{B}/dolacz-do-nas/#invite",
+     "description_pl": "Our main chat, with threads on meetups, Bitcoin in Polish, Nostr, technology, P2P and memes. You join by invitation: leave your email or npub in the form and we will get back to you with a link.",
+     "image": "projekty/telegram-21.jpg"
+    },
+    {
+     "title": "Dwadzieścia Jeden Poznań on Telegram",
+     "type_label": "Telegram, by invitation",
+     "url": "{B}/dolacz-do-nas/#invite",
+     "description_pl": "A local chat for Poznań bitcoiners about walks and meetups in the city. Also by invitation through the form: when we get back to you, say you want the Poznań group.",
+     "image": "projekty/telegram-poznan.jpg"
+    },
+    {
+     "title": "Dwadzieścia Jeden on Nostr",
+     "type_label": "Armada, Nostr",
+     "url": "https://armada.buzz/c/50bb9c75a72e30c95c2a0cd7e3b4bf39e6e3b81faa9d5bf65aa25a10dc5b21c6/4e95853f368df5a47d306a7ab7233e3c5451b7ef55279417498fa9be7c7c5c4d/m/6f327e5556b324781f4c9e48f575c8a2f7b1dc6c2a5b1e9463c93e1d3ef1e15b",
+     "description_pl": "Our community on Armada: a Nostr-based chat, encrypted, with no server owner. All you need is a Nostr key.",
+     "image": "projekty/armada.jpg"
+    },
+    {
+     "title": "BitcoinWalk Warsaw on Nostr",
+     "type_label": "Nostr (Flotilla)",
+     "url": "https://app.flotilla.social/join?r=warszawa.bitcoinwalk.org&c=OWY8E116",
+     "description_pl": "The chat of the Warsaw walks, run on Nostr.",
+     "image": "projekty/flotilla.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tlumaczenia",
+   "title": "Help translate",
+   "intro": "Since 2023, the “Bitcoin po Polsku” (Bitcoin in Polish) thread in our chat has coordinated translations of wallets, tools and texts. We helped as translators on some of the materials on this site. Anyone can add a few sentences.",
+   "items": [
+    {
+     "title": "SeedSigner on Transifex",
+     "type_label": "translation",
+     "url": "https://explore.transifex.com/seedsigner/seedsigner/",
+     "description_pl": "An open translation project for SeedSigner, a transaction-signing device you build yourself.",
+     "image": "projekty/seedsigner.jpg"
+    },
+    {
+     "title": "Bitcoin Core on Transifex",
+     "type_label": "translation",
+     "url": "https://explore.transifex.com/bitcoin/bitcoin/",
+     "description_pl": "The Polish version of the Bitcoin Core interface. Fixes and updates are always welcome.",
+     "image": "projekty/bitcoin-core.jpg"
+    }
+   ]
+  }
+ ]
+}

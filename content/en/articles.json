@@ -1,0 +1,237 @@
+[
+ {
+  "slug": "proof-of-keys-3-stycznia-doroczny-test-zaufania-dla-bitcoina-i-dla-ciebie",
+  "kind": "post",
+  "title": "Proof of Keys (January 3): the annual “trust test” for Bitcoin and for you",
+  "published": "2026-01-03",
+  "updated": "2026-01-03",
+  "tags": [
+   "Articles"
+  ],
+  "excerpt": "Proof of Keys falls on January 3 and means withdrawing your bitcoin from custodial platforms (exchanges, brokers, fintech apps) to a wallet whose keys only you control. Trace Mayer proposed the initiative as a practical reminder that the point of Bitcoin is not having to trust intermediaries.\n\nThis text is for you if:\n\n 1. You keep funds “with someone”, but you don’t do Proof of Keys (out of convenience, “because it works”, “because I’m only holding”).\n 2. You don’t know what Proof of Keys is and want to understand,",
+  "feature_image": "{B}/assets/media/images/2026/01/07EAA269-8A21-4CD2-BE9C-967F02E8DA72.png",
+  "html": "<p><em>Proof of Keys</em> falls on January 3 and means withdrawing your bitcoin from custodial platforms (exchanges, brokers, <em>fintech</em> apps) to a wallet whose keys only you control. Trace Mayer proposed the initiative as a practical reminder that the point of Bitcoin is not having to trust intermediaries.</p><p>This text is for you if:</p><ol><li>You keep funds “with someone”, but you don’t do Proof of Keys (out of convenience, “because it works”, “because I’m only holding”).</li><li>You don’t know what Proof of Keys is and want to understand what it is about.</li></ol><p><strong>The blunt truth first: if you don’t have the keys, you don’t have the coins</strong></p><figure class=\"video\"><div class=\"video__frame\" data-yt=\"gB4wrX2iICA\"><a class=\"video__poster\" href=\"https://www.youtube.com/watch?v=gB4wrX2iICA\" rel=\"noopener\"><img src=\"https://i.ytimg.com/vi/gB4wrX2iICA/hqdefault.jpg\" alt=\"\" loading=\"lazy\"><span class=\"video__play\" aria-hidden=\"true\"></span><span class=\"video__title\">Andreas Antonopoulos: &quot;Not your keys, not your Bitcoin&quot;</span></a></div></figure><p>“Not your keys, not your coins.”</p><p>If your bitcoin sits on an exchange or in an app, the platform holds the private keys, and you have, at most, a claim in its database (a so-called <em>IOU</em>). The name <em>Proof of Keys</em> comes from the fact that to own funds, they must sit at an address generated from a private <a href=\"https://youtu.be/gB4wrX2iICA?si=OqcwThKh6HPfrPor\">key</a> that you hold.&nbsp;</p><p>Do you realize the risk of handing control of your money to someone else? Here is what to consider. A custodian can:</p><ul><li>become insolvent,</li><li>block withdrawals,</li><li>change its terms of service,</li><li>“lend out” your funds,</li><li>fall victim to a hack, fraud or its own stupidity,</li><li>comply with capital control rules imposed by a regulator.</li></ul><p>If any of these risks materializes, you may lose your funds.</p><p><em>Proof of Keys</em> is meant to be a regular, public “I’m checking”: something like a scheduled “bank run” that reveals whether the custodian really has the funds it claims to have and will pay them out on demand.</p><p><strong>Why do it if “my exchange is fine”?</strong></p><p>Because the biggest collapses usually gave almost no warning until the last day. FTX illustrates custodial risk well: customer deposits were used for risky activities, and when withdrawals came, the system fell apart.&nbsp;</p><p>And here is the important part: Proof of Keys works as pressure on the market. When people actually withdraw their funds, they are ready to take responsibility into their own hands and show that they demand full backing from an intermediary, even a temporary one, and not just accounting promises.</p><p><strong>Who is Proof of Keys for?</strong></p><p>If you:</p><ul><li>keep funds on an exchange (Polish or foreign),</li><li>use an app or fintech,</li><li>have long-term savings in bitcoin,</li></ul><p>…then Proof of Keys is for you.</p><p><strong>How to do it?</strong></p><ol><li>Set up a wallet where you hold the seed/keys (software or hardware).</li><li>Make an offline copy of the seed (not in the cloud or in screenshots).</li><li>On the exchange, make a test withdrawal of a small amount to your address.</li><li>Only then withdraw the rest.</li></ol><p>The goal is simple: your bitcoin should be in a wallet to which only you have the keys.</p><p>Treat it as a ritual of financial hygiene. <strong>Once a year</strong> you tidy up your own finances, check that you can withdraw (procedures, limits, 2FA) and verify that your seed backup works (without putting everything at risk).</p><p><strong>Checklist for advanced users</strong></p><p>If you already hold in self-custody, Proof of Keys still makes sense as an operational test:</p><ul><li>Can you restore your wallet from the seed on a clean device?</li><li>Do you have a sensible backup model (e.g. 2 copies in different locations)?</li><li>Do you understand where you keep your “passphrase” (if you use one) and what happens if you lose it?</li><li>Are you avoiding large amounts on a hot wallet “because it’s convenient”?</li><li>Are your UTXOs not extremely fragmented (raising the cost of future transactions)?</li></ul><p>And most important: Proof of Keys is not about “withdrawing and coming back an hour later”. It is about <strong>really moving the risk from the intermediary to yourself</strong> (which means: having the procedure mastered).</p><p><strong>The most common mistakes:</strong></p><ul><li>Withdrawing without a test (wrong address).</li><li>A seed in the cloud / a photo of the seed (that is asking to be robbed).</li><li>Leaving everything on the exchange because “KYC and regulations exist”: regulations do not guarantee solvency.</li><li>Confusing an “exchange account” with a wallet: an account is an entry in a database, a wallet is keys. &nbsp;</li></ul><p><strong>Do one thing</strong></p><p>On January 3, withdraw bitcoin from a custodial platform to an address whose keys only you hold. That is the whole idea of Proof of Keys.&nbsp;</p><p>Don’t let convenience win over security and responsibility. That is exactly the weakness that every future “unexpected” bankruptcy and withdrawal freeze preys on.</p>",
+  "source": "https://dwadziesciajeden.pl/proof-of-keys-3-stycznia-doroczny-test-zaufania-dla-bitcoina-i-dla-ciebie/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "proof-of-keys-january-3"
+ },
+ {
+  "slug": "standard-bitcoina-w-polskim-parlamencie",
+  "kind": "post",
+  "title": "The Bitcoin Standard in the Polish Parliament",
+  "published": "2025-10-30",
+  "updated": "2026-01-08",
+  "tags": [
+   "Fundraisers"
+  ],
+  "excerpt": "We want to give members of parliament a solid grounding in the nature of money and inflation, and in the innovation Bitcoin brings, so that decisions about the future of digital finance in Poland are made thoughtfully, responsibly and in a way that supports growth.",
+  "feature_image": null,
+  "html": "<p><strong>The Bitcoin Standard in the Polish Parliament</strong> is an educational campaign that aims to <strong>fund the purchase and delivery of 560 copies of “The Bitcoin Standard” by Saifedean Ammous</strong>: one for every Polish member of parliament and senator.</p><p>We want to <strong>give members of parliament a solid grounding in the nature of money, inflation and the innovation that </strong><a href=\"{B}/assets/media/files/2023/02/bitcoin_pl.pdf\" rel=\"noreferrer\"><strong>Bitcoin</strong></a> brings, so that decisions about the future of digital finance in Poland are made thoughtfully, responsibly and in a way that supports growth.</p><p>The book comes with an <strong>open letter</strong> in which, in a spirit of dialogue and constructiveness, we appeal for reflection on the direction of Polish economic and technology policy. It is an invitation to a conversation across divisions about an opportunity we can seize if we learn about the potential of Bitcoin as sound, inflation-resistant money for the digital age.</p><h2 id=\"przeczytaj-list-otwarty\">Read the open letter</h2><a class=\"file-card\" href=\"{B}/assets/media/files/2026/01/List-otwarty-do-Pos----w-i-Senator--w-Standard-Bitcoina-1.pdf\" download><span class=\"file-card__icon\" aria-hidden=\"true\">PDF</span><span class=\"file-card__body\"><span class=\"file-card__title\">Open letter to Members of Parliament and Senators: The Bitcoin Standard</span><span class=\"file-card__meta\">PDF file · 154 KB</span></span></a><h2 id=\"zobacz-film\">Watch the video</h2><figure class=\"video\"><div class=\"video__frame\" data-yt=\"O6e7Lg7X62Y\"><a class=\"video__poster\" href=\"https://www.youtube.com/watch?v=O6e7Lg7X62Y\" rel=\"noopener\"><img src=\"https://i.ytimg.com/vi/O6e7Lg7X62Y/hqdefault.jpg\" alt=\"\" loading=\"lazy\"><span class=\"video__play\" aria-hidden=\"true\"></span><span class=\"video__title\">Bitcoin for Poland #BitcoinStandardPL #BitcoinWSejmie</span></a></div></figure><h2 id=\"sk%C4%85d-ten-pomys%C5%82\">Where does the idea come from?</h2><details class=\"toggle\"><summary>Where does the idea come from?</summary><p>In recent weeks the Polish Sejm (the lower house of parliament) has been debating the national implementation of the EU crypto-asset market regulation (MiCA). The proposals in the draft, which runs to hundreds of pages, raise serious concerns because of their complexity and the severity of the penalties they foresee.</p><p>Such an approach risks freezing innovation in services and products related to digital money in Poland for many years. At a time when the world is adapting ever faster to a new, decentralized financial reality, Poland cannot afford decisions made without knowledge and understanding of a phenomenon that is already shaping the global economic system.</p><p><strong>Why does it matter now?</strong></p><p>Poland has huge potential to become a place where financial innovation grows in line with the law, not despite it. Homegrown Bitcoin companies already pay taxes, employ specialists and export technology used around the world. All it takes is not getting in the way. All it takes is making law based on knowledge, not on fear.</p><p>Overly restrictive regulation will not stop Bitcoin’s development, but it will stop Polish entrepreneurs, engineers and creators, who will be forced to work abroad instead of building at home. That is a loss we cannot afford.</p><p><strong>Our message</strong></p><p>We are not running a political campaign. We are running a <strong>campaign of knowledge</strong>, because only knowledge can protect Poland from legislative mistakes that would close the door to a historic economic opportunity.</p><p><strong>Join the initiative</strong></p><p>By supporting the <a href=\"https://geyser.fund/project/bitcoinparliamentpl\" rel=\"noreferrer\">campaign on Geyser</a>, you help buy and send the books to all members of the Polish parliament.</p><p>Every copy is an investment in better decisions, in the future of innovation, and in a Poland that knows how to understand before it starts to regulate.</p><p><strong>The team behind the initiative “The Bitcoin Standard in the Polish Parliament”</strong></p></details>",
+  "source": "https://dwadziesciajeden.pl/standard-bitcoina-w-polskim-parlamencie/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "bitcoin-standard-in-polish-parliament"
+ },
+ {
+  "slug": "poznan",
+  "kind": "post",
+  "title": "Poznań",
+  "published": "2025-02-01",
+  "updated": "2025-02-01",
+  "tags": [
+   "Cities"
+  ],
+  "excerpt": "In Poznań we organize as a Bitcoin Walk. See the links below:\n\n\nTelegram\n\nDwadzieścia Jeden Bitcoin - PoznańPoznań group of the Bitcoin maximalist communityTelegram\n\n\nMeetup\n\nPoznań BitcoinWalk | MeetupWe invite you to a walk where Bitcoin enthusiasts meet in nature and talk about what school never taught us: what money is, how it works, and what its future will be. Walks let you step away from screens, get some fresh",
+  "feature_image": null,
+  "html": "<p>In Poznań we organize as a <strong>Bitcoin Walk</strong> - see the links below:</p><h3 id=\"telegram\">Telegram</h3><a class=\"link-card\" href=\"https://t.me/DwadziesciaJedenPoznan\" rel=\"noopener\"><span class=\"link-card__source\">Telegram</span><span class=\"link-card__title\">Dwadzieścia Jeden Bitcoin - Poznań</span><span class=\"link-card__desc\">Poznań group of the Bitcoin maximalist community</span></a><h3 id=\"meetup\">Meetup</h3><a class=\"link-card\" href=\"https://www.meetup.com/pl-PL/pozna%C5%84-bitcoinwalk/\" rel=\"noopener\"><span class=\"link-card__source\">Meetup</span><span class=\"link-card__title\">Poznań BitcoinWalk | Meetup</span><span class=\"link-card__desc\">We invite you to a walk where Bitcoin enthusiasts meet in nature and talk about what school never taught us: what money is, how it works, and what its future will be.…</span></a><h3 id=\"bitcoinwalk\">BitcoinWalk</h3><a class=\"link-card\" href=\"https://bitcoinwalk.org/poznan/\" rel=\"noopener\"><span class=\"link-card__source\">BitcoinWalk</span><span class=\"link-card__title\">BitcoinWalk in Poznan</span><span class=\"link-card__desc\">Join the BitcoinWalk in Poznań! Walk, talk about Bitcoin, learn and listen to what others have to say. BitcoinWalk is fresh air and interesting conversations about the financial revolution. It is a great place to…</span></a><h3 id=\"btcmap\">BTCMap</h3>\n<div class=\"map-embed\"><iframe title=\"BTC Map\" loading=\"lazy\" allow=\"geolocation\" allowfullscreen src=\"https://btcmap.org/communities/map?community=dwadzieścia-jeden-poznań\"></iframe></div>",
+  "source": "https://dwadziesciajeden.pl/poznan/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "poznan"
+ },
+ {
+  "slug": "krakow",
+  "kind": "post",
+  "title": "Kraków",
+  "published": "2025-02-01",
+  "updated": "2025-02-01",
+  "tags": [
+   "Cities"
+  ],
+  "excerpt": "We invite you to meet up in Kraków. It is not another conference, more a relaxed conversation about what fascinates us. If Bitcoin is not just numbers for you but a passion, join us to share your thoughts, listen to others and simply have a good time in a friendly atmosphere.\n\n\nMeetup\n\nKraków Bitcoin Meetup | MeetupThe Kraków Bitcoin Meetup is an initiative for Bitcoin enthusiasts in Krakow, Poland, organized by [21 Bitcoin Polska](https://dwadziesciajeden.pl/) and [Sat",
+  "feature_image": null,
+  "html": "<p>We invite you to meet up in Kraków. It is not another conference, more a relaxed conversation about what fascinates us. If Bitcoin is not just numbers for you but a passion, join us to share your thoughts, listen to others and simply have a good time in a friendly atmosphere.</p><h3 id=\"meetup\">Meetup</h3><a class=\"link-card\" href=\"https://www.meetup.com/pl-PL/krakow-bitcoin-meetup/\" rel=\"noopener\"><span class=\"link-card__source\">Meetup</span><span class=\"link-card__title\">Kraków Bitcoin Meetup | Meetup</span><span class=\"link-card__desc\">The Kraków Bitcoin Meetup is an initiative for Bitcoin enthusiasts in Krakow, Poland, organized by [21 Bitcoin Polska](https://dwadziesciajeden.pl/) and [Satsback.com](https://satsback.com/). The event aims to connect…</span></a>",
+  "source": "https://dwadziesciajeden.pl/krakow/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "krakow"
+ },
+ {
+  "slug": "warszawa",
+  "kind": "post",
+  "title": "Warsaw",
+  "published": "2025-02-01",
+  "updated": "2025-02-01",
+  "tags": [
+   "Cities"
+  ],
+  "excerpt": "We invite you to meet up in the capital. It is not another conference, more a relaxed conversation about what fascinates us. If Bitcoin is not just numbers for you but a passion, join us to share your thoughts, listen to others and simply have a good time in a friendly atmosphere.\n\nSee the meetup.com page below for details and to join the bitcoiners.\n\n\nMeetup\n\nBitcoin Warsaw | MeetupA multi-lingual group for all bitcoin-related events in Warsaw.Signal group:https:",
+  "feature_image": null,
+  "html": "<p>We invite you to meet up in the capital. It is not another conference, more a relaxed conversation about what fascinates us. If Bitcoin is not just numbers for you but a passion, join us to share your thoughts, listen to others and simply have a good time in a friendly atmosphere.</p><p>See the meetup.com page below for details and to join the bitcoiners.</p><h3 id=\"meetup\">Meetup</h3><a class=\"link-card\" href=\"https://www.meetup.com/bitcoin-warsaw/\" rel=\"noopener\"><span class=\"link-card__source\">Meetup</span><span class=\"link-card__title\">Bitcoin Warsaw | Meetup</span><span class=\"link-card__desc\">A multi-lingual group for all bitcoin-related events in Warsaw.</span></a><h3 id=\"btcmap\">BTCMap</h3>\n<div class=\"map-embed\"><iframe title=\"BTC Map\" loading=\"lazy\" allow=\"geolocation\" allowfullscreen src=\"https://btcmap.org/communities/map?community=dwadzieścia-jeden-warszawa\"></iframe></div>",
+  "source": "https://dwadziesciajeden.pl/warszawa/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "warsaw"
+ },
+ {
+  "slug": "bitcoinowa-mapa-polski",
+  "kind": "page",
+  "title": "Bitcoin Map of Poland",
+  "published": "2023-06-16",
+  "updated": "2025-02-01",
+  "tags": [],
+  "excerpt": "A map of places in Poland where you can pay with bitcoin. Anyone can add or verify places. Check whether your city is on it.",
+  "feature_image": null,
+  "html": "<p>On <a href=\"https://btcmap.org/community/dwadzie%C5%9Bcia-jeden\">btcmap.org</a> we look after a map of places in Poland where you can buy with bitcoin. Anyone can add or verify places.</p>\n<div class=\"map-embed\"><iframe title=\"BTC Map\" loading=\"lazy\" allow=\"geolocation\" allowfullscreen src=\"https://btcmap.org/communities/map?community=dwadzieścia-jeden\"></iframe></div>\n<p>The map above covers the whole country, but you can also use or help build the maps of individual <a href=\"{B}/miasta/\" rel=\"noreferrer\">cities</a>.</p>",
+  "source": "https://dwadziesciajeden.pl/bitcoinowa-mapa-polski/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "bitcoin-map-of-poland"
+ },
+ {
+  "slug": "dolacz-do-nas",
+  "kind": "page",
+  "title": "Join us",
+  "published": "2022-11-23",
+  "updated": "2025-10-17",
+  "tags": [],
+  "excerpt": "If you are looking for people you could:\n\n * discuss current events with,\n * get advice or a consultation from,\n * open a Lightning channel with\n * have your memes checked before posting,\n * organize a meetup with,\n * do some Proof-of-Work for the community with (articles, code, guides, ...),\n * look for optimism with instead of moaning about the fall of civilization,\n * warn about a scam with, etc...\n\nJoin our group on Telegram\n\n\nContact\n\n\n\nTwitter/x: @21BitcoinPolska\n\nNostr: npub1cpmvpsqtzxl4px44d",
+  "feature_image": null,
+  "html": "<p>If you are looking for people you could:</p><ul><li>discuss current events with,</li><li>get advice or a consultation from,</li><li>open a Lightning channel with</li><li>have your memes checked before posting,</li><li>organize a meetup with,</li><li>do some <em>Proof-of-Work</em> for the community with (articles, code, guides, ...),</li><li>look for optimism with instead of moaning about the fall of civilization,</li><li>warn about a scam with, etc...</li></ul><p class=\"cta-row\"><a class=\"btn btn--primary\" href=\"https://t.me/dwadziesciajeden\">Join our group on Telegram</a></p><h3 id=\"kontakt\">Contact</h3>\n\n<p>Twitter/x: <a href=\"https://twitter.com/21BitcoinPolska\">@21BitcoinPolska</a>\n<br/>Nostr: <a style=\"font-size: smaller\" href=\"https://primal.net/p/nprofile1qqsvqakqcq93r06sn26ks6626n8yw83jx90cv0csvnq24x57mwpwh4gx83su2\">npub1cpmvpsqtzxl4px44dp4544xwgu0ryv2lscl3qexq42dfakuza02s4fsapc</a>\n<br/>Email: <a href=\"{B}/dolacz-do-nas/#kontakt\">kontakt@dwadziesciajeden.pl</a>\n</p>\n\n<h3 id=\"mapy\">Maps</h3><p>The btcmap.org site keeps data on places where you can buy with bitcoin. We look after the data for Polish locations. Use these maps and join us as a verifier, or add a location: <a href=\"https://btcmap.org/country/pl\" rel=\"noreferrer\">https://btcmap.org/country/pl</a></p>",
+  "source": "https://dwadziesciajeden.pl/dolacz-do-nas/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "join-us"
+ },
+ {
+  "slug": "kim-jestesmy",
+  "kind": "page",
+  "title": "Who are we?",
+  "published": "2022-11-23",
+  "updated": "2022-11-25",
+  "tags": [],
+  "excerpt": "If you watch the world even a little and wonder why our lives are suddenly turning grotesque, you are surely looking for the causes and wondering how to act. Something is wrong with our states, media, political systems, markets. Something is wrong with society, its freedoms, its real influence on reality, and so also with its ambitions, hopes and fears. Something is wrong with our culture, art and customs. Something is wrong with the money we rely on so much.",
+  "feature_image": null,
+  "html": "<p>If you watch the world even a little and wonder why our lives are suddenly turning grotesque, you are surely looking for the causes and wondering how to act. Something is wrong with our states, media, political systems, markets. Something is wrong with society, its freedoms, its real influence on reality, and so also with its ambitions, hopes and fears. Something is wrong with our culture, art and customs. Something is wrong with the money we rely on so much.</p><p>You are not alone. There is a group of people whose members have spent hundreds of hours deepening their knowledge of monetary history, psychology, markets, generational and technological cycles, and the rise and fall of empires. We see, just like the representatives of the <em>Austrian school of economics</em>, that at the root of this degeneration lies broken money. Fiat money, whose chief function is the ability to silently confiscate its value. But that is not its only fatal effect.</p><p>Money with no backing, whose supply is entirely arbitrary, has a much further-reaching effect. It enables states to borrow without limit, to leave budgets unbalanced, and to misallocate capital at the state and private level. You can’t help dreaming of money that would have the virtues of precious metal but none of its flaws, nor the flaws of <em>fiat</em>.</p><p>So take literally one minute to watch an excerpt from an interview with Friedrich von Hayek from 1984.</p><figure class=\"video\"><div class=\"video__frame\" data-yt=\"nswOYo0zUcI\"><a class=\"video__poster\" href=\"https://www.youtube.com/watch?v=nswOYo0zUcI\" rel=\"noopener\"><img src=\"https://i.ytimg.com/vi/nswOYo0zUcI/hqdefault.jpg\" alt=\"\" loading=\"lazy\"><span class=\"video__play\" aria-hidden=\"true\"></span><span class=\"video__title\">Friedrich August von Hayek predicting Bitcoin in 1984 - A Sly Roundabout Way</span></a></div><figcaption><a href=\"https://www.youtube.com/watch?v=nswOYo0zUcI\">Friedrich von Hayek on taking money out of the hands of governments</a></figcaption></figure><aside class=\"callout\"><span aria-hidden=\"true\">💡</span><p>The money that gives <a href=\"https://jesterhodl.com/bitcoin-jest-najwieksza-szansa-na-osiagniecie-wolnosci-za-naszego-zycia/\">a chance to regain freedom in our lifetime</a> is, in our view, Bitcoin.</p></aside><p>But what can you do in a country on the Vistula? Most of the really valuable material is in English: articles, great podcasts, interviews. On top of that, you have to travel abroad for conferences, and in the local media <em>FUD</em> or silence reigns.</p><p>Dwadzieścia Jeden (Twenty-One) is the name of an initiative of Bitcoin maximalists who set themselves the goal of bringing Bitcoin closer to people in Poland. From translating articles and books, through organizing meetups and workshops, to <em>shitposting</em> on Twitter.</p><figure class=\"inline-img\"><img src=\"{B}/assets/media/images/2022/11/aristotle3-2.png\" alt=\"\" loading=\"lazy\"></figure><p>Why is there an Aristotle with <em>laser eyes</em> here? Unlike Plato, he understood that individualism, private property and free will are key to fully experiencing human life. Aristotle, if he were alive, would surely have become a bitcoiner and would be waiting for 100k with us.</p><p><a href=\"{B}/autor/jesterhodl/\">@JesterHodl</a></p><hr><p>You can look up the words in italics on the <a href=\"{B}/slowniczek/\">Glossary</a> page</p>",
+  "source": "https://dwadziesciajeden.pl/kim-jestesmy/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "about-us"
+ },
+ {
+  "slug": "miasta",
+  "kind": "page",
+  "title": "Cities",
+  "published": "2024-02-24",
+  "updated": "2025-02-01",
+  "tags": [
+   "Cities"
+  ],
+  "excerpt": "If you are looking for people you could talk to about any Bitcoin topic, come to our meetups. You will meet people with a wide range of backgrounds, experience and knowledge.",
+  "feature_image": null,
+  "html": "<p>If you are looking for people in your city you could talk to about any Bitcoin topic, come to our <em>meetups</em>, <em>walks</em>, etc. You will meet people with a wide range of backgrounds, experience and knowledge.</p><p>Below you will find pages by city:</p><ul><li><a href=\"{B}/warszawa/\" rel=\"noreferrer\">Warsaw</a></li><li><a href=\"{B}/krakow/\" rel=\"noreferrer\">Kraków</a></li><li><a href=\"{B}/poznan/\" rel=\"noreferrer\">Poznań</a></li></ul><p>If you want to organize a Bitcoin event in your city, we are happy to help with promotion and reaching people through local groups, Nostr, the Orange Pill App, Twitter/X: <a href=\"{B}/dolacz-do-nas/\" rel=\"noreferrer\">Let us know!</a></p>",
+  "source": "https://dwadziesciajeden.pl/miasta/",
+  "origin": "ghost-content-api-2026-10-23",
+  "slug_en": "cities"
+ },
+ {
+  "slug": "meetup-w-warszawie-17-ii-2023",
+  "kind": "post",
+  "title": "Meetup in Warsaw, 17 Feb 2023",
+  "published": "2023-02-08",
+  "updated": "",
+  "tags": [
+   "Meetups"
+  ],
+  "excerpt": "",
+  "feature_image": null,
+  "html": "<h3 id=\"%E2%9A%A1-bitcoiners-in-poland-unite-%E2%9A%A1\">⚡ BITCOINERS IN POLAND, UNITE! ⚡</h3><p>A casual get-together in a bar, a chance for the Bitcoin maxi community in Warsaw to bond.</p><p>Are you fascinated by the revolution happening before our eyes? Are you learning, or do you want to learn, the basics and the finer points of Bitcoin? Does it break your heart to see the popularity of shitcoins, money printing and the decline of freedom in Poland? <strong>Come for a beer!</strong> At BarBazaar you can pay with BTC!</p><p>The meetup is a casual get-together, organized by the 21 Bitcoin Polska group. What is on:</p><p>👉 we will set up a multisig together<br>👉 if you have any gadgets to show: T-shirts, stickers, Coldcards, etc. - bring them and show them off!<br>👉 we will talk about the big BTC event planned in Warsaw, BitcoinFilmFest<br>👉 you can pay with BTC at the venue<br>👉 at 8:30 PM a music jam session starts</p><p><strong>PS. No shitcoins, ponzis, token casinos. It's about #bitcoin revolution of freedom and peace.</strong></p><p>*Join the Bitcoin Maxi community:</p><h3 id=\"link-do-wydarzenia\">Event links:</h3><ul><li><a href=\"https://www.meetup.com/bitcoin-warsaw/events/291489270/\">Meetup</a></li><li><a href=\"https://www.facebook.com/events/919311642711816\">Facebook</a></li></ul><h3 id=\"miejsce\">Place</h3><p><a href=\"https://www.openstreetmap.org/search?query=BarBazaar%20Ząbkowska%2012%20Warszawa\" rel=\"noopener\">BarBazaar, Ząbkowska 12, Warsaw: show on map</a></p>",
+  "source": "https://web.archive.org/web/20231129093908/https://dwadziesciajeden.pl/meetup-w-warszawie-17-ii-2023/",
+  "origin": "wayback-20231129093908",
+  "slug_en": "warsaw-meetup-17-feb-2023"
+ },
+ {
+  "slug": "meetup-w-warszawie-2-xii-2022",
+  "kind": "post",
+  "title": "Meetup in Warsaw, 2 Dec 2022",
+  "published": "2022-11-23",
+  "updated": "",
+  "tags": [
+   "Meetups"
+  ],
+  "excerpt": "",
+  "feature_image": null,
+  "html": "<p>In December 2022 the Bitcoin Only community meets in Warsaw at Bracka 20. Details below:</p><h3 id=\"link-do-wydarzenia\">Event links:</h3><ul><li><strong><a href=\"https://www.meetup.com/bitcoin-warsaw/events/289885182/\">Meetup.com</a></strong></li><li><strong><a href=\"https://www.facebook.com/events/855326005821518/\">Facebook</a></strong></li></ul><h3 id=\"miejsce\">Place</h3><p><a href=\"https://www.openstreetmap.org/search?query=Bracka%2020%20Warszawa\" rel=\"noopener\">Bracka 20, Warsaw: show on map</a></p>",
+  "source": "https://web.archive.org/web/20241205073657/https://dwadziesciajeden.pl/meetup-w-warszawie-2-xii-2022/",
+  "origin": "wayback-20241205073657",
+  "slug_en": "warsaw-meetup-2-dec-2022"
+ },
+ {
+  "slug": "meetup-w-warszawie-4-xi-2022",
+  "kind": "post",
+  "title": "Meetup in Warsaw, 4 Nov 2022",
+  "published": "2022-10-12",
+  "updated": "",
+  "tags": [
+   "Meetups"
+  ],
+  "excerpt": "",
+  "feature_image": null,
+  "html": "<p>In November 2022 the Bitcoin Only community meets in Warsaw at Bracka 20. Details below:</p><h3 id=\"link-do-wydarzenia\">Event link</h3><ul><li><strong><a href=\"http://meetup.com/\">Meetup.com</a>:</strong> <a href=\"https://www.meetup.com/bitcoin-warsaw/events/289394282/\">21 🟠 PL - Bitcoin maxis meetup, Fri, Nov 4, 2022, 6:30 PM | Meetup</a></li><li><strong>Facebook</strong>: <a href=\"https://www.facebook.com/events/362592066057327/\">https://www.facebook.com/events/362592066057327/</a></li></ul><h3 id=\"miejsce\">Place</h3><p><a href=\"https://www.openstreetmap.org/search?query=Bracka%2020%20Warszawa\" rel=\"noopener\">Bracka 20, Warsaw: show on map</a></p>",
+  "source": "https://web.archive.org/web/20241013231525/https://dwadziesciajeden.pl/meetup-w-warszawie-4-xi-2022/",
+  "origin": "wayback-20241013231525",
+  "slug_en": "warsaw-meetup-4-nov-2022"
+ },
+ {
+  "slug": "meetup-we-wroclawiu-12-i-2023",
+  "kind": "post",
+  "title": "Meetup in Wrocław, 12 Jan 2023",
+  "published": "2023-01-09",
+  "updated": "",
+  "tags": [
+   "Meetups"
+  ],
+  "excerpt": "",
+  "feature_image": null,
+  "html": "<p>We are starting the new year with a meetup in Wrocław! See you at Literatka Café, Rynek 56/57. Details below:</p><h3 id=\"link-do-wydarzenia\">Event links:</h3><ul><li><a href=\"https://www.facebook.com/events/856762258944332\"><strong>Facebook</strong></a></li></ul><h3 id=\"miejsce\">Place</h3>\n\n<p><a href=\"https://www.openstreetmap.org/search?query=Rynek%2056%20Wrocław\" rel=\"noopener\">Literatka Café, Rynek 56/57, Wrocław: show on map</a></p>",
+  "source": "https://web.archive.org/web/20240723215407/https://dwadziesciajeden.pl/meetup-we-wroclawiu-12-i-2023/",
+  "origin": "wayback-20240723215407",
+  "slug_en": "wroclaw-meetup-12-jan-2023"
+ },
+ {
+  "slug": "zbieramy-satki-na-wosp",
+  "kind": "post",
+  "title": "Collecting sats for WOŚP! 🧡",
+  "published": "2024-01-15",
+  "updated": "",
+  "tags": [
+   "Fundraisers"
+  ],
+  "excerpt": "",
+  "feature_image": null,
+  "html": "<p>This Sunday, 28 January 2024, join us in celebrating the 32nd finale of the Great Orchestra of Christmas Charity (WOŚP). It inspired us to run an experiment that combines a charity campaign with <em>orange-pilling</em>. In the group of Polish bitcoiners we quickly decided to combine helping “the Orchestra” with our borderless money of freedom: Bitcoin.</p><p>Poles know the cause, and there are many ways to donate. So we decided to test the foreign niche and use bitcoin, our contacts and our “reach” to raise satoshis for this year’s goals of the foundation. A secondary goal is to raise the visibility of Bitcoin among our countrymen as a very effective means of payment for crowdfunding. <em>Orange-pilling</em> that may sprout into interest in bitcoin and what it represents. Can you picture a bitcoinized <strong>Pol'and'rock</strong> in the future? 😉</p><p>So we are reaching out to communities beyond the country!</p><p>On the Bitcoin crowdfunding platform <a href=\"https://geyser.fund/\" rel=\"noreferrer\">Geyser</a> you will find the page of our fundraiser, where we put a lot of information in English. Be sure to take a look and pass it on to your bitcoiner friends abroad.</p><h3 id=\"strona-zbi%C3%B3rki\">Fundraiser page</h3><p><a href=\"https://geyser.fund/project/greatorchestraofchristmascharity\">https://geyser.fund/project/greatorchestraofchristmascharity</a></p><a class=\"link-card\" href=\"https://geyser.fund/project/greatorchestraofchristmascharity\" rel=\"noopener\"><span class=\"link-card__source\">Crowdfunding with Bitcoin</span><span class=\"link-card__title\">Geyser Fund - Crowdfunding with Bitcoin</span><span class=\"link-card__desc\">Geyser is a bitcoin crowdfunding platform that enables campaign creators to launch their projects with rewards and engage their communities with posts and content.</span></a><p>Your support will be appreciated! For every donation of $1 or more you will receive a special badge (<a href=\"https://nostr-nips.com/nip-58\" rel=\"noreferrer\">Badge NIP-58</a>) on the Nostr network as confirmation of your contribution to a worthy cause! This is what my badge looks like:</p><p class=\"note\">(The image from the original post was not preserved in the archive.)</p><p>Our fundraiser stands out for its efficiency. Thanks to our community’s infrastructure, nearly 100% of your donation goes directly to WOŚP’s goals, with no extra Geyser fees. The funds raised will be exchanged into zlotys at the <a href=\"https://quark.house/\" rel=\"noreferrer\">Quark currency exchange office</a> and passed on to the foundation.</p><p>Your contribution can go further! You can spread the word about it on social media. Here is a thread about it on Twitter:</p><a class=\"link-card\" href=\"https://x.com/StackingSaunter/status/1746556448379641961\" rel=\"noopener\"><span class=\"link-card__source\">X · @StackingSaunter</span><span class=\"link-card__title\">Thread about the fundraiser on X</span><span class=\"link-card__desc\">January 14, 2024</span></a><p>Hoping for your involvement, and with heartfelt thanks,<br><strong>JesterHodl</strong></p>",
+  "source": "https://web.archive.org/web/20241113143603/https://dwadziesciajeden.pl/zbieramy-satki-na-wosp/",
+  "origin": "wayback-20241113143603",
+  "slug_en": "sats-for-wosp"
+ },
+ {
+  "slug": "bitcoin-w-parlamencie",
+  "kind": "post",
+  "title": "Bitcoin in Parliament: how 560 books reached members of parliament and senators",
+  "published": "2026-10-23",
+  "updated": "",
+  "tags": [
+   "Articles",
+   "Fundraisers"
+  ],
+  "excerpt": "The full story of the Bitcoin Standard campaign in the Polish Parliament: where the idea came from, how we raised the funds, who helped and what comes next.",
+  "feature_image": "{B}/assets/kronika/2026-01-08_2009269514953793771_2.jpg",
+  "source": "@21BitcoinPolska na X (październik 2025 – styczeń 2026), strona kampanii na dwadziesciajeden.pl, Geyser",
+  "origin": "dwadziesciajeden-2026",
+  "html": "<p class=\"lede\">In autumn 2025 the Polish Sejm (the lower house of parliament) worked on implementing the EU’s MiCA regulation. The draft ran to hundreds of pages, foresaw severe penalties and was written in an atmosphere in which people speak of Bitcoin either badly or not at all. We decided to give every parliamentarian something better than another memo: a book.</p><h2>The idea</h2><p>“The Bitcoin Standard” by Saifedean Ammous is one of the most often recommended books about money and about why Bitcoin matters. It has a Polish edition (Freedom Publishing) and needs no technical knowledge. The goal was simple: <strong>560 copies, one for every member of parliament and senator</strong>, together with an open letter.</p><p>From the start we stressed that this is a <strong>campaign of knowledge, not a political campaign</strong>. We do not back any party. We want the people who write the law on digital money to know what money is, where inflation comes from and what Bitcoin changes.</p><h2>The fundraiser</h2><p>We launched the campaign on 31 October 2025, on the 17th anniversary of the whitepaper’s publication, with an eight-week plan. We raised funds <strong>in bitcoin only</strong>, on the <a href=\"https://geyser.fund/project/bitcoinparliamentpl\" rel=\"noopener\">Geyser</a> platform. Freedom Publishing gave us a very good price for the books.</p><ul><li>The first donors were <strong>Satsback</strong> and <strong>Cryptosteel</strong>.</li><li>The <strong>Polskie Stowarzyszenie Bitcoin (Polish Bitcoin Association)</strong> contributed 1 million satoshis.</li><li>Every donor could write a <strong>personal dedication</strong> to a chosen member of parliament or senator.</li><li>On Fridays at noon we talked about progress on <strong>X Spaces</strong>.</li></ul><p>After ten days we had 70% of the goal. The campaign also resonated abroad: bitcoiners from other countries asked how to do the same at home.</p><h2>Goal reached</h2><p>By 17 December 2025 the fundraiser was closed. <strong>80 people</strong> supported it. 625 copies reached our team: 560 for parliamentarians and a reserve for further education.</p><figure class=\"inline-img inline-img--wide\"><img src=\"{B}/assets/kronika/2025-12-17_2001320953809121791_0.jpg\" alt=\"A stack of cartons with books, a copy of The Bitcoin Standard on top\" loading=\"lazy\"><figcaption>December 2025: the books arrived. Photo: <a href=\"https://x.com/21BitcoinPolska/status/2001320953809121791\" rel=\"noopener\">@21BitcoinPolska</a></figcaption></figure><h2>Delivery</h2><p>By 4 January 2026 all the parcels were packed, each with the open letter. <strong>On the morning of 8 January, 560 copies were delivered to the submission offices of the Sejm and the Senate of Poland</strong>, at the start of a new session.</p><figure class=\"inline-img inline-img--wide\"><img src=\"{B}/assets/kronika/2026-01-08_2009269514953793771_2.jpg\" alt=\"Entrance to the submission desk of the Chancellery of the Sejm and the Senate, Al. Na Skarpie 16\" loading=\"lazy\"><figcaption>8 January 2026, the submission desk of the Chancellery of the Sejm and the Senate. Photo: <a href=\"https://x.com/21BitcoinPolska/status/2009269514953793771\" rel=\"noopener\">@21BitcoinPolska</a></figcaption></figure><p>Four days later, on 12 January, we sent the open letter and a copy of the book to the <strong>President of Poland</strong>.</p><h2>The open letter</h2><p>We attached a letter to every book. In a spirit of dialogue it asks for reflection on the direction of Polish economic and technology policy: that the law on digital money be made on the basis of knowledge, not fear.</p><a class=\"file-card\" href=\"{B}/assets/media/files/2026/01/List-otwarty-do-Pos----w-i-Senator--w-Standard-Bitcoina-1.pdf\" download><span class=\"file-card__icon\" aria-hidden=\"true\">PDF</span><span class=\"file-card__body\"><span class=\"file-card__title\">Open letter to Members of Parliament and Senators</span><span class=\"file-card__meta\">PDF · 154 KB</span></span></a><h2>Accounting</h2><p>On 14 January we published the <a href=\"https://geyser.fund/project/bitcoinparliamentpl/posts/view/5447\" rel=\"noopener\">financial summary of the fundraiser</a>, and on 16 January we discussed the whole campaign on Spaces, together with the people who ran it.</p><h2>In the media</h2><p>The portal Bitcoin.pl wrote about the campaign: <a href=\"https://bitcoin.pl/standard-bitcoin-dla-poslow\" rel=\"noopener\">“The Bitcoin Standard” for members of parliament and senators</a>.</p><h2>What next</h2><p>A book in an MP’s office is only the beginning of a conversation. If you want to help with the next step, write in <a href=\"https://t.me/dwadziesciajeden\" rel=\"noopener\">our chat</a>. The full course of the campaign, day by day, is in the <a href=\"{B}/kronika/\">chronicle</a>, and the original description and video are on the <a href=\"{B}/standard-bitcoina-w-polskim-parlamencie/\">campaign page</a>.</p><p class=\"byline\">Thank you to all 80 donors, Freedom Publishing, Satsback, Cryptosteel and the Polish Bitcoin Association.</p>",
+  "slug_en": "bitcoin-in-parliament"
+ }
+]

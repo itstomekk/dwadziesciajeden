@@ -1,0 +1,69 @@
+{
+ "_note": "Glossary for words set in italics on the old /kim-jestesmy/ page, which linked to a /slowniczek/ page that never existed. Definitions written for this site.",
+ "terms": [
+  {
+   "term": "Austrian school of economics",
+   "def": "A school of economics (Menger, Mises, Hayek, Rothbard) that explains the economy through the actions of people. It warns against the artificial creation of money and credit, because that is what drives the cycles of booms and busts."
+  },
+  {
+   "term": "Fiat (fiduciary money)",
+   "def": "Money with no backing, which has value because the state has decreed it. Its supply depends on decisions by the central bank and the government, so it can grow without limit."
+  },
+  {
+   "term": "FUD",
+   "def": "Fear, Uncertainty, Doubt. This is what we call scaring people about Bitcoin without solid arguments."
+  },
+  {
+   "term": "Shitposting",
+   "def": "Posting memes and light, provocative content. In the Bitcoin world it is often the fastest way to get someone interested in the topic at all."
+  },
+  {
+   "term": "Meetup",
+   "def": "An informal gathering of people interested in Bitcoin, usually in a bar or café. No selling, no talks forced on anyone."
+  },
+  {
+   "term": "Walk (BitcoinWalk)",
+   "def": "A walk combined with a conversation about Bitcoin. An alternative to a meetup: fresh air, fewer screens, more talking."
+  },
+  {
+   "term": "Proof-of-Work",
+   "def": "In Bitcoin: the mechanism in which miners spend real energy to add a block. In the community: real work for the benefit of others, for example an article, a translation, code or a guide."
+  },
+  {
+   "term": "Proof of Keys",
+   "def": "A yearly action on 3 January: withdraw your bitcoin from exchanges and apps to a wallet where only you hold the keys."
+  },
+  {
+   "term": "Self-custody",
+   "def": "Keeping your bitcoin yourself. You hold the private keys, so nobody can freeze or lose your funds for you."
+  },
+  {
+   "term": "Seed (recovery phrase)",
+   "def": "12 or 24 words from which a wallet can be restored. Write them down offline. Whoever has the seed has the bitcoin."
+  },
+  {
+   "term": "Orange pill (orangepilling)",
+   "def": "The moment when someone truly understands what Bitcoin is and why sound money matters. Orangepilling is helping others get to that moment."
+  },
+  {
+   "term": "Bitcoin Only",
+   "def": "The principle that we deal only with Bitcoin. No altcoins, tokens or projects that try to hitch a ride on it."
+  },
+  {
+   "term": "Lightning Network",
+   "def": "Bitcoin's second layer for fast and cheap payments. It works well for small amounts, tips and payments in shops."
+  },
+  {
+   "term": "Nostr",
+   "def": "An open protocol for publishing posts without a central server. Your identity is a pair of keys, not an account at somebody's company."
+  },
+  {
+   "term": "Sats (satoshi)",
+   "def": "The smallest unit of bitcoin: 1 BTC is 100,000,000 satoshis."
+  },
+  {
+   "term": "IOU",
+   "def": "I owe you. A balance on an exchange is a promise of a payout, not bitcoin in your possession."
+  }
+ ]
+}
