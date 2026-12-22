@@ -1,5 +1,14 @@
 # Handoff
 
+## 2026-12-22: English version /en/ (live): how it is built and what is open
+
+- Live-checked 2026-12-22 on dwadziesciajeden.pl: PL|EN switch on every page, `/en/` (48 pages), `/en/rss.xml`, `/en/llms.txt`, `/en/warsaw/` (Regular meetings), `/en/projects/psb/`, `/en/projects/bitcoin-pl/`; Katowice reads "Dwadzieścia Jeden Katowice" in PL and EN; no stray "group:" on Warsaw. The BTC Map community id stays `dwadziścia-jedyn-katowice` (that is its real URL).
+- How it works: `en_site.py` (EN generator, called from `build.py`), `mission_page_en.py`, `content/en/*.json` (mirror of the PL files), `qa/qa_en.py` (12 gates, includes `en-parity`). `en_site.parity()` must print `[]`. A new PL entry needs its EN twin in the same edit. Details in DEVELOPMENT.md ("English version") and the skill `dwadziesciajeden-site`, `references/english-version.md`.
+- Popup is ON since f9c4199 (`INVITE_POPUP` in `build.py`, also used by `en_site.py`); the `en-invite-form` gate handles popup on and off.
+- Translations were checked for structure, Polish words and layout, not read line by line by a native speaker. Unverified English book titles: "Dlaczego Bitcoin" = *The Bullish Case for Bitcoin*, the Parker Lewis essay title in `content/en/projekty.json`.
+- Not built, only proposed: `/start/` and `/en/start/` (newcomer path: Understand, See, Meet, Do). Draft in `private/start-page-proposal.md` (gitignored). Waiting for Tomek's go.
+- Known: `whitepaper_page.py` line 143 has an f-string with a backslash, so `python build.py` fails on Python 3.11; use `python3` (3.14).
+
 ## 2026-12-22: invitation reply reader (live, runs every 2 weeks)
 
 - `signup-worker/reader/`: reads replies to the bot (npub1ql790…) from primal, nos.lol and nostr.mom every 2 weeks, Monday 10:00 (Windows Task Scheduler `Dwadziescia-Jeden-Odpowiedzi-bota`, not a Hermes cron; owner chose 2 weeks, first built as 10 min) and forwards each new one to Tomek's personal npub as a bot DM: sender npub, whether they asked via the form, text. No Telegram link is ever sent; Tomek replies himself from a Nostr client. State/log: `C:\Users\Lenovo\.secrets\dj-invitations\reader-state.json`, `reader.log`; off switch `reader.off`.
