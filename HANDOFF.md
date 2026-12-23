@@ -9,6 +9,11 @@
 - Not built, only proposed: `/start/` and `/en/start/` (newcomer path: Understand, See, Meet, Do). Draft in `private/start-page-proposal.md` (gitignored). Parked by Tomek 2026-12-22: no good idea yet, he will come back to it; do not build it unasked.
 - Known: `whitepaper_page.py` line 143 has an f-string with a backslash, so `python build.py` fails on Python 3.11; use `python3` (3.14).
 
+## 2026-12-22: bot inbox added to the Nostr DM monitor; reader task disabled
+
+- Tomek asked to treat the invitation bot like his other Nostr accounts when DMs are checked. `projects/automation/nostr-dm-inbox/inbox.py` now has identity `dj_bot` (`EXTRA_IDENTITIES`; key DPAPI-encrypted at `.secrets/dj-invitations/nsec.dpapi`), so the weekly scan (cron `845b6f9a9862`, Mon 09:30, GENERAL 2) and any "check my Nostr DMs" request include replies to the bot's greeting. Verified with `scan --identity dj_bot`.
+- Task Scheduler `Dwadziescia-Jeden-Odpowiedzi-bota` is DISABLED (it would duplicate the weekly digest). Code stays in `signup-worker/reader/`; re-enable with `Enable-ScheduledTask`.
+
 ## 2026-12-22: invitation reply reader (live, runs every 2 weeks)
 
 - `signup-worker/reader/`: reads replies to the bot (npub1ql790…) from primal, nos.lol and nostr.mom every 2 weeks, Monday 10:00 (Windows Task Scheduler `Dwadziescia-Jeden-Odpowiedzi-bota`, not a Hermes cron; owner chose 2 weeks, first built as 10 min) and forwards each new one to Tomek's personal npub as a bot DM: sender npub, whether they asked via the form, text. No Telegram link is ever sent; Tomek replies himself from a Nostr client. State/log: `C:\Users\Lenovo\.secrets\dj-invitations\reader-state.json`, `reader.log`; off switch `reader.off`.

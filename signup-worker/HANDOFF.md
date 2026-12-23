@@ -11,3 +11,4 @@
 - Next: check `/admin/export` periodically.
 - 2026-12-22: redeployed (version 09f24e1b-cc2d-4e2c-a200-87fea505e3b8) with the npub greeting DM; live E2E read back from 3 relays; popup is ON on the site. Replies to the greeting go to the bot inbox and nobody reads it yet.
 - 2026-12-22: reply reader added (`reader/`), Task Scheduler every 10 min (changed to every 2 weeks, task renamed `Dwadziescia-Jeden-Odpowiedzi-bota`, 2026-12-22); Worker owner-ping text updated and redeployed (version f0d0fb5c-0ce0-4c47-8123-2331f50c95d3). See README.
+- 2026-12-22: reader task DISABLED; the bot inbox is monitored by the weekly Nostr DM scan (identity `dj_bot` in `nostr-dm-inbox/inbox.py`). Owner-ping text updated to say the reply shows up in the weekly digest (Mon morning); Worker redeployed.
