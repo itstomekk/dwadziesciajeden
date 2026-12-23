@@ -6,7 +6,7 @@
 - How it works: `en_site.py` (EN generator, called from `build.py`), `mission_page_en.py`, `content/en/*.json` (mirror of the PL files), `qa/qa_en.py` (12 gates, includes `en-parity`). `en_site.parity()` must print `[]`. A new PL entry needs its EN twin in the same edit. Details in DEVELOPMENT.md ("English version") and the skill `dwadziesciajeden-site`, `references/english-version.md`.
 - Popup is ON since f9c4199 (`INVITE_POPUP` in `build.py`, also used by `en_site.py`); the `en-invite-form` gate handles popup on and off.
 - Translations were checked for structure, Polish words and layout, not read line by line by a native speaker. Unverified English book titles: "Dlaczego Bitcoin" = *The Bullish Case for Bitcoin*, the Parker Lewis essay title in `content/en/projekty.json`.
-- Not built, only proposed: `/start/` and `/en/start/` (newcomer path: Understand, See, Meet, Do). Draft in `private/start-page-proposal.md` (gitignored). Waiting for Tomek's go.
+- Not built, only proposed: `/start/` and `/en/start/` (newcomer path: Understand, See, Meet, Do). Draft in `private/start-page-proposal.md` (gitignored). Parked by Tomek 2026-12-22: no good idea yet, he will come back to it; do not build it unasked.
 - Known: `whitepaper_page.py` line 143 has an f-string with a backslash, so `python build.py` fails on Python 3.11; use `python3` (3.14).
 
 ## 2026-12-22: invitation reply reader (live, runs every 2 weeks)
